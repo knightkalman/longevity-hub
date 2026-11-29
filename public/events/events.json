@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-11-28T14:33:49Z",
-  "last_successful_collection": "2026-11-28T14:33:42Z",
+  "generated_at": "2026-11-29T14:35:23Z",
+  "last_successful_collection": "2026-11-29T14:35:16Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 8
+      "new": 5
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -528,6 +528,28 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "25e57ff3283cdccf5dc44b952a277f1d0802f82d3280f5815a5d1c7ffcdf5614",
+      "title": "A Community Health Worker Intervention Workshop to Increase Cervical Cancer Prevention Factors Among African American Women in Houston, Texas: A Feasibility Study.",
+      "publisher": "Population health management",
+      "author": "Carmack C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106027",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "us",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "14c61ef600db8e8765e8b5bba25c3b80fe32aac2f46d87f9997499d852280b3e",
       "title": "The ongoing challenge of Clostridioides difficile infection in Austria: economic evaluation of two recommended treatment pathways.",
       "publisher": "Journal of medical economics",
@@ -940,6 +962,52 @@
       "publisher": "European journal of pediatrics",
       "author": "Valle-Muñoz VM",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104131",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 28",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dece7336458d4b440ed838d30125568618ef09fef368118a2a4441e50a4ab323",
+      "title": "Consensus-Based Quality Assurance Framework for NICE Technology Appraisal Models: InterTASC Quality Assurance Checklist for External Assessment Groups (IQ-Check).",
+      "publisher": "PharmacoEconomics",
+      "author": "Lee D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106413",
+      "publication_date": "2026-11-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 28",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "da4031a8c204d2dff9a03bcaa28bd18b16382e5c0f224dcb141afb0cd9854807",
+      "title": "Endoscopic dacryocystorhinostomy: Delphi consensus statements from an otolaryngology expert panel.",
+      "publisher": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+      "author": "Alicandri-Ciufelli M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106312",
       "publication_date": "2026-11-28",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Nov 28",
@@ -6806,6 +6874,46 @@
       "publisher": "Journal of multidisciplinary healthcare",
       "author": "Kang K",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43017128",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7b18c3c8404adc89faac89b5c91e16dfc066cde60ea523cdb0d324eee8131d2c",
+      "title": "Consensus Conference Series on Dysglycemia-Based Chronic Disease in Latin America: The Mexican Transculturalization.",
+      "publisher": "Annals of global health",
+      "author": "Nieto-Martinez R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105721",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "consensus",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7a8d52d10addadb2f8619f1526331b2eeeb643e01f42edb9974370db5507ffff",
+      "title": "Large Language Models for Patient Education on Malignant Bone Tumors: A Comparative Evaluation of GPT-5.6, DeepSeek-V3, and Gemini 3.1 Flash Against Expert Consensus.",
+      "publisher": "Journal of multidisciplinary healthcare",
+      "author": "Zhang YX",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105639",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
