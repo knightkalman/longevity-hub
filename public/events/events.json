@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-11-29T14:35:23Z",
-  "last_successful_collection": "2026-11-29T14:35:16Z",
+  "generated_at": "2026-11-30T17:28:00Z",
+  "last_successful_collection": "2026-11-30T17:27:52Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 5
+      "new": 3
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -801,6 +801,49 @@
       "tags": [
         "congress",
         "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "68312762fe32e7bab44d6dc8aa60415883c7056d6b6c61f9c83ddc13d0d5cc2f",
+      "title": "Appropriate Use of Wireless Motility Capsule to Inform the Management Algorithm for Dyspepsia, Nausea, and Constipation: National RAND/UCLA Expert Consensus.",
+      "publisher": "Neurogastroenterology and motility",
+      "author": "Shah E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107884",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5cf589f9c2c8812cc58b8bd5e033cef9e2fce9c5f603b269880b1a35392ea804",
+      "title": "Replacing liver biopsy: a Chinese Delphi consensus on noninvasive surrogate endpoints for MASH drug approval.",
+      "publisher": "Acta pharmacologica Sinica",
+      "author": "Fan JG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108212",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 30",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -4520,6 +4563,26 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2ec25852387ee3b7252d1c2e593c3efbcd1083815241c2785e1b053b15c46441",
+      "title": "The Ventral Rectopexy Intraoperative Score of Quality: A Video-Based Expert Consensus Approach.",
+      "publisher": "Diseases of the colon and rectum",
+      "author": "Ratto C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109697",
+      "publication_date": "2026-11-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
         "event",
         "needs_review"
       ],
