@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-11-30T17:28:00Z",
-  "last_successful_collection": "2026-11-30T17:27:52Z",
+  "generated_at": "2026-12-02T00:26:19Z",
+  "last_successful_collection": "2026-12-02T00:26:11Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 3
+      "new": 8
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "pubmed_events_europe",
@@ -550,6 +550,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "243b771f6f32c167088df92a022efef32b7a423d69670e9c8f9f41d252a56be4",
+      "title": "Expert consensus on best practice for prior authorization in pulmonary arterial hypertension using a modified Delphi method.",
+      "publisher": "Journal of managed care & specialty pharmacy",
+      "author": "Muralidhar A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43114790",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "14c61ef600db8e8765e8b5bba25c3b80fe32aac2f46d87f9997499d852280b3e",
       "title": "The ongoing challenge of Clostridioides difficile infection in Austria: economic evaluation of two recommended treatment pathways.",
       "publisher": "Journal of medical economics",
@@ -568,6 +588,109 @@
         "event",
         "needs_review",
         "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "05fb1f81fab9f1a63f5b8945ac0019dde0f025628cf2660e5bfd7338dbfd5ecb",
+      "title": "Once-Daily Modified-Release Pregabalin in Peripheral Neuropathic Pain: A Relevant Addition to Future Consensus Updates.",
+      "publisher": "CNS neuroscience & therapeutics",
+      "author": "Alcántara Montero A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104710",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d77166afccb4ab03f814d51eae7384b7d0ecb91cddce3d546582590939924d48",
+      "title": "What Can Health Technology Assessment Deliver in Dynamic Policy Landscapes: Insights from the 2026 HTAi Global Policy Forum.",
+      "publisher": "International journal of technology assessment in health care",
+      "author": "Trowman R MSc",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43116771",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9c795930248233911503ee8366edc7a4fe97656b4e7852b4f175e34e1e178457",
+      "title": "Budget impact of auricular vagus nerve stimulation for chronic low back pain in Austria : A conservative health economic analysis.",
+      "publisher": "Wiener klinische Wochenschrift",
+      "author": "Likar R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117534",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "606a70b0d5e2024eee1962f8b92a6e9cac5c6f83f94bda5dad784c129d861cd5",
+      "title": "A modified Delphi consensus on pelvic sarcoma treatment : a report from the Birmingham Orthopaedic Oncology Meeting (BOOM).",
+      "publisher": "The bone & joint journal",
+      "author": "Jeys LM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43112898",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4ed05bbe9bc53e213c0a4dfdbdf92680c02508c94ff3ff4f6a02fa5c50ed3d1e",
+      "title": "Feasibility and Consensus Agreement of e-KID for Assessing Screen Overexposure in Children Aged 0 to 18 Years in Primary Care: Cross-Sectional Study.",
+      "publisher": "Journal of medical Internet research",
+      "author": "Moerckel M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118417",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -608,6 +731,30 @@
       "tags": [
         "meeting",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fd8e3d07601cb376aaa3c49929b10d699feb5a9dc9303619c495187833ab5792",
+      "title": "Hydration management for athletes (2026): A joint consensus statement endorsed by the Sports Nutrition Branch of the China Sport Science Society and the Sports Nutrition Branch & Drinking Water Health Branch of the Chinese Nutrition Society.",
+      "publisher": "Sports medicine and health science",
+      "author": "Xin Z",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43116170",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -786,6 +933,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a55606e755ad39535c674fdb2eeac19b8f205cdad3f9e70ad933f535e3467794",
+      "title": "Consensus-Driven Oral Health Research Priorities for Nigeria: A Mixed-Methods Study.",
+      "publisher": "Community dentistry and oral epidemiology",
+      "author": "Oyapero A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43114664",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 30",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "748be00d3343711385434d774861441b9f684eb5f0f357d12d76b93edf551aa7",
       "title": "Supplement: Abstracts from the European Academy of Allergy and Clinical Immunology Congress, 12-15 June, 2026.",
       "publisher": "Allergy",
@@ -866,6 +1033,29 @@
       "tags": [
         "congress",
         "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "400e1296e2c19b3a736b62b7a1cfb2d9a5b6eafe28a874a55f069bddff1b28d9",
+      "title": "Consensus Recommendations for the Management of Helicobacter pylori in Egypt: A 2026 Report.",
+      "publisher": "Digestive diseases (Basel, Switzerland)",
+      "author": "Alboraie M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43117759",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 30",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -5955,6 +6145,7 @@
       ],
       "tags": [
         "consensus",
+        "geroscience",
         "meeting",
         "needs_review",
         "nutrition",
