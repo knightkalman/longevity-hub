@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-02T00:26:19Z",
-  "last_successful_collection": "2026-12-02T00:26:11Z",
+  "generated_at": "2026-12-03T05:39:23Z",
+  "last_successful_collection": "2026-12-03T05:39:16Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 8
+      "new": 16
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "pubmed_events_europe",
@@ -614,6 +614,169 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f3a2a8277b08f5015090c33f3d3774ffe9df4af9c897c347a620b6d86d17e9b7",
+      "title": "A Delphi Consensus Study to Define the Role of Quantitative Serum Hepatitis B Surface Antigen Measurement in the Management of Chronic Hepatitis B Virus Infection.",
+      "publisher": "Alimentary pharmacology & therapeutics",
+      "author": "Terrault N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126704",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "78efbf29c33a133c6233fe2f3731cb2a32f2b1b1993b2add625f5e79671a8772",
+      "title": "Clinical-Pathological Conference Series from the Medical University of Graz : Case No 187: A 45-year-old high school teacher with persistent abdominal pain and inflammatory changes in the pancreas.",
+      "publisher": "Wiener klinische Wochenschrift",
+      "author": "Fabian E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123188",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "65a42be889eeac842bf30f1e96f8526d8f1a01f63983a0f12e467f1f398bbc6a",
+      "title": "Optimization of Health, Performance, and Resilience Across High-Performance Populations: A Cross-Domain Synthesis from the Courtside, Warside, Spaceside Symposium.",
+      "publisher": "Sports medicine (Auckland, N.Z.)",
+      "author": "Woolf EK",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123274",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "618221f84830c6c37fffde0a01b582679a901c7fcd987e80ca9bf892bd5c7c4b",
+      "title": "Expert consensus on the use of sirolimus in the treatment of kaposiform hemangioendothelioma.",
+      "publisher": "World journal of pediatrics : WJP",
+      "author": "Zhang ZX",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123279",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "311e29316ab0c7c4c16e12eb133954cbe6aab7d76c0b96c6ea91556ab08017d9",
+      "title": "Vascular Behçet Disease: Consensus, Controversies and Insights from a Portuguese Tertiary Cohort.",
+      "publisher": "Acta medica portuguesa",
+      "author": "Vaz Matos M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43125493",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "28dd0659bef79f5e684a7f36e1844e4ef0b8b556367fa00e658b33aa1c1db926",
+      "title": "\"Consultation-Liaison Case Conference: 'Temp'orarily Missed: Psychosis, Catatonia, and Epilepsy\".",
+      "publisher": "Journal of the Academy of Consultation-Liaison Psychiatry",
+      "author": "Shapiro-Krew AP",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126247",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1084f7b22060f7b530505f412fadd0359334b5a8fc9c2cb7c88fb3cba567c983",
+      "title": "European Paediatric Surgeons' Association Consensus Statement on the Management of Persistent Chylothorax and Persistent Chylous Ascites in Pediatric Patients.",
+      "publisher": "European journal of pediatric surgery : official journal of Austrian Association of Pediatric Surgery ... [et al] = Zeitschrift fur Kinderchirurgie",
+      "author": "Saxena AK",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126205",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dc126a7556f864be8d03841612b494980dfb194522b59a8e675e43ea3d4afe49",
+      "title": "Editorial Commentary: Unloader Bracing for Focal Cartilage Lesions Is Supported by Expert Consensus, but Methodological Concerns May Temper Its Validity and Robustness.",
+      "publisher": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "author": "Hohmann E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43120863",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "d77166afccb4ab03f814d51eae7384b7d0ecb91cddce3d546582590939924d48",
       "title": "What Can Health Technology Assessment Deliver in Dynamic Policy Landscapes: Insights from the 2026 HTAi Global Policy Forum.",
       "publisher": "International journal of technology assessment in health care",
@@ -626,6 +789,26 @@
       "location_groups": [],
       "tags": [
         "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ae58cc60ed641a384d1791caa6efb265e4eea99a29ed4225c685c1fd16ef29bb",
+      "title": "[Emphasis on the diagnosis and treatment of combined allergic rhinitis and asthma syndrome: from consensus to practice].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Feng Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119413",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -651,6 +834,69 @@
         "event",
         "needs_review",
         "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "77588f34f41298e8bc1cc687083479ac54f4d7fdf143372e2aa6b50dc5ce6a07",
+      "title": "Towards consensus on practical probabilistic evaluation metrics for clinical decision making in radiotherapy.",
+      "publisher": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+      "author": "de Jong JI",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119084",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6d28970abe904ca4fa0b49c0d0f8d9847969be08a890ed007f777e0a42387bf3",
+      "title": "[Expert consensus on the diagnosis and treatment of degenerative scoliosis (2026 edition)].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Chinese Research Hospital Association Spine and Spinal Cord Professional Committee",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119416",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6573949d437d1c2d28bc7715b1ed48f71e4d3f8cd4447b5e9bd8405d8cf00330",
+      "title": "[Expert consensus on clinical trials of adult acute respiratory distress syndrome (2026 edition)].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Respiratory and Critical Care Group of Chinese Thoracic Society, Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119415",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1584,6 +1830,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c4a7cb77aa4a2d2a17b95328fe108fcd565d75c2e02bc9078babad06bf7fa730",
+      "title": "[From refined lymph node grouping to delineation of precise mesenteric boundaries: interpretation of expert consensus on the anatomy of membranes for gastric cancer (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Chen LC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126611",
+      "publication_date": "2026-11-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a40417be71139722c99237d4ccd2eeffd17bcfb3bf18963c1d5e63b9e7497c5e",
       "title": "Correction to: Implementation of cardiac computed tomography in everyday practice: A clinical consensus statement of the European Association of Cardiovascular Imaging (EACVI) of the ESC and the ESC Council for Cardiology Practice.",
       "publisher": "European heart journal",
@@ -1601,6 +1870,30 @@
         "europe",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a24b69812d33767b867e216507d074537329564b9f0c7fd75221a198e82d94d6",
+      "title": "[Expert consensus on nutritional support therapy during neoadjuvant therapy for gastrointestinal cancers (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Parenteral and Enteral Nutrition Society",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126605",
+      "publication_date": "2026-11-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2106,6 +2399,29 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4dbf4ff73df2491bcde94b3947deab73d43c3f8e3f68537a92747d903372a48c",
+      "title": "[Expert consensus on liver cancer screening in primary healthcare institutions (2026)].",
+      "publisher": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology",
+      "author": "Cooperative Group of Basic Research and Experimental Diagnosis of Liver Diseases, Chinese Society of Hepatology, Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119393",
+      "publication_date": "2026-11-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 20",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
         "event",
         "needs_review"
       ],
@@ -6867,6 +7183,26 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f4ae6df4e126ac4e582dc894c0b768e84760b83a7a00f98cd4567f1769a052f3",
+      "title": "Advanced HIV disease or AIDS? A Delphi process to gain global consensus on terminology for late stage HIV.",
+      "publisher": "PLOS global public health",
+      "author": "Dunkley Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43123842",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
         "event",
         "needs_review"
       ],
