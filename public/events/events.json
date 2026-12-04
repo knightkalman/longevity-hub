@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-03T05:39:23Z",
-  "last_successful_collection": "2026-12-03T05:39:16Z",
+  "generated_at": "2026-12-04T06:23:25Z",
+  "last_successful_collection": "2026-12-04T06:23:11Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 16
+      "new": 26
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -364,6 +364,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "9738a0ed5c93e028ec2ffbbc96f878fdcda6ac4cd1008afa860f970b3c464b74",
+      "title": "EURO-NMD Evidence-Informed Consensus Guidance for Neonatal and Juvenile Myasthenia Gravis.",
+      "publisher": "Neurology. Clinical practice",
+      "author": "Ramdas S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131495",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Feb",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e17b8e04d697aa01036875975da41f9dceb23ccc7967a73f6de51a861bed7493",
       "title": "The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study.",
       "publisher": "The Lancet regional health. Europe",
@@ -419,6 +439,29 @@
       "location_groups": [],
       "tags": [
         "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ff7d9fb64646b998a93b0157e422099cbedb1bdca2f1ee37465840ce86554862",
+      "title": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT.",
+      "publisher": "The Lancet. Haematology",
+      "author": "de Lavallade H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132069",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
         "event",
         "needs_review"
       ],
@@ -497,6 +540,71 @@
       "location_groups": [],
       "tags": [
         "congress",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "654714a247fbc41794a13baed7abe50c85dfef8da1f4d6761d555cce4b2a2d75",
+      "title": "Heart, Lung and Circulation: 35 Years of Progress From Regional Forum to Global Journal Impact.",
+      "publisher": "Heart, lung & circulation",
+      "author": "Pepe S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132453",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5d97af094baa395715ff5fea55989a75a55908055770c6db7ab9383f007d4b3c",
+      "title": "Multidisciplinary Delphi consensus to identify clinical grey zones in renal cell carcinoma management using an AI-assisted analytical approach.",
+      "publisher": "ESMO real world data and digital oncology",
+      "author": "Maiorano BA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129331",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3eece28b3d8011621a7c889aee58a89cfbc0b229b62a0a592f4e1b8f8993fc6c",
+      "title": "Development of the Definition, Diagnostic Criteria, Clinical Subtypes, and Severity Assessment Tools for Prurigo Nodularis in Korea Based on Expert Consensus Surveys.",
+      "publisher": "Annals of dermatology",
+      "author": "Bae Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43127734",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -614,11 +722,272 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f3ea948608d4d6d3378c1be11f40fba627993c45d219490f2dcbfda9c12485cf",
+      "title": "Simplifying the information letter in health research to fit the needs of low literacy participants: A Delphi consensus study.",
+      "publisher": "Journal of epidemiology and population health",
+      "author": "Delvallée M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131743",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f3bb357c3017f6c4aada3a5939bdee5f44ac7ddbe3dfa30ecc6247d916b5528c",
+      "title": "European expert consensus on PROPEL™ implants for localised drug delivery in endoscopic sinus surgery.",
+      "publisher": "The Journal of laryngology and otology",
+      "author": "Hopkins C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128025",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c9f49a99602480a5549b92a2a249812ed73c97eb1fe2f20e71a5ad1498d486dc",
+      "title": "ISPAD Clinical Practice Consensus Guidelines 2026: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State.",
+      "publisher": "Hormone research in paediatrics",
+      "author": "Glaser N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131056",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c14d28f1ae181a78f1fca0eaf586bd756c52cc24f8f7f6fb06932d1892409729",
+      "title": "[Developing Consensus Standards for Forensic Psychiatric Care in Germany: A Two Round Delphi Study].",
+      "publisher": "Psychiatrische Praxis",
+      "author": "Uden J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132129",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b0cdc66beb728ff27df2ea48a68bed5f8d6c442306acaa0522638edde91d35b6",
+      "title": "Designing the next generation of vasculitis clinical trials: considerations arising from the 22nd International Vasculitis Workshop.",
+      "publisher": "Rheumatology (Oxford, England)",
+      "author": "Ritchie AG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130473",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a55ff0345d30468860e0c2709b1e757b75f4806f778936254a3024a5a5067cd5",
+      "title": "(18)F-FDG PET in the Era of Glucagon-Like Peptide-1 (GLP-1) Receptor Agonists and Related Agents: A Consensus Statement of the SNMMI/EANM/ACNM.",
+      "publisher": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+      "author": "Kang YM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132521",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a3e64ac83b6ea204047fa3723819e2ce5d26658dab7bc8e6b0f6e55e284ad43d",
+      "title": "TFOS Ambassador Summit: Unmet needs and future scientific and clinical solutions for ocular surface diseases in Latin America.",
+      "publisher": "American journal of ophthalmology",
+      "author": "Alves M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132254",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "summit",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8b7b31e0e3fb8d7a0369da5a9034ee79e5949e299b268e180ac1db3d9a15f9b2",
+      "title": "From Imported Infection to Shared Responsibility: Why the Italian Chagas Disease Consensus Matters.",
+      "publisher": "Tropical medicine & international health : TM & IH",
+      "author": "Albajar Viñas P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128167",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7e88834c47fcc0d2c751536f29200d3950d3c4e67fb52620a57d5abe51c11940",
+      "title": "ASHP Summit on Pharmacy Workforce Transformation in the Age of AI.",
+      "publisher": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+      "author": "Low K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130360",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "summit",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "610796c04095a3dbc5cb9a7baa6d6f20b53261b0cf284091f9ad0152ff12773b",
+      "title": "Italian Consensus for the Management of Chagas Disease in a Non-Endemic Country.",
+      "publisher": "Tropical medicine & international health : TM & IH",
+      "author": "Spinicci M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128169",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "00a00ab6ff24a83d2c46f864a48dd15cf49a66ad80e2ff226f17c8f52b16b2b6",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
+      "publisher": "The Annals of thoracic surgery",
+      "author": "Lau C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130529",
+      "publication_date": "2026-12-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 3",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "f3a2a8277b08f5015090c33f3d3774ffe9df4af9c897c347a620b6d86d17e9b7",
       "title": "A Delphi Consensus Study to Define the Role of Quantitative Serum Hepatitis B Surface Antigen Measurement in the Management of Chronic Hepatitis B Virus Infection.",
       "publisher": "Alimentary pharmacology & therapeutics",
       "author": "Terrault N",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43126704",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c9a50d3114cf25e9c55c159264728a5379dbc5359386f94c5d1df08da0e68631",
+      "title": "Co-production of a service proposal for quality improvement of neurodevelopmental services using mixed methods; mapping, thematic analysis and Delphi consensus.",
+      "publisher": "BMJ open quality",
+      "author": "Parker J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132426",
       "publication_date": "2026-12-02",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 2",
@@ -1550,6 +1919,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f58f22036985791857954c8e7d887e7dbf8804afb23681bfcbff742cf2612daa",
+      "title": "Clinical implications of oligoprogression assessment in metastatic triple-negative breast cancer: results of an artificial intelligence-assisted modified Delphi consensus.",
+      "publisher": "Breast (Edinburgh, Scotland)",
+      "author": "Pantano F",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131960",
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 27",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ba85b15812eb46ad4bddb067656dcbdabff14ce4f332c89f713a0c01a1d54bee",
       "title": "Taiwan consensus statement on the treatment and follow-up of chronic pulmonary aspergillosis.",
       "publisher": "Journal of the Formosan Medical Association = Taiwan yi zhi",
@@ -2384,6 +2776,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "69ef317abe0cb76678a799e1380007c4d767e1a37daa487466c925c445dab6de",
+      "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) expert consensus document: Surgical management of the small aortic root and annulus.",
+      "publisher": "The Journal of thoracic and cardiovascular surgery",
+      "author": "Lau C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130507",
+      "publication_date": "2026-11-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 20",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "683aa1d4e6ecb26002dc3050fca6826223f1bdf6367d7bdd3aa23000c0bb09a1",
       "title": "Local Treatment for Perineal and Perianal Rhabdomyosarcoma: Clinical Practice Guidelines and Consensus Statement From the Children's Oncology Group, European Pediatric Soft Tissue Sarcoma Study Group, the Cooperative Weichteilsarkom Studiengruppe, and the International Soft Tissue Sarcoma Consortium.",
       "publisher": "Pediatric blood & cancer",
@@ -3203,6 +3618,26 @@
       "publisher": "Nature reviews. Endocrinology",
       "author": "Völter F",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43045815",
+      "publication_date": "2026-11-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0dfabbde9d019bf6d9f26af7f6fec4e06bd2bc519201d8ef7eb910e027b2d6b0",
+      "title": "Consensus-Based Methodological Standards in Clinical Trials of Palliative Radiotherapy for Bone Metastases: A Methodological Review and Implementation Audit.",
+      "publisher": "Clinical oncology (Royal College of Radiologists (Great Britain))",
+      "author": "Saito T",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131861",
       "publication_date": "2026-11-17",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Nov 17",
@@ -4458,6 +4893,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "57ba80517d21508955aafb3d6b5b631fef6adb2ad167fe5eaa2063e21a3fa985",
+      "title": "International Gynecologic Cancer Society 2026 Montréal: highlights from the annual meeting.",
+      "publisher": "International journal of gynecological cancer : official journal of the International Gynecological Cancer Society",
+      "author": "Mateo-Kubach P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131590",
+      "publication_date": "2026-11-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 9",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "2a79d33c6ba43281e5f6a095b85ef9a57c9e07212e9ad6215ff4ea200e13dcd9",
       "title": "Bioanalysis of antibody-drug conjugates: current practices and future directions-a workshop report.",
       "publisher": "Bioanalysis",
@@ -5025,6 +5479,25 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e5c613d8868d0a65a0cf0a9ad9890f41072d9c648a79d6dc504988a2d4bcd28e",
+      "title": "World Workshop on Oral Medicine IX (WWOM IX): a scoping review of global predoctoral oral medicine education.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Clark HJ",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43132630",
+      "publication_date": "2026-11-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -7211,6 +7684,27 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e2f0dae8abaecf339ae574dbb9ddd587d4ffaba876cd9429b29928cdd10c8365",
+      "title": "The standardization gap in longevity medicine: a narrative review and framework proposal for an international consensus initiative.",
+      "publisher": "Frontiers in aging",
+      "author": "Orlando S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129472",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "geroscience",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c331426b829c6ec55eed1f6602802637142ff5fa9df1041ab8e0b9c47f209743",
       "title": "[Improving research reporting in primary care: the CRISP (Consensus Reporting Items for Studies in Primary Care) StatementAprimorando o relato de pesquisa em atenção primária: a Declaração CRISP (Itens de Relato Consensuais em Estudos em Atenção Primária)].",
       "publisher": "Revista panamericana de salud publica = Pan American journal of public health",
@@ -7479,6 +7973,45 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "843cecc9c790ba71a6b89a4882812929c1d0e76d6ccab9a3e6cba342b7ecb2f4",
+      "title": "To what extent do English local authorities measure the mental health co-benefits of local climate interventions? Findings of a policy analysis and stakeholder workshop.",
+      "publisher": "Frontiers in public health",
+      "author": "Anderson LG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129009",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7e1310498bd13fcbad1b5f4b3611108bf56df9d5f1a146305c7a1eb49fe14bde",
+      "title": "Systemic treatment, response assessment, follow-up, and palliative care in hepatocellular carcinoma - a Brazilian Multidisciplinary Consensus.",
+      "publisher": "Arquivos brasileiros de cirurgia digestiva : ABCD = Brazilian archives of digestive surgery",
+      "author": "Coimbra FJF",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43130178",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "7b18c3c8404adc89faac89b5c91e16dfc066cde60ea523cdb0d324eee8131d2c",
       "title": "Consensus Conference Series on Dysglycemia-Based Chronic Disease in Latin America: The Mexican Transculturalization.",
       "publisher": "Annals of global health",
@@ -7524,6 +8057,25 @@
       "publisher": "MedEdPORTAL : the journal of teaching and learning resources",
       "author": "Stephenson CR",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43041771",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6c4ce6a536b043c97e00aa8cb53d86784101c3a35c6054d16ce0bf677a7b56a5",
+      "title": "Genomic data sharing for precision medicine: priorities from the NHGRI clinical data ecosystem workshop and the case for a federated, standards-first approach.",
+      "publisher": "Frontiers in medicine",
+      "author": "Walton NA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43128665",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
