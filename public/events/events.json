@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-04T06:23:25Z",
-  "last_successful_collection": "2026-12-04T06:23:11Z",
+  "generated_at": "2026-12-05T14:44:24Z",
+  "last_successful_collection": "2026-12-05T14:44:15Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 26
+      "new": 14
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "pubmed_events_europe",
@@ -722,6 +722,246 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "3ce04dc58005233ced6188164ea3d8f63f917430906c034fd8fc657c00bb4b54",
+      "title": "[Expert consensus on the diagnosis and targeted treatment for human epidermal growth factor receptor 2-altered colorectal cancer (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Colorectal Cancer Committee of Chinese Society of Clinical Oncology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140032",
+      "publication_date": "2026-12-05",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 5",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ded9fe9ead6fc751a55ec2d33d55d4d0c411a55d8133fa55b2903802d839336b",
+      "title": "[Methods for cervical ripening in the context of labor induction. Guidelines of the French College of Obstetricians and Gynecologist. Expert consensus from a Delphi method.].",
+      "publisher": "Gynecologie, obstetrique, fertilite & senologie",
+      "author": "Sananès N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139164",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "db30e7a4c61314148b0e0cc6e1873d5edffe6a457ddcf21dbaaca84cf3766dc7",
+      "title": "Medical students at the ESCAP conference: a strategic lever for engagement in caP?",
+      "publisher": "European child & adolescent psychiatry",
+      "author": "Piot MA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137786",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d673d0c8aee314d74b79142ca56345788e802aac9d6ab0e82cc8a3a9af16e3db",
+      "title": "[Acute inpatient rheumatology care in Germany : Consensus statement of the Association of Rheumatological Acute Clinics and the German Society for Rheumatology and Clinical Immunology].",
+      "publisher": "Zeitschrift fur Rheumatologie",
+      "author": "Pfeil A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137766",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d2b4786bbbc72e35ee2ab4bac054bf0a0bc416d4cc1e0219c0965d86d86189c4",
+      "title": "Consensus statement of the Standards Committee of the Spanish Society of Neonatology on the diagnosis and management of neonatal polycythemia.",
+      "publisher": "Anales de pediatria",
+      "author": "Avila-Alvarez A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139684",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "82197062cd40eb4aac9a6cfc4f67f06508b6155034eb4e0aa1e9910883494dfe",
+      "title": "Clinical implementation of targeted therapy for the treatment of pLGG: a consensus guideline of the SIOPE BTG LGG working group.",
+      "publisher": "Neuro-oncology",
+      "author": "Witt O",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43137542",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6af597eace2fbe9691286f7e968ced912670f9e7360540a3b4db957f7d2a5331",
+      "title": "Establishing Consensus on the Optimal Applications of Exoskeleton-Assisted Walking in Clinical Practice: Delphi Study.",
+      "publisher": "JMIR rehabilitation and assistive technologies",
+      "author": "Langan R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43138614",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4d95091d529ef6345fbb0951fd0fdaf27590a9fd8ca0cd807bd39573177ad6ce",
+      "title": "Consensus-Based Framework for Assessing Prescription Appropriateness in Older People Living With HIV: The INDIDOPRE+ Delphi Study.",
+      "publisher": "The Annals of pharmacotherapy",
+      "author": "Manzano-Garcia M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43135945",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3719da41ba54ddba70df8af26c775da7adde26a888e7846529986836ac11f4b9",
+      "title": "Chinese expert consensus on the clinical application of 5-aminolevulinic acid photodynamic therapy for non-melanoma skin cancers (2026 edition).",
+      "publisher": "Photodiagnosis and photodynamic therapy",
+      "author": "Zhang G",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139150",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1d6b0537a144bb504a6c2e1aecb86410d524df06b964b0b6117bab2d319a0fa6",
+      "title": "The STEP-Home transdiagnostic group reintegration workshop is associated with improvements in neurobehavioral and mental health symptoms in post-9/11 veterans: a secondary analysis of a randomized controlled trial.",
+      "publisher": "Journal of affective disorders",
+      "author": "Bottari SA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139237",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "19c88aa21239b8c5e70fd4b7f50a2cd3a5112eb1a77e7777b61cf30677fc9301",
+      "title": "[DGP and ÖGP Congress 2026: Highlights from Interventional Pulmonology].",
+      "publisher": "Pneumologie (Stuttgart, Germany)",
+      "author": "von Eiff D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43139068",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "congress",
+        "europe",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "f3ea948608d4d6d3378c1be11f40fba627993c45d219490f2dcbfda9c12485cf",
       "title": "Simplifying the information letter in health research to fit the needs of low literacy participants: A Delphi consensus study.",
       "publisher": "Journal of epidemiology and population health",
@@ -1312,6 +1552,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "45425eda0b46627f6a4a31a03bc9b685c250c01650c1f723e6103f3e2d736c24",
+      "title": "Definition of minimally invasive approach in cardiac surgery: an Italian consensus statement.",
+      "publisher": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+      "author": "Santarpino G",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140257",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ff4b740c64e92493a145637494fdb12ecafa06c407e39c5c1d9bbb948c0c7150",
       "title": "Lung Cancer Screening Recommendations in the Elderly: International Society for Geriatric Oncology Consensus Statement.",
       "publisher": "JTO clinical and research reports",
@@ -1556,6 +1819,26 @@
       "publication_date": "2026-11-30",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Nov 30",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "78d41d34b41b68ca54d6c288c25607095bc10d7b34e6673903ef95b376363e8c",
+      "title": "First-line management of post-traumatic trigeminal neuropathic pain: objective consensus analysis reveals marked heterogeneity among international expert centers.",
+      "publisher": "Journal of oral & facial pain and headache",
+      "author": "Zumbrunn Wojczyńska A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133813",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -6488,6 +6771,30 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "6fb3149b0337c1e7b23fe98d06fa0023f5751999fb7419b1b19a49d07cfcc62c",
+      "title": "Pregnancy care to predict and prevent preterm birth - a survey of clinical practice predominantly from high-income settings.",
+      "publisher": "BMC pregnancy and childbirth",
+      "author": "Ramachandran A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43133227",
+      "publication_date": "2026-09-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Sep 7",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "3cb569978eba5c045d3559d900cec4be751679c90a1c322c73bff30a618eca8d",
       "title": "Implementation of specialised care improves survival in patients with amyotrophic lateral sclerosis.",
       "publisher": "Neurological research and practice",
@@ -7632,6 +7939,26 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f9b1e1054034e8cbd4e09b38da99603b548ba65e73740044d09d415c51bfdd51",
+      "title": "Optimising patient management in mitral regurgitation beyond technological innovations: a set of proposed actions of a structured expert consensus.",
+      "publisher": "Frontiers in cardiovascular medicine",
+      "author": "Campelos P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43134883",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review"
