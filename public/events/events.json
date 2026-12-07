@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-06T14:43:34Z",
-  "last_successful_collection": "2026-12-06T14:43:25Z",
+  "generated_at": "2026-12-07T17:35:38Z",
+  "last_successful_collection": "2026-12-07T17:35:30Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 6
+      "new": 5
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -608,6 +608,49 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "5135954ddc26cafd9146c1565c82fd8d545b36ac891a1ab4d246916a56483de8",
+      "title": "Core Outcome Set (COS) for Sarcopenia Intervention Studies: Consensus Outcomes for Future Clinical Trials.",
+      "publisher": "Journal of cachexia, sarcopenia and muscle",
+      "author": "Van Heden S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145789",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "44172b4148767a27ff8c205d328f562744acbb623082d7fca996456c1cddeb6b",
+      "title": "Chinese Expert Consensus on Recurrence Risk and Clinical Management of HER2-Positive Early Breast Cancer (2026 Edition).",
+      "publisher": "Cancer innovation",
+      "author": "Breast Cancer Expert Committee of National Cancer Quality Control Center",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146147",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "3eece28b3d8011621a7c889aee58a89cfbc0b229b62a0a592f4e1b8f8993fc6c",
       "title": "Development of the Definition, Diagnostic Criteria, Clinical Subtypes, and Severity Assessment Tools for Prurigo Nodularis in Korea Based on Expert Consensus Surveys.",
       "publisher": "Annals of dermatology",
@@ -732,6 +775,52 @@
       "location": "other",
       "location_groups": [],
       "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "eb98b586a136aca610c699685381f736858c91a9578738a335b17918f68841d0",
+      "title": "Harmonizing germline testing for hereditary colorectal cancer and polyposis: An international analysis of national consensus guidelines.",
+      "publisher": "Genetics in medicine : official journal of the American College of Medical Genetics",
+      "author": "Baert-Desurmont S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146588",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a3eb05ed4e2f21c640d7ec37084b79bdc7a92cd8fcacd244cfe07d2870f81190",
+      "title": "Semaglutide for MASLD in Japan: expert consensus and clinical algorithms from a hepatology Delphi panel.",
+      "publisher": "Expert review of gastroenterology & hepatology",
+      "author": "Kamada Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43145531",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 6",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
         "consensus",
         "event",
         "needs_review"
@@ -3140,6 +3229,27 @@
         "needs_review"
       ],
       "summary": "Asia's foremost longevity community forum gathering biotechnology leaders, senotherapeutic developers, and biomarker researchers in Shanghai.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ba9b147b5394de2b23b64638c540e143da2788cb369363dff11f4ba44d6c18bf",
+      "title": "[Expert consensus on nutritional therapy for adult burns (2026 edition)].",
+      "publisher": "Zhonghua shao shang yu chuang mian xiu fu za zhi",
+      "author": "Chinese Burn Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43144848",
+      "publication_date": "2026-11-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 20",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
       "evidence_notes": null,
       "review_state": "candidate"
     },
