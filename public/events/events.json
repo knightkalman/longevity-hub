@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-07T17:35:38Z",
-  "last_successful_collection": "2026-12-07T17:35:30Z",
+  "generated_at": "2026-12-08T17:13:39Z",
+  "last_successful_collection": "2026-12-08T17:13:28Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 5
+      "new": 14
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -52,7 +52,7 @@
     {
       "source_id": "openalex_events_longevity",
       "status": "success",
-      "fetched": 23,
+      "fetched": 22,
       "new": 0
     },
     {
@@ -489,6 +489,48 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "d6c53e1e5c045ff02b5683349ab87bbc5461cd376a77fa1f3a10b0ddbfeae01c",
+      "title": "Generating Impact for SDG3: Proceedings of the Fifth Annual Scientific Conference of St. Francis University College of Health and Allied Sciences, 2026.",
+      "publisher": "Public health challenges",
+      "author": "Edward M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151764",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cb072e520bab4a5f381f6ee38d584f10dce72513fedccf1928f32b3c26333958",
+      "title": "Indian Orthopaedic Association Guidelines for OsteoSarcopenia: A Delphi Consensus.",
+      "publisher": "Indian journal of orthopaedics",
+      "author": "Jha SS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151420",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ae0f07969e4f3e454f464e798ca701152454eed204340ae98baa3c14147e0bac",
       "title": "Announcing the 19th International Congress on Circumpolar Health.",
       "publisher": "International journal of circumpolar health",
@@ -560,6 +602,30 @@
       "tags": [
         "congress",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6f717bfb05591a16ac03a08cd9d0b35f0a5a129e63c4827f52f806cae715dcae",
+      "title": "Developing an Oral Health Care Protocol for the Caregivers of Elderly in Malaysian Nursing Homes: A Delphi Consensus Study.",
+      "publisher": "Special care in dentistry : official publication of the American Association of Hospital Dentists, the Academy of Dentistry for the Handicapped, and the American Society for Geriatric Dentistry",
+      "author": "Zulkifly NA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43152283",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov-Dec",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "geroscience",
+        "needs_review",
+        "us"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -784,6 +850,47 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "cf21119860b0c51a24798aa9e2c2f1d3abca62cf6c2586e7738d1d3a785f43cd",
+      "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Cardiac Critical Care Professional Committee, Cross‑Straits Medicine Exchange Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150587",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "66beea96d2de984769e2b278dc127d86722be1455dabe5952f23ddaa44f37ff2",
+      "title": "[Expert consensus on weight management based on dietary energy control for populations with a preference for wheat-based staple foods (2026 edition)].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Endocrinology Committee of Shanxi Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150586",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "eb98b586a136aca610c699685381f736858c91a9578738a335b17918f68841d0",
       "title": "Harmonizing germline testing for hereditary colorectal cancer and polyposis: An international analysis of national consensus guidelines.",
       "publisher": "Genetics in medicine : official journal of the American College of Medical Genetics",
@@ -801,6 +908,130 @@
         "event",
         "needs_review",
         "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9ebf0bfc0be4c3f29a756227f3141e17662843c59c3e22ee271f2f08fd6f6951",
+      "title": "Advancing the Science of School-Based Health Promotion: Commentary on the Symposium.",
+      "publisher": "Annual review of public health",
+      "author": "DuPont-Reyes MJ",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148153",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "858552dba8dadd6cebbcd0e0021ec9f337b71ff59a7ac57c57fdb57be97bc1fa",
+      "title": "Percutaneous treatment of ostial circumflex lesions: the 20th consensus document from the European Bifurcation Club.",
+      "publisher": "EuroIntervention : journal of EuroPCR in collaboration with the Working Group on Interventional Cardiology of the European Society of Cardiology",
+      "author": "Pan M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43152265",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "78db2a685142169b16962cc9997b3b41a59f64d743d0e001e6054e2edc0cbc88",
+      "title": "Educators' Perspectives on a Mental Health Check-Up Model for Adolescents: Participatory Workshop Study With School-Based Professionals.",
+      "publisher": "JMIR human factors",
+      "author": "Sinzato JSF",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148132",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "617fda36e383740cc681929ff8af768f22fcafb175472d2c76cac87f8376136c",
+      "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
+      "publisher": "Reumatologia clinica",
+      "author": "Cordero Vega M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43149408",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3ed4f7cb023a3e4694844d9861e76eea9739b0d8b402e729d8440998c52ea640",
+      "title": "Developing a Climate Change and Environmental Epidemiology Curriculum for Field Epidemiology Training Programs: Insights from a Regional Expert Workshop.",
+      "publisher": "Journal of epidemiology and global health",
+      "author": "Khader Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147374",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "25a9f72325cb14a5e465329da506f295da33545310a116d2fb2067e2b2db5db2",
+      "title": "Spanish national multidisciplinary GRADE-informed Delphi consensus on acquired hypothalamic obesity: clinical recommendations and care pathway across the lifespan.",
+      "publisher": "Pituitary",
+      "author": "Biagetti B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147456",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1526,6 +1757,26 @@
       "location_groups": [],
       "tags": [
         "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c8d0cb16fee21cceebe1a2e65a5321391d1f98908160faa1cc7744e30478d652",
+      "title": "Correction to \"Optimizing safety and efficacy of asparaginase and blinatumomab therapy in frontline acute lymphoblastic leukemia regimens in diverse health care settings-international expert consensus\".",
+      "publisher": "Cancer",
+      "author": null,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43152428",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -3229,6 +3480,25 @@
         "needs_review"
       ],
       "summary": "Asia's foremost longevity community forum gathering biotechnology leaders, senotherapeutic developers, and biomarker researchers in Shanghai.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bc217f20bc4348883deead30b1f4e662be0e33517e2b6cf2152e5355897bba61",
+      "title": "Proceedings of the 2026 Santa Fe Bone Symposium: Update on the evaluation and treatment of patients with osteoporosis and other disorders of bone and mineral metabolism.",
+      "publisher": "Journal of clinical densitometry : the official journal of the International Society for Clinical Densitometry",
+      "author": "Lewiecki EM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148206",
+      "publication_date": "2026-11-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 20",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
       "evidence_notes": null,
       "review_state": "candidate"
     },
@@ -8696,6 +8966,26 @@
       "publisher": "Frontiers in immunology",
       "author": "Zhao P",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43047868",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1488d840169a25c5ea7f9ea3837e64737a1d6dc8d3ba0255a0a7eda94c5579b7",
+      "title": "Diagnosis and management of postarthroscopy surgical infection: a comprehensive expert consensus based on current evidence (2026).",
+      "publisher": "Burns & trauma",
+      "author": "Fu H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151598",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
