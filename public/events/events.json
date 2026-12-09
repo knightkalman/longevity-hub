@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-08T17:13:39Z",
-  "last_successful_collection": "2026-12-08T17:13:28Z",
+  "generated_at": "2026-12-09T19:28:08Z",
+  "last_successful_collection": "2026-12-09T19:28:01Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 14
+      "new": 9
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -59,7 +59,7 @@
       "source_id": "crossref_events_aging",
       "status": "success",
       "fetched": 25,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "google_search_events",
@@ -850,11 +850,120 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "62b271950377564b8a25e53f6771cec5ce8128da5382cd286088cfb4771b2808",
+      "title": "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.",
+      "publisher": "American journal of hematology",
+      "author": "Calado RT",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158024",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "cf21119860b0c51a24798aa9e2c2f1d3abca62cf6c2586e7738d1d3a785f43cd",
       "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
       "publisher": "Zhonghua yi xue za zhi",
       "author": "Cardiac Critical Care Professional Committee, Cross‑Straits Medicine Exchange Association",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43150587",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c6bcf3459771ed595cfa51186838332a7f9a4a30c3c833fdc3991e9eddf8aa79",
+      "title": "Redefining Procedural Endpoints in Catheter-directed Therapy for Acute Pulmonary Embolism: A Multinational Delphi Consensus Study.",
+      "publisher": "Cardiovascular and interventional radiology",
+      "author": "Ciampi-Dopazo JJ",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155209",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9d9952e239a536afbe700eb23122c1e24f5ed7471408f2b5a45fff124121f47e",
+      "title": "Development of the WELLS Framework for Generative AI Wellness Literacy in Later Life: Participatory Workshop Study Across Hong Kong and Hangzhou.",
+      "publisher": "JMIR aging",
+      "author": "Chen K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43153633",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "geroscience",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8bed599c0113dd14e0f715856c8b329ada56eb9b0e5789a4adeab17281133afe",
+      "title": "Can Large Language Models Reproduce International Foot and Ankle Expert Consensus? A Multi-Domain Benchmarking Study.",
+      "publisher": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "author": "Yayla MA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154384",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "790cc053cd73783c8ca0a5dba472370a7f4dbdb71d78d81a72d8c19089636cbe",
+      "title": "Compensation, recognition, and reimbursement of patient partners in health research: identifying priority challenges through a modified e-Delphi consensus process.",
+      "publisher": "Research involvement and engagement",
+      "author": "Fernandes A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43155845",
       "publication_date": "2026-12-08",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 8",
@@ -885,6 +994,45 @@
         "event",
         "needs_review",
         "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "247d2d6fa79f421c338e4271ac350f307cdb88b83d5d727e34bb00d25b193ce5",
+      "title": "Pediatric COVID-19 vaccination in 2026-2027: Protecting those who need it. A consensus document from the AEV and the CAV-AEP.",
+      "publisher": "Anales de pediatria",
+      "author": "Iturralde Orive I",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154936",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04bdd37f48598516ef0afe3f6566f5c9b6ee821da4a68ba091aa4a277b459938",
+      "title": "Developing capacity for controlled human infection models in Africa: scientific, ethical and policy insights from the ShigaPlexIM workshop.",
+      "publisher": "Biologicals : journal of the International Association of Biological Standardization",
+      "author": "Chirwa M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43154103",
+      "publication_date": "2026-12-08",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 8",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -6273,6 +6421,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "de57f9d1d7eeb193132a822f32a87033d5b0d800ae7d438eb7b1e517881d8695",
+      "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts.",
+      "publisher": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+      "author": "Angelini A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158648",
+      "publication_date": "2026-11-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e5c613d8868d0a65a0cf0a9ad9890f41072d9c648a79d6dc504988a2d4bcd28e",
       "title": "World Workshop on Oral Medicine IX (WWOM IX): a scoping review of global predoctoral oral medicine education.",
       "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
@@ -7851,6 +8019,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "bdc126238ad51c9bf99675b5a6fcf995663302ff72cffd36bf0e940d91944089",
+      "title": "Promoting Longevity in the AI Era",
+      "publisher": "SCITEPRESS - Science and Technology Publications",
+      "author": "Buzzi",
+      "source_url": "https://doi.org/10.5220/0014922700004027",
+      "publication_date": "2026-05-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026-05-24T00:08:34Z",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "event",
+        "geroscience",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b680eb66c7d018170552f60be67bfd9a7d072ad33026e74d25664f2ba72a8746",
       "title": "Longevity Leaders World Congress 2026 London",
       "publisher": "LSX Leaders",
@@ -8509,6 +8697,25 @@
       "tags": [
         "consensus",
         "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f1ea61408725ad92eeea5b4923a5e60fac23c3d2ce680d09f87850685c7a5b4b",
+      "title": "From dependency to sovereignty: What the International Conference on Public Health in Africa 2026 must deliver for Africa's health security.",
+      "publisher": "Journal of public health in Africa",
+      "author": "Kaseya J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43156940",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
         "needs_review"
       ],
       "summary": null,
