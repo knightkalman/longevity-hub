@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-09T19:28:08Z",
-  "last_successful_collection": "2026-12-09T19:28:01Z",
+  "generated_at": "2026-12-10T21:24:58Z",
+  "last_successful_collection": "2026-12-10T21:24:51Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 9
+      "new": 10
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -59,7 +59,7 @@
       "source_id": "crossref_events_aging",
       "status": "success",
       "fetched": 25,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "google_search_events",
@@ -489,6 +489,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e8012f9b85cca70e9fd4ed01e2a9a6d3f348ade9501f4357bed95534271b6e03",
+      "title": "International Consensus Conference for Advanced Breast Cancer (ABC8): Discussion of the ABC8 Consensus in the Context of German Recommendations.",
+      "publisher": "Geburtshilfe und Frauenheilkunde",
+      "author": "Untch M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43164035",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "consensus",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "d6c53e1e5c045ff02b5683349ab87bbc5461cd376a77fa1f3a10b0ddbfeae01c",
       "title": "Generating Impact for SDG3: Proceedings of the Fifth Annual Scientific Conference of St. Francis University College of Health and Allied Sciences, 2026.",
       "publisher": "Public health challenges",
@@ -694,6 +717,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "445bf4b92ac348aaefaa7b4f3fa8e6f11f9c9862beaddd8fac03f55c14e3c916",
+      "title": "Vision-enabled ChatGPT for emergency thoracic trauma triage: Diagnostic accuracy compared to thoracic surgery consensus using representative computed tomography slices.",
+      "publisher": "Ulusal travma ve acil cerrahi dergisi = Turkish journal of trauma & emergency surgery : TJTES",
+      "author": "Derdiyok Ç",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43164294",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "44172b4148767a27ff8c205d328f562744acbb623082d7fca996456c1cddeb6b",
       "title": "Chinese Expert Consensus on Recurrence Risk and Clinical Management of HER2-Positive Early Breast Cancer (2026 Edition).",
       "publisher": "Cancer innovation",
@@ -731,6 +774,26 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3a26bcca433bb3cfea7896389941e9044b76297759be4baaba5e4bdfc96d65f9",
+      "title": "Establishing Consensus on Rural and Remote RN Requirements: What Skills, Training and Support Are Needed? A Delphi Study.",
+      "publisher": "The Australian journal of rural health",
+      "author": "Rogers D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43162144",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review"
@@ -780,6 +843,29 @@
         "needs_review",
         "us",
         "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "247a8c7873f9d37c321fa63babd5cac4f2bbb469bf55e8383e7687ec4952a3b6",
+      "title": "Consensus Recommendations on Medical Compression Bandage Application: A Multidisciplinary Delphi Study of the French Society of Vascular Medicine (SFMV).",
+      "publisher": "International wound journal",
+      "author": "Catella J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43162288",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -838,6 +924,85 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "89eb8089f51c0ab3af15e42ef5781bb5707e499d6ec08a89cb6ee0fdebc3d4e5",
+      "title": "Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper).",
+      "publisher": "Skeletal radiology",
+      "author": "Kresse ME",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158863",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "729e86918db971a9097b340e08596d3cce99779c672a97649f7ef24110144e21",
+      "title": "Understanding the Role of Tampons During Menarche: A Qualitative Study to Inform Development of a Tampon Training Workshop and Toolkit.",
+      "publisher": "Journal of pediatric and adolescent gynecology",
+      "author": "Milligan HA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43160371",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6bf76209fec8fb75eeca4ccb0f00dd9c8eb6828dd292cfcb82fbdfa1781a39a6",
+      "title": "A Consensus Framework for Temporomandibular Disorder Screening in Predoctoral Dental Education: A Delphi Study.",
+      "publisher": "Journal of dental education",
+      "author": "Sangalli L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161966",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "64e5481b03d73002276c1b48f98f05770787b15ae0538bd9ce6659fd2286fd34",
+      "title": "Refining risk in multiple myeloma: Integration of the consensus genomic system and conventional risk models.",
+      "publisher": "Leukemia",
+      "author": "Corona M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43161289",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -2253,6 +2418,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "cb7b2fd1205cddcf2a07d0bf0abe26c62f9bc16ea9c580bd74361214190f16be",
+      "title": "Effectiveness of Workshop-Based Versus Traditional Practical Modules in Teaching Maitland Mobilization to Physiotherapy Students: A Quasi-experimental Comparative Study.",
+      "publisher": "Cureus",
+      "author": "Yadav MN",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43163418",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c62cdbd8da5fbf62dfa0b8d3ff712d3ff97cf26a2afa5b38cdec080fb57e9c48",
       "title": "Prostate cancer screening beyond opportunistic testing: A Delphi consensus and evidence integration.",
       "publisher": "Investigative and clinical urology",
@@ -2522,6 +2706,28 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4635e41dfceb98d4190cde3451fec68d132ddae89c2ba3db8922f9f6f095b88a",
+      "title": "Applying the World Café Method to Enhance Wildlife Health Surveillance: Insights from the European Wildlife Disease Association (EWDA) Workshop.",
+      "publisher": "Journal of wildlife diseases",
+      "author": "Neumann-Heise J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43164186",
+      "publication_date": "2026-11-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 30",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
