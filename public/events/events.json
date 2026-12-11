@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-10T21:24:58Z",
-  "last_successful_collection": "2026-12-10T21:24:51Z",
+  "generated_at": "2026-12-11T22:27:35Z",
+  "last_successful_collection": "2026-12-11T22:27:29Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 10
+      "new": 18
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -52,7 +52,7 @@
     {
       "source_id": "openalex_events_longevity",
       "status": "success",
-      "fetched": 22,
+      "fetched": 23,
       "new": 0
     },
     {
@@ -407,6 +407,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "92ebc9eb75f23cf78e8dfbdca271dcfcdf890a5ca0aebebeccc529753afb9f24",
+      "title": "Clinical applications and evidence gaps in spatially fractionated radiotherapy: A systematic scoping review to inform clinical consensus development.",
+      "publisher": "Clinical and translational radiation oncology",
+      "author": "Massaccesi M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170068",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jan",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "5a0944094e693dda3bf7d0e469385566f7c232e6d09c0ac1b42dddaf488acece",
       "title": "ESTRO consensus recommendations: target volume and organ at risk delineation in rectal endoluminal high dose rate brachytherapy.",
       "publisher": "Clinical and translational radiation oncology",
@@ -612,6 +632,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "80afe791983b7a0b150bc05d4a6cfa197c60de25a7af475b5b76dfa65c0dd064",
+      "title": "[Expert consensus on endoscopic transoral surgery for parapharyngeal space tumors].",
+      "publisher": "Lin chuang er bi yan hou tou jing wai ke za zhi = Journal of clinical otorhinolaryngology head and neck surgery",
+      "author": "Yan X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43168467",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "70aed9195ba81e6bf137d563809344529efef8ae489ebb348dee10bb78e941c7",
       "title": "Xenotransplantation at the Threshold of Clinical Translation: Xenotransplantation Highlights From the Transplantation Society (TTS) 2026 Congress, Sydney, Australia.",
       "publisher": "Xenotransplantation",
@@ -760,6 +800,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "43cd42bfc6d10aa2968f537e892faa9c6ba9d8decc63b8007b1ce586a08bface",
+      "title": "International Consensus Statement on the Design of Fecal Microbiota Transplantation Trials in Pouchitis.",
+      "publisher": "United European gastroenterology journal",
+      "author": "Lopetuso LR",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170296",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "3eece28b3d8011621a7c889aee58a89cfbc0b229b62a0a592f4e1b8f8993fc6c",
       "title": "Development of the Definition, Diagnostic Criteria, Clinical Subtypes, and Severity Assessment Tools for Prurigo Nodularis in Korea Based on Expert Consensus Surveys.",
       "publisher": "Annals of dermatology",
@@ -892,6 +955,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "17b359ff46d10442637ed0047e394dd93541b331a14686b66dce87eac279ff04",
+      "title": "One consensus, many perspectives: Exploring demographic variability in the FALCON study.",
+      "publisher": "BJUI compass",
+      "author": "Rodriguez-Sanchez L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169037",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "14c61ef600db8e8765e8b5bba25c3b80fe32aac2f46d87f9997499d852280b3e",
       "title": "The ongoing challenge of Clostridioides difficile infection in Austria: economic evaluation of two recommended treatment pathways.",
       "publisher": "Journal of medical economics",
@@ -924,6 +1007,149 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f63b1186ca65bfe2749d3c0dc5a5ea9e99d1a3e7110255e529d64d39697b9e7e",
+      "title": "Developing a Research Agenda to Reduce Dementia-Related Stigma in Rural Communities: Findings from a World Café Workshop.",
+      "publisher": "Canadian journal on aging = La revue canadienne du vieillissement",
+      "author": "Bacsu JD",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170186",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "geroscience",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b1c49facf32e1c273096db481b00b3391b082751c9855598851032d909a9e0c3",
+      "title": "Expert Consensus on Occlusal Splint Therapy for Temporomandibular Disorders.",
+      "publisher": "The Chinese journal of dental research",
+      "author": "Cao Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170143",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a5878cf218c70a94f96394a881a1cdeb851b04874f0c37a841b822ff84c472f9",
+      "title": "AI Validation, Wearables, and the Next Frontier in Digital Therapeutics: Insights From the MedTech Conference 2026.",
+      "publisher": "Journal of medical Internet research",
+      "author": "Cuffari B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43170392",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8db3284007d28df7ae23e3d92c3d612652953a76c6acf58f763c9869b37afd74",
+      "title": "Defining the minimum cardiology-specific knowledge and skills needed for advanced pharmacist practice: a consensus study using modified nominal group technique.",
+      "publisher": "The International journal of pharmacy practice",
+      "author": "Davidson L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43165437",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "75e5ee13dafd8233daabd36e20a4b872c9194bcfc366f5749779dda6af028344",
+      "title": "Immersive and Nonimmersive Virtual Reality-Based Social Cognition Assessment in Older Adults With Neurocognitive Disorders: Delphi-Based Expert Consensus Study.",
+      "publisher": "JMIR aging",
+      "author": "Manera V",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43167198",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "geroscience",
+        "hybrid_or_online",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "62550ba8f8a89d7ef437bc37d0cba4672eebd57f03e0db3ba84a89df577243d7",
+      "title": "Artificial Intelligence in the Operating Room: The Potential of Artificial Intelligence in Redefining Surgical Training and Boosting Intraoperative Performance: Proceedings of a Multidisciplinary Expert Panel at the 2026 Academic Surgical Congress.",
+      "publisher": "The Journal of surgical research",
+      "author": "Sakowitz S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43166448",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "congress",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9f875709058f37dcfe6cb1a11f755777b1c94817826f18e5866232ca88d67087",
+      "title": "Diagnostic and therapeutic consensus for actionable genomic targets in pediatric oncology: A Portuguese Delphi panel.",
+      "publisher": "Pediatric investigation",
+      "author": "do Bom-Sucesso M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169447",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -1365,6 +1591,26 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4e274eaa942cb757fbc7d8e6a0a28358697376dbcf22fa11414b0084d81d0211",
+      "title": "Endorsement of the OMERACT core domain set for patient-centered outcomes in longitudinal observational studies (POLOS) of rheumatoid arthritis: results from a multi-step international consensus.",
+      "publisher": "Seminars in arthritis and rheumatism",
+      "author": "Carmona L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43166193",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 6",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review"
@@ -2562,6 +2808,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a415d75586ce289304d0bd4d8c1561fc7a3711f302c7aeac6e234d4cb46eb09d",
+      "title": "Elagolix for Endometriosis-Associated Pain: A Narrative Review and Indian Expert Consensus.",
+      "publisher": "Cureus",
+      "author": "Gupte S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169438",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "78d41d34b41b68ca54d6c288c25607095bc10d7b34e6673903ef95b376363e8c",
       "title": "First-line management of post-traumatic trigeminal neuropathic pain: objective consensus analysis reveals marked heterogeneity among international expert centers.",
       "publisher": "Journal of oral & facial pain and headache",
@@ -3251,6 +3520,25 @@
       "tags": [
         "needs_review",
         "us",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "28423072d08a49cccdc2b343113c0802461ff3debc14c8927e9f52c69bc4a2b0",
+      "title": "Shaping the future of speech therapy practices: An exploratory qualitative workshop study.",
+      "publisher": "Journal of fluency disorders",
+      "author": "Vaarala I",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43166027",
+      "publication_date": "2026-11-26",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 26",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
         "workshop"
       ],
       "summary": null,
@@ -8950,6 +9238,46 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "cd8a44a4c0575c7794c18584f7ebe2ff597fa100af6c508acdda7b8a67d41bdb",
+      "title": "Vitamin B12 and one-carbon biomarker assay interference: a systematic review, with a consensus-derived diagnostic algorithm proposed for Gulf primary care.",
+      "publisher": "Frontiers in molecular biosciences",
+      "author": "Alkaabi A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43168613",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cba7657ee58d01bb82ef5f8cfc624d828b6642ba1a9bc6d4877f3c43cdab444e",
+      "title": "Expert Consensus on the Use of Microfocused Ultrasound with Real-Time Visualization: Recommendations on Leveraging Visualization to Optimize Safety Throughout the Patient Treatment Journey.",
+      "publisher": "Clinical, cosmetic and investigational dermatology",
+      "author": "Park JY",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169492",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c331426b829c6ec55eed1f6602802637142ff5fa9df1041ab8e0b9c47f209743",
       "title": "[Improving research reporting in primary care: the CRISP (Consensus Reporting Items for Studies in Primary Care) StatementAprimorando o relato de pesquisa em atenção primária: a Declaração CRISP (Itens de Relato Consensuais em Estudos em Atenção Primária)].",
       "publisher": "Revista panamericana de salud publica = Pan American journal of public health",
@@ -9355,6 +9683,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "6308bc216dd107391989cf3cdc20876ed8f1200727566891cfdfdc7126af9a2d",
+      "title": "Weight-bearing computed tomography in progressive collapsing foot deformity: from nomenclature consensus to predictive surgical planning.",
+      "publisher": "Frontiers in surgery",
+      "author": "Micicoi L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43169008",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "5dd8d8e0cd1675929727f0d859ea895bd7d896d6d9940ecd5128a202fbae3dca",
       "title": "Navigating Identity Discordance Through Values-Based MentorSHIP: An Educational Workshop Anchored in a Tool From Clinical Psychology.",
       "publisher": "MedEdPORTAL : the journal of teaching and learning resources",
@@ -9368,6 +9716,26 @@
       "tags": [
         "needs_review",
         "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2d481f6104e80745b00fa15ee97eeec80c337afb23dc0e6d04606ce21cce4d8b",
+      "title": "Development of an evidence-informed international framework for pediatric multidisciplinary tumor boards: an international consensus study.",
+      "publisher": "Frontiers in oncology",
+      "author": "Puerta C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43168551",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
