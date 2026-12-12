@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-11T22:27:35Z",
-  "last_successful_collection": "2026-12-11T22:27:29Z",
+  "generated_at": "2026-12-12T21:04:44Z",
+  "last_successful_collection": "2026-12-12T21:04:36Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 18
+      "new": 8
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -1039,6 +1039,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "d4320691feada5e3ec9264036ce02bdbc269f8c737a2f654cc1bd9c3dfbefa52",
+      "title": "Risks and Rewards of Artificial Intelligence. Chiropractic Educators Research Forum (CERF), June 27, 2026.",
+      "publisher": "The Journal of chiropractic education",
+      "author": "Chiropractic Educators Research Forum",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172649",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b1c49facf32e1c273096db481b00b3391b082751c9855598851032d909a9e0c3",
       "title": "Expert Consensus on Occlusal Splint Therapy for Temporomandibular Disorders.",
       "publisher": "The Chinese journal of dental research",
@@ -1056,6 +1075,48 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a6e65a89e35ea6073d296f9251e0979a83e5e800cff26e59557c3633b249dfa1",
+      "title": "Consensus-based clinical recommendations for patient-specific subperiosteal implants in the rehabilitation of severe jaw atrophy: an international Delphi study.",
+      "publisher": "International journal of oral and maxillofacial surgery",
+      "author": "Vaira LA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173102",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "28da44dd32b2b0b745a7416166ed2065d04fdf216d14996750cc7e9c6bc6f6d3",
+      "title": "European Herbal Health Products Summit 2026: How to Ascertain Regulatory Clarity, Evidence-Based Self-Care and the Future of Herbal Medicinal Products?",
+      "publisher": "Planta medica",
+      "author": "Heinrich M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43172666",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "summit"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1135,6 +1196,49 @@
       "location_groups": [],
       "tags": [
         "congress",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "02c622dc01d9a4924ba7c040a7aefd00ffada003e211979f5e396aeba1018179",
+      "title": "Development of a Guideline for Reporting Systematic Mobile Health (mHealth) App Reviews: Consensus for APP Review Reporting Items (CAPPRRI) 2026.",
+      "publisher": "JMIR mHealth and uHealth",
+      "author": "Gasteiger N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43171320",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f27197bc553d8dc48b487e1a0328ebdafa4bb4a6182ae100365d9f771bb4b07a",
+      "title": "Challenges of pressure ulcer prevention in European hospitals: Results of a modified Delphi consensus study.",
+      "publisher": "Journal of tissue viability",
+      "author": "Kottner J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43171856",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -1577,6 +1681,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "049e6cbc750319edbb7a7c74dcec428b1376a69713d90ee1f336a0fef23d397b",
+      "title": "Update on lung transplantation: plethora of consensus statements, new insights and innovations but persisting challenges in primary graft dysfunction and postoperative complications.",
+      "publisher": "Current opinion in anaesthesiology",
+      "author": "Marczin N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43177820",
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 7",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a3eb05ed4e2f21c640d7ec37084b79bdc7a92cd8fcacd244cfe07d2870f81190",
       "title": "Semaglutide for MASLD in Japan: expert consensus and clinical algorithms from a hepatology Delphi panel.",
       "publisher": "Expert review of gastroenterology & hepatology",
@@ -1767,6 +1891,25 @@
       "tags": [
         "consensus",
         "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "80be63910eaa4850df008b409ee63092bb7224137d8bfccaf3faffd645ce5bbf",
+      "title": "JAMA Health Forum.",
+      "publisher": "JAMA health forum",
+      "author": null,
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43171078",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "forum",
         "needs_review"
       ],
       "summary": null,
@@ -3521,6 +3664,29 @@
         "needs_review",
         "us",
         "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "613f9c213cac722cc61101bb7949604b2912b49dd34a5262fbeb13a13755fed4",
+      "title": "Assessment of Pharmacotherapy-Related Donor Eligibility in European Human Milk Banks: A Cross-National Survey and Expert Consensus.",
+      "publisher": "Nutrients",
+      "author": "Kalita-Kurzyńska K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43174935",
+      "publication_date": "2026-11-26",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 26",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
