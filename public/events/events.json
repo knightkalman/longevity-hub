@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-12T21:04:44Z",
-  "last_successful_collection": "2026-12-12T21:04:36Z",
+  "generated_at": "2026-12-13T20:24:53Z",
+  "last_successful_collection": "2026-12-13T20:24:46Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 8
+      "new": 6
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -509,6 +509,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f025d729b937105625c5d498050135604838e19d54d1da6683d62a82593b97ba",
+      "title": "An Interactive Workshop to Improve Communication and Cognitive Flexibility Between Medical Students and Faculty.",
+      "publisher": "Journal of medical education and curricular development",
+      "author": "Stein C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180662",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Jan-Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e8012f9b85cca70e9fd4ed01e2a9a6d3f348ade9501f4357bed95534271b6e03",
       "title": "International Consensus Conference for Advanced Breast Cancer (ABC8): Discussion of the ABC8 Consensus in the Context of German Recommendations.",
       "publisher": "Geburtshilfe und Frauenheilkunde",
@@ -687,6 +706,29 @@
         "consensus",
         "event",
         "geroscience",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6a528ef1c1dd9e8648b8d19f320f88f3964340b9218d67c3038aa0c177b4499e",
+      "title": "Essential core competencies for new-to-practice nurses: A consensus from clinical leaders.",
+      "publisher": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+      "author": "Owens A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180312",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov-Dec",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review",
         "us"
       ],
@@ -1011,6 +1053,74 @@
       "location_groups": [],
       "tags": [
         "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "999e4a3058943de344ee2469b83246fa3e139f80863237d76123828c82a93d9b",
+      "title": "European Expert Consensus on Controversial Topics in BCG-naive High-risk Non-muscle-invasive Bladder Cancer: A Modified Delphi Study from the European Early Bladder Cancer Consensus.",
+      "publisher": "European urology oncology",
+      "author": "D'Andrea D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180377",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 12",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5a77d80ee7f267e28f4e2a71520a2e3de44ef6a2deb28d0eab09ed0be14be554",
+      "title": "NASPAG Clinical Consensus on Hormonal Medications and Adolescent Bone Health.",
+      "publisher": "Journal of pediatric and adolescent gynecology",
+      "author": "Ash M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180143",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 12",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1cf4e099477c8ff1a016629f777f1e34b91464a85b51871486b10bded27caf1c",
+      "title": "International consensus on reporting MALDI-TOF MS studies in clinical microbiology: a use-case-specific checklist.",
+      "publisher": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+      "author": "Meijer EN",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43180091",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 12",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
         "event",
         "needs_review"
       ],
@@ -2725,6 +2835,26 @@
       "publisher": "Neurogastroenterology and motility",
       "author": "Mutalib M",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42989846",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f48212ee649da07773d770202ec720439816e083be6ad1ba9ba224dc76cf0d36",
+      "title": "Assessment, Initiation, Customization, Adjustment, and Reassessment (AICAR) Consensus Statement on Personalized Loop Diuretic Therapy and Decongestion in Heart Failure: A Modified Delphi Consensus Study.",
+      "publisher": "Cureus",
+      "author": "Kumar S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43179076",
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Nov",
