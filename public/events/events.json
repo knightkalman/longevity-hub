@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-13T20:24:53Z",
-  "last_successful_collection": "2026-12-13T20:24:46Z",
+  "generated_at": "2026-12-14T23:30:24Z",
+  "last_successful_collection": "2026-12-14T23:30:16Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 6
+      "new": 9
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -344,6 +344,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c4fd7ed1505b72865f9a02033fb7d13b210515a167d5d42260e5206c19b45026",
+      "title": "Co-design of a community pharmacy-based cardiovascular diseases risk screening service: A multi-stakeholder modified e-Delphi consensus study.",
+      "publisher": "Exploratory research in clinical and social pharmacy",
+      "author": "Noorsaeed SMW",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182469",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Mar",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "60738ea10f589b479d9e2a71cc4d9eb9baca12849dbeac9fd4d77f229c98e269",
       "title": "Recommendations on the Use of Computed Tomography in Severe Asthma: A Consensus Document.",
       "publisher": "Open respiratory archives",
@@ -645,6 +665,27 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8962ff8585e9110b68786511b36aac1778d20f5788af4874ea4c9c143206252c",
+      "title": "Developing a global monitoring framework for diabetes prevention and control: a rapid review and modified Delphi consensus study.",
+      "publisher": "EClinicalMedicine",
+      "author": "Jabakhanji SB",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182244",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1061,6 +1102,128 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e582b9d409bf290b2fc37b6d6821cef1909c42bc1280d86a1a35321cb579a21d",
+      "title": "Real-World Clinical Insights into Implementing Low-Calorie Diets and Meal Replacements for Obesity and Diabesity: A Workshop-Based Descriptive Survey with Expert Commentary.",
+      "publisher": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+      "author": "Damodaran S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43184926",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 14",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "nutrition",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ddb0195b4904b0f0ceb068d7580084aec8d52be64a99fee6a3de003113574b54",
+      "title": "Consensus Guidelines: Best Practices for Detection, Assessment and Management of Suspected Acute Drug-Induced Liver Injury Occurring During Clinical Trials in Biliary Atresia.",
+      "publisher": "Drug safety",
+      "author": "Shneider BL",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43184911",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 14",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "45ded8cb788722e5d5394b03cb1f3760a3f0ecf0b410b97234b1da72fd95da9e",
+      "title": "Standardized Comprehensive Adhesion Rating (SCAR) Score: Development of a Consensus-Based Intraoperative Assessment of Intra-Peritoneal Adhesive Disease.",
+      "publisher": "Journal of the American College of Surgeons",
+      "author": "Huy TC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182008",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 14",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0246ca7d1dbd488457cee63206e254c6ed3d0e4f27d3eabd246449893f60d164",
+      "title": "HER2 Testing and Interpretation in Gynecologic Malignancies: Consensus Recommendations for Best Clinical Practice From the International Gynecologic HER2 Expert Panel.",
+      "publisher": "International journal of gynecological pathology : official journal of the International Society of Gynecological Pathologists",
+      "author": "Buza N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182936",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 14",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4ed8a4b38bc26c80fe259b33eb63a327b933acde2c350c310ca24bc8e8cc8f21",
+      "title": "Filling the gaps in neurogenic lower urinary tract dysfunction guidelines: an International Neuro-Urology Society Delphi consensus.",
+      "publisher": "BJU international",
+      "author": "Werneburg GT",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43182147",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 13",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2cc1befc33ea3b07b9cfd6d06d90c76e34322ba45c062bcf98183533f31f3cdd",
+      "title": "AI scribes in primary care: a multi-country, mixed-methods deliberative workshop study.",
+      "publisher": "International journal of medical informatics",
+      "author": "Alboksmaty A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181144",
+      "publication_date": "2026-12-13",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 13",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "999e4a3058943de344ee2469b83246fa3e139f80863237d76123828c82a93d9b",
       "title": "European Expert Consensus on Controversial Topics in BCG-naive High-risk Non-muscle-invasive Bladder Cancer: A Modified Delphi Study from the European Early Bladder Cancer Consensus.",
       "publisher": "European urology oncology",
@@ -1227,6 +1390,26 @@
         "europe",
         "needs_review",
         "summit"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d2420fadb2bdef93c5a4a2057936f03c1d8458843f0dd326f3d5e681315940ce",
+      "title": "Adverse event co-reporting clusters in schizophrenia reports with and without recorded lipid-lowering therapy: a FAERS consensus clustering analysis.",
+      "publisher": "Psychiatry research",
+      "author": "Sun X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43181210",
+      "publication_date": "2026-12-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
