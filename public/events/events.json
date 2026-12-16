@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-14T23:30:24Z",
-  "last_successful_collection": "2026-12-14T23:30:16Z",
+  "generated_at": "2026-12-16T01:36:07Z",
+  "last_successful_collection": "2026-12-16T01:35:58Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 9
+      "new": 10
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -651,6 +651,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8bab2850424c81591e858af4b2180d8190f0dcb256c03f00f44fb0c42f31132e",
+      "title": "An AI Competency Framework for Emergency Medicine: A Multiphase Consensus Process.",
+      "publisher": "AEM education and training",
+      "author": "Preiksaitis C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43189423",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "89fd37147d64699d0d1547fe24d3109b90c2c27b9f8142077191b19a63d81dea",
       "title": "Optimizing early and locally advanced NSCLC: A Portuguese expert consensus on treatment pathways.",
       "publisher": "Pulmonology",
@@ -1102,6 +1122,129 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f18476ea6eb4b791cfe15260bb99f39d64c02aedd005d4019c16ece95d081b1e",
+      "title": "Axial Spondyloarthritis Clinical Research Year in Review: SPARTAN 2026 Annual Meeting Proceedings.",
+      "publisher": "Current rheumatology reports",
+      "author": "Barnard B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43187923",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9a55f53a82c61a08038379f7a2a60ca2f83071bac29eba39a59202a5e59d87dc",
+      "title": "Systematic Review and Meta-Analysis of the Comparative Efficacy, Techniques, and Pregnancy Implications of Native Tissue Hysteropexy for Primary Uterovaginal Prolapse: An Analysis from the U-POP Conference.",
+      "publisher": "International urogynecology journal",
+      "author": "Brennand EA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43190771",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "43793fede914cd3a3bef8591d55a621451948c804a8b23b89cedf49201675936",
+      "title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery (ESTES).",
+      "publisher": "The journal of trauma and acute care surgery",
+      "author": "Powell EK",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191224",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "315b4967953220bf7ffddc1cde7ad771e1b18eabb1325a668f85ee1afaccc76b",
+      "title": "Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis.",
+      "publisher": "Anaesthesia",
+      "author": "Memtsoudis SG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43189071",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3072cb587be4a4a3085280b5461f0b059d83c6ac6f50c78d64930aea046d9455",
+      "title": "Consensus-based recommendations for evaluation after stillbirth: A narrative review from the stillbirth Society of India.",
+      "publisher": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+      "author": "Ram U",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191363",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2536f81fe0010944ae62cbe662c28538fb036966ee5b58bb031f9e7fd12b082c",
+      "title": "Perception of psychological distress in chronic sarcoidosis: A survey among physicians at the 5th National Sarcoidosis Congress 2026.",
+      "publisher": "Sarcoidosis, vasculitis, and diffuse lung diseases : official journal of WASOG",
+      "author": "Tana C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191235",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "congress",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e582b9d409bf290b2fc37b6d6821cef1909c42bc1280d86a1a35321cb579a21d",
       "title": "Real-World Clinical Insights into Implementing Low-Calorie Diets and Meal Replacements for Obesity and Diabesity: A Workshop-Based Descriptive Survey with Expert Commentary.",
       "publisher": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
@@ -1243,6 +1386,29 @@
         "event",
         "needs_review",
         "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "868516eb4e84347a334eabca523fda795ef5a3c6eb7fc930a3661895ab85342f",
+      "title": "Building equity in biobanking and precision medicine - a Delphi consensus study within the Malian-German Network.",
+      "publisher": "International journal for equity in health",
+      "author": "Winter L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43188229",
+      "publication_date": "2026-12-12",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 12",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -4232,6 +4398,26 @@
       "location_groups": [],
       "tags": [
         "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "073424256f6abb6c3e9649f0b902cb0cbbd7fa75d996921afbe480b365c198c5",
+      "title": "Development of Consensus-based Interview Items for Long-term Follow-up Clinics After Hematopoietic Stem Cell Transplantation: A Delphi Study.",
+      "publisher": "Blood cell therapy",
+      "author": "Yamahana R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43189730",
+      "publication_date": "2026-11-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 25",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -9690,6 +9876,25 @@
       "tags": [
         "conference",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ef7248f44b4e5fd76d1daedb838f240e00f8199ca104b486714d8cdd0484491d",
+      "title": "Sustainable training and implementation approaches for public health pathogen genomics: review and workshop report.",
+      "publisher": "Frontiers in public health",
+      "author": "Howden BP",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43190121",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
