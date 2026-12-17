@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-16T16:20:17Z",
-  "last_successful_collection": "2026-12-16T16:20:07Z",
+  "generated_at": "2026-12-17T11:56:30Z",
+  "last_successful_collection": "2026-12-17T11:56:20Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 12
+      "new": 14
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "pubmed_events_europe",
@@ -564,6 +564,26 @@
         "conference",
         "consensus",
         "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d9d0d622899163b37f76894eafc12162f4c82328ad7602c3f96100f0932e67a3",
+      "title": "Leadership Consensus of Priorities for Psychological Health and Safety Workforce Retention in Long-Term Care Homes: A Delphi Study.",
+      "publisher": "Nursing & health sciences",
+      "author": "Calver J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199160",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -1122,6 +1142,161 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a999d423b4f0ddc4fc688c0110c0f981c2396d19e48d1a2c5126c14085df54bf",
+      "title": "The 4th ISTC Medical Symposium (Pfullendorf, Germany): Closing the Gap: Clinical and Operational Lessons.",
+      "publisher": "Journal of special operations medicine : a peer reviewed journal for SOF medical professionals",
+      "author": "Chialà O",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200142",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "582a8d75ad5eac19b20329db0f823baffee26f581a4778905ac1cb1679f9a101",
+      "title": "Consensus statements for infection prevention and control in primary ciliary dyskinesia foundation clinical and research centers network sites: a modified Delphi study.",
+      "publisher": "Infection control and hospital epidemiology",
+      "author": "Carr KA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200187",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f8857daac82ba44516937a54a6960b055a077c4ed4cd59aac8a90029ce7dba3f",
+      "title": "Rapidly progressing weakness, cognitive impairment and visual disturbance in a patient with a known inflammatory disorder: Association of British Neurologists 2026 clinicopathological conference.",
+      "publisher": "Practical neurology",
+      "author": "Innes SCN",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199249",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b80f129e4a2b9977fa59383fb04401b33f1473749831a06586f9b82de18d872f",
+      "title": "Framework for the Development of a Home-Based Exercise Intervention for Children and Adolescents With Hypertrophic Cardiomyopathy: A Delphi Consensus of Experts on Safety and Acceptability.",
+      "publisher": "Journal of the American Heart Association",
+      "author": "Fortin-Moore CO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196514",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ad845aa9e317fd6e51055e1c500a560eead5296e3357d97ce66e5352abbc57b3",
+      "title": "Evaluating participants' perceptions and experiences of a moulage-based simulation workshop.",
+      "publisher": "Radiography (London, England : 1995)",
+      "author": "Lockwood P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199311",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "208fce19fdece5d1d111945d6181b4e9df15f223bcab44469e1468e2f27ee4c4",
+      "title": "Delphi Consensus Statement: Management of Common Invasive Fungal Infections in Adult Solid Organ Transplant Recipients in India.",
+      "publisher": "Mycopathologia",
+      "author": "Sethuraman N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43197149",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1b82ee5e77256a787a8450b5ca7a787756789270e67a1d01165fd9436faad39f",
+      "title": "Consensus Recommendations on Home Ventilation Transition and Weaning in Bronchopulmonary Dysplasia, Results from a Delphi Survey.",
+      "publisher": "Annals of the American Thoracic Society",
+      "author": "Bansal M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199776",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "159d52b35dd61591587696d0a1b4cc0c1e8373336e97ee8bcbc9a39d62bb1e06",
       "title": "[Expert consensus on vaccination in immunocompromised adults (2027 edition)].",
       "publisher": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
@@ -1293,6 +1468,26 @@
       "publisher": "Ophthalmology. Retina",
       "author": "Tsui E",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43192765",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "49139c5362036ac688383012e2975c06a67e9839575fa3603412aff679f203c6",
+      "title": "[Expert consensus on full-scenario rescue and management of acute exacerbations of bronchial asthma in adults (2026 edition)].",
+      "publisher": "Zhonghua yi xue za zhi",
+      "author": "Airway Inflammatory Diseases Working Committee of the Beijing Society of Immunology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199220",
       "publication_date": "2026-12-15",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 15",
@@ -2033,6 +2228,29 @@
         "event",
         "needs_review",
         "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "218bf9d28c72fe10ef840dd9176ae3a7bbe49ace9cbcb9dc60a6972d1d903c51",
+      "title": "Identification of epidemic emergence scenarios and associated countermeasures in France: A multidisciplinary expert panel consensus using the RAND/UCLA appropriateness method.",
+      "publisher": "Journal of infection and public health",
+      "author": "Guindo Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43198298",
+      "publication_date": "2026-12-09",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 9",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -3300,6 +3518,26 @@
       "tags": [
         "consensus",
         "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5952a980e9f1b8fad9e0112f2b7c717ec288f2d622910d83a1643fe17ac23e8b",
+      "title": "[Expert consensus on the diagnosis and treatment of systemic lupus erythematosus comorbid with depressive disorder (2026)].",
+      "publisher": "Zhonghua nei ke za zhi",
+      "author": "Rheumatology Branch of the Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199206",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -7879,6 +8117,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "6ebd1e8697661ff09404811b7748d0b854c7ca859b98a28c89a28861d23f3e8d",
+      "title": "Reporting and interpretation of respiratory metagenomic results in clinical practice: a systematic review and consensus guidelines from the UK NHS Respiratory Metagenomics Network.",
+      "publisher": "Communications medicine",
+      "author": "Snell LB",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43199481",
+      "publication_date": "2026-11-03",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 3",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "69d40755d1e12dc72b07fc15c9fce2bb35181d06fe61904179eb26a37f7a9b4b",
       "title": "Consensus-based guidelines for Clinical Nurse Specialists providing psychological support in cancer care: A modified Delphi study.",
       "publisher": "European journal of oncology nursing : the official journal of European Oncology Nursing Society",
@@ -10265,6 +10523,30 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "bf93bdf40843091d3d36aed0fcc3bff559743755618c2a5f3481b503ca3a4014",
+      "title": "Healthcare transition & role of pharmacist in obesity care delivery in Saudi Arabia: expert consensus.",
+      "publisher": "Journal of pharmaceutical policy and practice",
+      "author": "Alshennawi M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195990",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b19b512313c02df6dff642c2e5b8948f507bd326e90b652ab5a26d74f540a27e",
       "title": "Duration of surfactant administration and its impact on stabilisation of vital parameters in very preterm neonates <28 weeks of gestational age (SurfStab): 1 min versus 5 min-study protocol for a prospective randomised-controlled phase IV trial.",
       "publisher": "Frontiers in pediatrics",
@@ -10680,6 +10962,29 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "546cbb4d86bf75b6a03f303b971cb1e4fa5bdf0bf0b040e1b8d199e4e4f8f782",
+      "title": "Delirium in surgical and trauma patients requiring intensive care: an American Association for the Surgery of Trauma critical care committee consensus document.",
+      "publisher": "Trauma surgery & acute care open",
+      "author": "Anderson J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195769",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
       ],
       "summary": null,
       "evidence_notes": null,
