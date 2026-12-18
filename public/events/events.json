@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-17T11:56:30Z",
-  "last_successful_collection": "2026-12-17T11:56:20Z",
+  "generated_at": "2026-12-18T11:38:35Z",
+  "last_successful_collection": "2026-12-18T11:38:27Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 14
+      "new": 28
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -633,6 +633,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c08a7ea0a334ddb4d37b94bccf75be47d914f3769f2419f6f2fc234b91b02bff",
+      "title": "Arabic Translation and Multinational Expert Review of the Global Consensus Statement on Simulation-Based Practice in Healthcare.",
+      "publisher": "Saudi medical journal",
+      "author": "Mosher CJ",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43208622",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ae0f07969e4f3e454f464e798ca701152454eed204340ae98baa3c14147e0bac",
       "title": "Announcing the 19th International Congress on Circumpolar Health.",
       "publisher": "International journal of circumpolar health",
@@ -1122,6 +1142,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "08bae46da090daa075da38d27a2c3905b7e5b3a97837eaa087598f5bef276a62",
+      "title": "CIMT 2026: Report on the 23rd Annual Meeting of the Association for Cancer Immunotherapy.",
+      "publisher": "Human vaccines & immunotherapeutics",
+      "author": "Keiner H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204511",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "05fb1f81fab9f1a63f5b8945ac0019dde0f025628cf2660e5bfd7338dbfd5ecb",
       "title": "Once-Daily Modified-Release Pregabalin in Peripheral Neuropathic Pain: A Relevant Addition to Future Consensus Updates.",
       "publisher": "CNS neuroscience & therapeutics",
@@ -1136,6 +1175,48 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cc41b824c6612457406b57e1c09ca94cffa4e22d9a9988b76a423729cc0fc6c2",
+      "title": "Identifying Advocacy Priorities for Bleeding Disorders Among Stakeholders in Ten Eastern Mediterranean Countries: A Structured Consensus-Building Exercise.",
+      "publisher": "Haemophilia : the official journal of the World Federation of Hemophilia",
+      "author": "Gouider E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43207358",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bba268b2f559b8a4221ebfcd2938264867ae36c03c49adf0da8d800d0dc2fc2d",
+      "title": "Identifying Research Priorities for CKD: A Report of a Scientific Workshop With Patients, Caregivers and Health Professionals.",
+      "publisher": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+      "author": "Coghlan D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43205535",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "us",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1169,6 +1250,65 @@
       "publisher": "Infection control and hospital epidemiology",
       "author": "Carr KA",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200187",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1b6173fdf4e2325b4c987436c27e08d9aa49d2f81bb58ee29b17bceeefd13725",
+      "title": "Beyond IPSS? International Delphi Consensus and clinical scenario-based evaluation of the International Bladder and Prostate Symptom Score.",
+      "publisher": "Minerva urology and nephrology",
+      "author": "Manfredi C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43202467",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "175198e623c4cd0f8d4540a36fc6ba087c81d3e37cf3f144bbbe990bad74357c",
+      "title": "The Virginia Public Health Summit on Cancer: A Model for Statewide Leadership Engagement in Cancer Equity.",
+      "publisher": "Journal of public health management and practice : JPHMP",
+      "author": "Tossas KY",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203764",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "summit"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1025684b8f2d27f2ad173d874926edbe55dc4d505e775b13b77967bfa1175f2c",
+      "title": "Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer.",
+      "publisher": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+      "author": "Mok TSK",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43205834",
       "publication_date": "2026-12-17",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 17",
@@ -1251,6 +1391,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "240aba946bc748c7c226d8a0d67d59a5bb67451039a9e74fb6c17140255db962",
+      "title": "Assessment of photographic ulcer recognition and analysis in systemic sclerosis evaluation (APPRAISE): expert consensus on ulcer boundaries using expert mark-up and machine learning approach.",
+      "publisher": "Rheumatology (Oxford, England)",
+      "author": "Madenidou AV",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203144",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "208fce19fdece5d1d111945d6181b4e9df15f223bcab44469e1468e2f27ee4c4",
       "title": "Delphi Consensus Statement: Management of Common Invasive Fungal Infections in Adult Solid Organ Transplant Recipients in India.",
       "publisher": "Mycopathologia",
@@ -1325,6 +1488,29 @@
       "publisher": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
       "author": "Rhinology Group, National Medical Quality Control Center of Otorhinolaryngology",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43194396",
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 16",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "097c51fbfcde05d3b9de75616d144570dc8f7602e66d32bf3946fa95d79d4818",
+      "title": "Updated recommendations for management of cancer therapy-related dermatologic adverse events in Asian patients: A JASCC multidisciplinary consensus.",
+      "publisher": "The oncologist",
+      "author": "Iimura Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43203215",
       "publication_date": "2026-12-16",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 16",
@@ -1456,6 +1642,30 @@
       "tags": [
         "consensus",
         "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "838c5dc22eba9536de5c5b4e12e3da9af78add254c0a698a7200f8a5ab4d75e2",
+      "title": "Chinese Expert Consensus on the Role and Clinical Application of NAD(+) in Aging-Related Diseases (2026 Edition).",
+      "publisher": "Aging medicine (Milton (N.S.W))",
+      "author": "Youshuo L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43201591",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "geroscience",
         "needs_review"
       ],
       "summary": null,
@@ -1664,6 +1874,30 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b8701618f33837a466c33c7a465c384eeee6eddafa74812c60d69fb7a2070e5b",
+      "title": "Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases.",
+      "publisher": "Molecular genetics and metabolism",
+      "author": "Brassier A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43206284",
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 14",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1963,6 +2197,27 @@
         "europe",
         "needs_review",
         "summit"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "13184bde946ad3468534e3ab4c5d3691c265d74eff624937a903b37074f662e9",
+      "title": "Lipoprotein(a) in clinical practice: an expert consensus and practical algorithm for testing and management.",
+      "publisher": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
+      "author": "Sabouret P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43205269",
+      "publication_date": "2026-12-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 11",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -3580,6 +3835,26 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0431543141418b2e5a2df3cf58826a9f6b504f806f7ce99ccbe17ff184e912e7",
+      "title": "Managing menopause in the context of liver health: An expert consensus statement.",
+      "publisher": "Maturitas",
+      "author": "Lambrinoudaki I",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204969",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
         "event",
         "needs_review"
       ],
@@ -11064,6 +11339,27 @@
       "tags": [
         "forum",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0442719931724159c07ae1d36d8ad61a387e869651711e3fac19b603887358ff",
+      "title": "Development of a dietary quality index for residents in Xizang: a Delphi consensus study.",
+      "publisher": "Frontiers in nutrition",
+      "author": "Zhang X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43200987",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
