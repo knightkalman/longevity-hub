@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-18T11:38:35Z",
-  "last_successful_collection": "2026-12-18T11:38:27Z",
+  "generated_at": "2026-12-19T11:02:06Z",
+  "last_successful_collection": "2026-12-19T11:01:57Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 28
+      "new": 7
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -1181,6 +1181,68 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8e9a0ea99fb9ced5350b69d2d69d732124b9c9255b9be3a68b2b5433ad548015",
+      "title": "International Single-Port Colorectal Data Registry: A Modified Delphi Consensus Creating a Data Registry for SP Robotic Colorectal Surgery.",
+      "publisher": "Diseases of the colon and rectum",
+      "author": "Moscovici A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43208982",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 18",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "58ed639e48ec776d65e52830aca445439156c88188a97583bfec4fc50e755ee7",
+      "title": "CSF diagnostics in psychiatry: international consensus-based recommendations for clinical practice.",
+      "publisher": "The lancet. Psychiatry",
+      "author": "Hansen N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211647",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 18",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3c5221827648ef54ce3c3d99092931fc5d609b5595a9affaa4ab200c4f42aba1",
+      "title": "Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report.",
+      "publisher": "American journal of respiratory and critical care medicine",
+      "author": "Ho JC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43209816",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 18",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "summit",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "cc41b824c6612457406b57e1c09ca94cffa4e22d9a9988b76a423729cc0fc6c2",
       "title": "Identifying Advocacy Priorities for Bleeding Disorders Among Stakeholders in Ten Eastern Mediterranean Countries: A Structured Consensus-Building Exercise.",
       "publisher": "Haemophilia : the official journal of the World Federation of Hemophilia",
@@ -1223,6 +1285,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "b8ebf92f5945c426184f4c168349b5f93ff40d8ebf32448bc559bf7f71e3a39c",
+      "title": "Clinical usefulness and limitations of implementing measurements of oral anticoagulant drugs in cardiovascular diseases. A clinical consensus statement of the ESC Working Group on Cardiovascular Pharmacotherapy and the ESC Working Group on Thrombosis.",
+      "publisher": "European heart journal. Cardiovascular pharmacotherapy",
+      "author": "Gouin-Thibault I",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43213304",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a999d423b4f0ddc4fc688c0110c0f981c2396d19e48d1a2c5126c14085df54bf",
       "title": "The 4th ISTC Medical Symposium (Pfullendorf, Germany): Closing the Gap: Clinical and Operational Lessons.",
       "publisher": "Journal of special operations medicine : a peer reviewed journal for SOF medical professionals",
@@ -1239,6 +1324,45 @@
         "europe",
         "needs_review",
         "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "6890050423dbeb1aa055bb658423b8c647e2c777b7af557e2e24d9f19c122b20",
+      "title": "Investigating bias-aware expert consensus in a resource-constrained zebrafish brain segmentation.",
+      "publisher": "Computer methods and programs in biomedicine",
+      "author": "Jena A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43211365",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "588ec4fcc83686c0a26f22f563b9af260055ec0fb315c94835b62f00065cf0d4",
+      "title": "Creating a Forum to Support DNP-Prepared Nurses and Practice Within a Children's Hospital.",
+      "publisher": "Journal of doctoral nursing practice",
+      "author": "DiGerolamo KA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43212036",
+      "publication_date": "2026-12-17",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 17",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "forum",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -5679,6 +5803,26 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "41c34396529444996b3a4928d4ca705f8c2236ec427132f7d06fb132c3271f91",
+      "title": "Diagnosis and management of acute coronary syndromes in Africa: An expert consensus statement.",
+      "publisher": "Cardiovascular journal of Africa",
+      "author": "Kumar AS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43210651",
+      "publication_date": "2026-11-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 20",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review"
