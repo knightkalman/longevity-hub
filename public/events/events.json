@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-19T11:02:06Z",
-  "last_successful_collection": "2026-12-19T11:01:57Z",
+  "generated_at": "2026-12-20T11:13:03Z",
+  "last_successful_collection": "2026-12-20T11:12:51Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 7
+      "new": 3
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "pubmed_events_europe",
@@ -175,6 +175,30 @@
         "needs_review"
       ],
       "summary": "A premier international scientific conference presenting cutting-edge research on molecular and cellular pathways modulating the biology of aging.",
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fce28c345d1c05b3fa33468f308d1a61fd4c57c513fe775dba99f51dcfe6218c",
+      "title": "Development and evaluation of a conceptual framework for the economic evaluation of Advanced Practice Nursing in ambulatory care: A mixed-method study protocol.",
+      "publisher": "International journal of nursing studies advances",
+      "author": "Reisinger M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217367",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jun",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review",
+        "vienna"
+      ],
+      "summary": null,
       "evidence_notes": null,
       "review_state": "candidate"
     },
@@ -548,6 +572,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ef55a91e1b9194c2d512fcfb58bd68191538a6147b22c0b26a549a6813e4269e",
+      "title": "Actionable guidance for the secondary use of real-world hospital data with a focus on health technology assessment: a Delphi consensus statement.",
+      "publisher": "EClinicalMedicine",
+      "author": "Tittel KA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214381",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e8012f9b85cca70e9fd4ed01e2a9a6d3f348ade9501f4357bed95534271b6e03",
       "title": "International Consensus Conference for Advanced Breast Cancer (ABC8): Discussion of the ABC8 Consensus in the Context of German Recommendations.",
       "publisher": "Geburtshilfe und Frauenheilkunde",
@@ -582,6 +626,29 @@
       "location": "other",
       "location_groups": [],
       "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d8604bb1fa5b8cd847f4a35e7e5030cbb0bcab4dd996e8e56944b845f4d9f2c4",
+      "title": "Chinese Expert Consensus on the Clinical Application of Antibody-Drug Conjugates in the Treatment of Malignant Tumors (2026 Edition).",
+      "publisher": "Cancer innovation",
+      "author": "Li L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214327",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
         "consensus",
         "event",
         "needs_review"
@@ -10916,6 +10983,25 @@
         "event",
         "needs_review",
         "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c0c0522ba5bf62c790fc3901dfd650119b2f28db58d1351cafd94926aa39986c",
+      "title": "Report from the fifth international last aid conference: Innovative ways in last aid for caring communities in Liechtenstein September 2026.",
+      "publisher": "Palliative care and social practice",
+      "author": "Bollig G",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43214067",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
