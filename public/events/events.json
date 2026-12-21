@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-20T11:13:03Z",
-  "last_successful_collection": "2026-12-20T11:12:51Z",
+  "generated_at": "2026-12-21T13:35:06Z",
+  "last_successful_collection": "2026-12-21T13:34:56Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,13 +17,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 3
+      "new": 7
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "pubmed_events_europe",
@@ -451,6 +451,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a0ff4a839f3750b351f611d54b9de2fe9e53cda8ef3f7df6e43684815f312f49",
+      "title": "Delphi Consensus Framework for Glomerular Disease Centers of Excellence.",
+      "publisher": "Kidney international reports",
+      "author": "Ghozloujeh ZG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219590",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jan",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "92ebc9eb75f23cf78e8dfbdca271dcfcdf890a5ca0aebebeccc529753afb9f24",
       "title": "Clinical applications and evidence gaps in spatially fractionated radiotherapy: A systematic scoping review to inform clinical consensus development.",
       "publisher": "Clinical and translational radiation oncology",
@@ -491,6 +511,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "16668cd779e0df5c5498858af448378978c39577d5b9ef9110d50368c402abf1",
+      "title": "Multi-institutional characterization. and consensus recommendations for T1 and T2 mapping methods on the 1.5 T MR-linac from the MR-linac consortium.",
+      "publisher": "Physics and imaging in radiation oncology",
+      "author": "van der Bijl E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219525",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jan",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "09fcdb29d3726901d4279fb7677994c62df3884394e9f6a17efe74f18977b09b",
       "title": "ESTRO consensus recommendations for high dose rate interstitial liver brachytherapy.",
       "publisher": "Clinical and translational radiation oncology",
@@ -499,6 +539,26 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2027 Jan",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a975f3134967b34013dcfecf0cb6c074f5fc786938b6286caef9f83e49f4b562",
+      "title": "Consensus guidelines for the management of pregnant women with moderate to severe traumatic brain injury in countries with limited resources.",
+      "publisher": "Brain & spine",
+      "author": "Prabhakar H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219748",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2027",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -1242,6 +1302,74 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d52043c95b66e2b61c4e75f17fbb2de81919b0d53c01914fa96e36d382a01586",
+      "title": "The 2026 formal EU-Asian consensus on the management of meniscus ramp lesions and root tears: An ESSKA-APKASS initiative. Part I. Ramp lesions.",
+      "publisher": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+      "author": "Pujol N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219253",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 21",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1b6f1b6f266b3ef624eb9d9575d7e65ba33481e00317deaeb81fb8800b68b081",
+      "title": "[Expert consensus on step-down pharmacotherapy for moderate-to-severe allergic rhinitis].",
+      "publisher": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+      "author": "Expert Consensus Task Force on Step‑Down Pharmacotherapy for Moderate‑to‑Severe Allergic Rhinitis",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43218277",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 19",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "dbc3f9a7a476c5d98cb15909d59472ae9cdfddeb089940b24f14a445cd1a990e",
+      "title": "Health Equity and Actionable Disparities in Stroke: Understanding and Problem-Solving Symposium on Reaching the Unreached.",
+      "publisher": "Journal of the American Heart Association",
+      "author": "Bettger JP",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43218216",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 18",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "needs_review",
+        "symposium",
+        "us"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -11042,6 +11170,27 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bd36c19deb437d73057c475a212f64b3fd845c2bcdee45059e127d738444baef",
+      "title": "Developing a Structured Perioperative Nutrition Management Programme for Colorectal Cancer Patients Based on the Nutrition Care Process Model: An Evidence-Based Delphi Consensus Study.",
+      "publisher": "Journal of multidisciplinary healthcare",
+      "author": "Tan S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219432",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review",
