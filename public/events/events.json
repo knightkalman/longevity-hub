@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-21T13:35:06Z",
-  "last_successful_collection": "2026-12-21T13:34:56Z",
+  "generated_at": "2026-12-22T12:59:49Z",
+  "last_successful_collection": "2026-12-22T12:59:38Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -1308,6 +1308,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "dcfed637ef3329f1aa6760a5fd9928e321a428e44d2b883afe9011e6f5154b14",
+      "title": "Consensus-Endorsed Interventions for Strengthening Interprofessional Collaboration in Trauma Care: A Nominal Group Study.",
+      "publisher": "Journal of trauma nursing : the official journal of the Society of Trauma Nurses",
+      "author": "Lapierre A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223541",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "d52043c95b66e2b61c4e75f17fbb2de81919b0d53c01914fa96e36d382a01586",
       "title": "The 2026 formal EU-Asian consensus on the management of meniscus ramp lesions and root tears: An ESSKA-APKASS initiative. Part I. Ramp lesions.",
       "publisher": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
@@ -1325,6 +1345,89 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9f3d7eeff9366a5b51f9eb6c46453cb6a6d1f12966547b8baea3df98b7175760",
+      "title": "From Evidence To Engagement: A Tutorial On Strategic Health Research Dissemination From The SUMMIT Trial.",
+      "publisher": "Journal of medical Internet research",
+      "author": "Lawson AS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222675",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 21",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "summit"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9bb83944130070c5a63c2111b2bdb1164d13411b221c58425f86bbc1e5bb1edd",
+      "title": "Novel tumor-infiltrating lymphocyte therapy in solid tumors: clinical advances and latest updates from the 2026 ASCO annual meeting.",
+      "publisher": "Experimental hematology & oncology",
+      "author": "Wang W",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43224516",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 21",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "59fe6f570cc81acbfd967615756edfbedea53309f760683d95ac280c5084d328",
+      "title": "[Accreditation of the complete blood count: new good-practice recommendations from a French national community-hospital consensus (GFHC-LABAC-CHH-SSA). Part 1: preanalytical phase].",
+      "publisher": "Annales de biologie clinique",
+      "author": "Coudrey-Pérez B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222238",
+      "publication_date": "2026-12-21",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 21",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f4203c8200ac74df06680712be824b473ad11ecd2fa22046e745926a70acf1a3",
+      "title": "Charting a Sustainable Future in Electrophysiology: Proceedings from the EHRA Summit.",
+      "publisher": "Europace : European pacing, arrhythmias, and cardiac electrophysiology : journal of the working groups on cardiac pacing, arrhythmias, and cardiac cellular electrophysiology of the European Society of Cardiology",
+      "author": "Scherr D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43220043",
+      "publication_date": "2026-12-19",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 19",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "summit"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -8712,6 +8815,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "6a3b4e5e3689d4e7122198d50ef928c7a73137e384f52cb3080f5d880870505e",
+      "title": "World Workshop on Oral Medicine IX: a consensus-based core oral medicine curriculum for predoctoral dental students.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Azzi L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43223760",
+      "publication_date": "2026-11-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e5c613d8868d0a65a0cf0a9ad9890f41072d9c648a79d6dc504988a2d4bcd28e",
       "title": "World Workshop on Oral Medicine IX (WWOM IX): a scoping review of global predoctoral oral medicine education.",
       "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
@@ -9028,6 +9151,26 @@
         "event",
         "needs_review",
         "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9a2453cfeba3e256c26bdea23e49e0e1d6bbfa72069aebe9da4db8f0531948b9",
+      "title": "Consensus Panel to Generate Practical Recommendations for Transitioning Patients With Pulmonary Arterial Hypertension From Parenteral Prostacyclins to Oral Selexipag.",
+      "publisher": "Pulmonary circulation",
+      "author": "Elwing JM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43225450",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Oct",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
