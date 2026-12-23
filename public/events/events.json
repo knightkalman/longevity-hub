@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-22T12:59:49Z",
-  "last_successful_collection": "2026-12-22T12:59:38Z",
+  "generated_at": "2026-12-23T12:43:10Z",
+  "last_successful_collection": "2026-12-23T12:42:56Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 7
+      "new": 9
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -818,6 +818,30 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a9bc5dab007d427c3995c6f8063a1f690374df3da52277cf8f5f152c68a650d1",
+      "title": "The Varanasi Declaration 2026: an India-specific consensus policy framework for integrated cardiovascular-kidney-metabolic care.",
+      "publisher": "The Lancet regional health. Southeast Asia",
+      "author": "Mishra A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229893",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "8bab2850424c81591e858af4b2180d8190f0dcb256c03f00f44fb0c42f31132e",
       "title": "An AI Competency Framework for Emergency Medicine: A Multiphase Consensus Process.",
       "publisher": "AEM education and training",
@@ -1225,6 +1249,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "18fc8dd03510c02a60b0a67528abd86611bf5232f9897b2960d1ed6d010acf68",
+      "title": "Operational guidelines for kidney swap transplantation in India: an ISOT-NOTTO Delphi consensus.",
+      "publisher": "The Lancet regional health. Southeast Asia",
+      "author": "Kute VB",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229907",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "17b359ff46d10442637ed0047e394dd93541b331a14686b66dce87eac279ff04",
       "title": "One consensus, many perspectives: Exploring demographic variability in the FALCON study.",
       "publisher": "BJUI compass",
@@ -1322,6 +1369,91 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bda61ed6cb4e0ac20b7228cf43c10113d950606aaf269a027b79e0ef4b2e598b",
+      "title": "Multidisciplinary Consensus Guidance on the Assessment and Management of Female Chronic Idiopathic Urinary Retention/Fowler's Syndrome: The CURATE Project.",
+      "publisher": "Neurourology and urodynamics",
+      "author": "Panicker JN",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43226436",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b982496321f0c0c7cd3d736a0fa79258db8a2ac0053efa683a2bfbc508903543",
+      "title": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis.",
+      "publisher": "Bone",
+      "author": "Grøvle L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228175",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7e255af30a6de6bcddbe294e38aca755b6a0c2108008677e997a27c58f5d0037",
+      "title": "Management of Patients with Metastatic Prostate Cancer. Report from the 2026 Advanced Prostate Cancer Consensus Conference (APCCC).",
+      "publisher": "Annals of oncology : official journal of the European Society for Medical Oncology",
+      "author": "Gillessen S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228320",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "conference",
+        "consensus",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "671957f95ff5ac12d00ceb83a93d200e860d94f9afacfd9036dfea8b71baf6e6",
+      "title": "Mixture toxicity from mechanistic studies to regulatory assessment: - Highlights of the German Pharm-Tox Summit (GPTS) 2026.",
+      "publisher": "Toxicology",
+      "author": "Haßmann U",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228031",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "summit"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -4456,6 +4588,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ce4efb73de30ae00206a59473d1147f652fd55cddacc72090ee8c8578f6d4e57",
+      "title": "Consensus-Based Framework for Peripartum Maternal Self-Care Education: A Delphi Study in Turkana County, Kenya.",
+      "publisher": "Rwanda journal of medicine and health sciences",
+      "author": "Abwao R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43229940",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "cb7b2fd1205cddcf2a07d0bf0abe26c62f9bc16ea9c580bd74361214190f16be",
       "title": "Effectiveness of Workshop-Based Versus Traditional Practical Modules in Teaching Maitland Mobilization to Physiotherapy Students: A Quasi-experimental Comparative Study.",
       "publisher": "Cureus",
@@ -7322,6 +7474,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "b5a1f544917ea7f537ff32dd5bc88b08ba10911604f68f8fcf3d2656720ac340",
+      "title": "World workshop on oral medicine IX: development of a core outcome set for burning mouth syndrome: the patient perspective.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Venda Nova C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228610",
+      "publication_date": "2026-11-12",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 12",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a58fda233c3aeb750726e86b65ca1e4a5f3a4fbbeca17d893352d05b395c65e2",
       "title": "International Delphi Consensus on the Use of Near-infrared Spectroscopy for Wound Care and Procedural Decision-making, With Adjunctive Workflow and Time Analysis.",
       "publisher": "Advances in skin & wound care",
@@ -7834,6 +8005,26 @@
         "europe",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d5cb7b3e5e6bc903c784e98229659edc67f3da4277605a5a3a827ca02fbdb0f8",
+      "title": "World Workshop on Oral Medicine IX: development of a core outcome set for burning mouth syndrome: a consensus study.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Dafar A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43228611",
+      "publication_date": "2026-11-10",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 10",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
