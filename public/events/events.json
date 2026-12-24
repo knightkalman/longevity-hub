@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-23T12:43:10Z",
-  "last_successful_collection": "2026-12-23T12:42:56Z",
+  "generated_at": "2026-12-24T12:49:29Z",
+  "last_successful_collection": "2026-12-24T12:49:17Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 9
+      "new": 19
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -842,6 +842,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "90581f36a0bf3064995dfeaa74169fb9ce3890d19f432f7269b55050a77d82e9",
+      "title": "Consensus statement on electronic medical record usage and cardiopulmonary bypass.",
+      "publisher": "The journal of extra-corporeal technology",
+      "author": "Dickey R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43231060",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "8bab2850424c81591e858af4b2180d8190f0dcb256c03f00f44fb0c42f31132e",
       "title": "An AI Competency Framework for Emergency Medicine: A Multiphase Consensus Process.",
       "publisher": "AEM education and training",
@@ -1349,6 +1369,231 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "da1a7f3c6d7f5cb408d2a74a28837d65bbf0cd80baffb10060f0f97339be851d",
+      "title": "From statistical consensus to clinical acceptability: a phased implementation framework for biological variation-based quality specifications in external quality assessment of semen analysis in resource-limited settings.",
+      "publisher": "Clinical chemistry and laboratory medicine",
+      "author": "Wu X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43230705",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4a8c4f6057e711ab995e74b286960dd771182ddda6ea1b456bea15d3bff6b12f",
+      "title": "All roads lead to dog health: report from the 6th International Dog Health workshop in Bologna, May-June 2026.",
+      "publisher": "Companion animal health and genetics",
+      "author": "Mäki K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235224",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ec4c2ee5be6e448d854d774823b8768bc7de55ead8d3a58c9d46d77374ba2b54",
+      "title": "IVDR in clinical development: an invitation to industry alignment and regulatory dialogue from the European bioanalysis forum.",
+      "publisher": "Bioanalysis",
+      "author": "Timmerman P",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43231046",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e1d56ba873b1e6329f64ff0990e8a438f675eee0868ae68fb8b7115f22de503f",
+      "title": "Demystifying Tampons: Development and Evaluation of a Novel Motor Learning-Informed, Group-Based Tampon Education Workshop for Adolescents.",
+      "publisher": "Journal of pediatric and adolescent gynecology",
+      "author": "Milligan HA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234045",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "938092e59a3da068dc87a7a13fdf746e62cf978a44abdceaccba9e3aac24044e",
+      "title": "Expert Consensus on Multigene Panel Testing for Thrombophilia in Venous Thromboembolism: Communication from the SSC of the ISTH.",
+      "publisher": "Journal of thrombosis and haemostasis : JTH",
+      "author": "Verstraete A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234159",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "913de423c01ca342c6dfca8c7c255726df239ba17168b6c1b91686bb3249718e",
+      "title": "Update on atypical hemolytic uremic syndrome and kidney transplantation: Consensus document of the Catalan Society of Transplantation.",
+      "publisher": "Nefrologia",
+      "author": "Revuela I",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234637",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8e1050d3b535d9a2133284c9e2f906b38c84e58ff42f91ecd603a52a3d02b65b",
+      "title": "International consensus on the endoscopic detection, grading and evaluation of gastric intestinal metaplasia: EDGE consensus.",
+      "publisher": "Gut",
+      "author": "Shah SC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234605",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "69eb5397c60c3da3f7cf212b5efbbb3ee43eb00161cdcba27f5eb942de82a1d6",
+      "title": "Mesh Versus Native-Tissue Hysteropexy and Comparison of Mesh Surgical Routes for Primary Uterovaginal Prolapse: A Systematic Review and Meta-Analysis from the U-POP 2026 Global Consensus Conference.",
+      "publisher": "International urogynecology journal",
+      "author": "Lallemant M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43231400",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "consensus",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5aa3de96d189a793c8bc2e8a1776fa0b9bf25d314fc82f9813cc1888d43d1c64",
+      "title": "Pelvic Ultrasound and Chronic Pelvic and Perineal Pain: A Modified Delphi Consensus Statement.",
+      "publisher": "Journal of gynecology obstetrics and human reproduction",
+      "author": "Sénéchal Q",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234095",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0712c6cf9162f18db08786a18a48a71f0a7bfd5b88492b0f759c02d807a0c438",
+      "title": "Chinese Expert Consensus on Ultrasound Examination and Diagnosis of Superficial Soft-Tissue Tumors.",
+      "publisher": "Ultrasound in medicine & biology",
+      "author": "Feng Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234677",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "01584f5657d839901ab49fd5083dc7f4367fce2a1eb82f6a874ea411de0bc34b",
+      "title": "Sleep Health and Dysfunction Across the Spectrum of Pulmonary Vascular Disease: A NHLBI Workshop Report.",
+      "publisher": "Chest",
+      "author": "Hemnes A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234046",
+      "publication_date": "2026-12-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 23",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -3422,6 +3667,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "68da0389ba03076f43caa7d2b847463e9f6b0412e7b3d86bb013047297ce633c",
+      "title": "[Expert consensus on the standardized development of clinical laboratories for pathogen high-throughput sequencing].",
+      "publisher": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+      "author": "Clinical Microbiology Group, Chinese Society of Laboratory Medicine, Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235636",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 6",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "4e274eaa942cb757fbc7d8e6a0a28358697376dbcf22fa11414b0084d81d0211",
       "title": "Endorsement of the OMERACT core domain set for patient-centered outcomes in longitudinal observational studies (POLOS) of rheumatoid arthritis: results from a multi-step international consensus.",
       "publisher": "Seminars in arthritis and rheumatism",
@@ -3433,6 +3701,52 @@
       "location": "other",
       "location_groups": [],
       "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2c4f7ccf8c7054a4eb3bea40f45fdd17b7b57072c6ebf3b2f649e4d788ecd89b",
+      "title": "[Expert consensus on clinical application of skin patch testing (2026 Edition)].",
+      "publisher": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+      "author": "Chinese Society of Allergy, Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235635",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 6",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1dd00a8f5bd13896492aad6935f2ed902ee0946779770ce1e6f5f62660c8d0b0",
+      "title": "[Expert consensus on the management of rabies post-exposure prophylaxis in immunocompromised populations (2026 Edition)].",
+      "publisher": "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+      "author": "Rabies Prevention and Control Committee of the Chinese Preventive Medicine Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235634",
+      "publication_date": "2026-12-06",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 6",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
         "consensus",
         "event",
         "needs_review"
@@ -3591,6 +3905,26 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d239b9aae88f5ebc2c6156308bb2a6c1d675438a1e6f91e33a803f37b03ec880",
+      "title": "Evolving Management of Early-Stage dMMR/MSI-H Colon Cancer: Canadian Consensus Recommendations.",
+      "publisher": "Clinical colorectal cancer",
+      "author": "Gill S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234729",
+      "publication_date": "2026-12-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
         "event",
         "needs_review"
       ],
@@ -9006,6 +9340,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8fc86c3f595dce05010a7f97946d810cd6125c3c094074410478e4c5b42d6f6e",
+      "title": "World Workshop on Oral Medicine IX: a systematic review of sialometry in dry mouth clinical trials-methods, reporting gaps, and recommendations.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Wagner VP",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43234669",
+      "publication_date": "2026-11-04",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 4",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "6a3b4e5e3689d4e7122198d50ef928c7a73137e384f52cb3080f5d880870505e",
       "title": "World Workshop on Oral Medicine IX: a consensus-based core oral medicine curriculum for predoctoral dental students.",
       "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
@@ -11428,6 +11781,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c46f001f991814aacba2973d3f603564dd696fc9bc29a62198dd11b91a93f168",
+      "title": "A UK modified Delphi consensus on defining HAE attack significance and uncontrolled disease: exploratory consensus frameworks by healthcare practitioners for clinical practice.",
+      "publisher": "Frontiers in allergy",
+      "author": "Symons C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43236042",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c331426b829c6ec55eed1f6602802637142ff5fa9df1041ab8e0b9c47f209743",
       "title": "[Improving research reporting in primary care: the CRISP (Consensus Reporting Items for Studies in Primary Care) StatementAprimorando o relato de pesquisa em atenção primária: a Declaração CRISP (Itens de Relato Consensuais em Estudos em Atenção Primária)].",
       "publisher": "Revista panamericana de salud publica = Pan American journal of public health",
@@ -11765,6 +12138,25 @@
       "publisher": "Frontiers in public health",
       "author": "Anderson LG",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43129009",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "808d8f126e5c38f09753e8753c86aa015d91f02321d8a44b48b711d4ae92cd73",
+      "title": "Joint workshop hosted by Health Canada and the Canadian Society for Pharmaceutical Sciences: challenges in advancing therapeutic options for cancers-are early efficacy and safety endpoints sufficient?",
+      "publisher": "Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques",
+      "author": "Sealey DC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43236471",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
