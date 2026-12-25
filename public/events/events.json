@@ -1,29 +1,27 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-24T12:49:29Z",
-  "last_successful_collection": "2026-12-24T12:49:17Z",
-  "collection_status": "success",
-  "sources_succeeded": 14,
+  "generated_at": "2026-12-25T12:39:49Z",
+  "last_successful_collection": "2026-12-25T12:39:37Z",
+  "collection_status": "partial",
+  "sources_succeeded": 13,
   "sources_total": 14,
   "source_results": [
     {
       "source_id": "nature_aging_events",
-      "status": "success",
-      "fetched": 0,
-      "new": 0
+      "status": "failed"
     },
     {
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 19
+      "new": 20
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "pubmed_events_europe",
@@ -1375,6 +1373,226 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e517d2e79828c73350c4ee409e411e7e2c13db6c5cb8693044ac15ac23037804",
+      "title": "[Expert consensus on perioperative management of chronic constipation (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Chinese Medical Doctor Association Anorectal Physicians Branch",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235621",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c702df8f21e23d427f3d27de4564783f640d9f61c265216d1acb5f5b205067c3",
+      "title": "[Expert consensus on the clinical diagnosis and surgical treatment of mixed constipation (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Chinese Medical Doctor Association Anorectal Doctor Branch",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235619",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "936904d9b853f4ac06fe40b7a252953518a6225f453a0ed890e9eb7459aefcb2",
+      "title": "[Expert consensus on the criteria for assessing resectability of biliary tract cancer (2027) by the Branch of Biliary Surgery, Chinese Society of Surgery, Chinese Medical Association and the Working Group of Biliary Surgeons, Chinese College of Surgeons, Chinese Medical Doctor Association].",
+      "publisher": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
+      "author": "Branch of Biliary Surgery",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241242",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "841d0da7ef3bcd4170459391f10b1b3e5837b3668f65cf09dee8c1071d2cd01e",
+      "title": "[Expert consensus on the clinical application of pessaries for pelvic organ prolapse].",
+      "publisher": "Zhonghua fu chan ke za zhi",
+      "author": "Urogynecology Subgroup, Chinses Society of Obstetrics and Gynocology, Chinese Medical Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235611",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7f80554721064c04875fdb3b788104a001a5654ffe9529a6f99bfeff501728a9",
+      "title": "[Clinical expert consensus on management of adverse events of PARPi in epithelial ovarian cancer (2026 edition)].",
+      "publisher": "Zhonghua fu chan ke za zhi",
+      "author": "Gynecologic Oncology Expert Committee, Chinese Society of Clinial Oncology",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235612",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7f3857dcfd1914f34db578e5b3741b1a0ddb4ed770cf28ae78e7030ce9d3fc4e",
+      "title": "[Interpretation of key points in expert consensus on clinical diagnosis and treatment of rectal prolapse (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Mei ZB",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235624",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "4cf743fdfc8152137d1d67a3a020152f8c306eb7f057a179916fb4be7bff6193",
+      "title": "[Expert consensus on defecography in the evaluation of chronic constipation (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Chinese Medical Doctor Association Anorectal Physicians Branch",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235620",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "47fd5869c1377b29741e4a7995a6c83745a68f84c581e5dfbfdfda77cd099497",
+      "title": "[Expert consensus on clinical diagnosis and treatment of rectal prolapse (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Chinese Medical Doctor Association Anorectal Physicians Branch",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43235622",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "362f1ce9dcfc443317da231706a92dfd4711a12b025654d6e0f1c26b67954c68",
+      "title": "[Multidisciplinary diagnosis and treatment of pancreatic cancer cachexia: an expert consensus of Peking Union Medical College Hospital (2027)].",
+      "publisher": "Zhonghua wai ke za zhi [Chinese journal of surgery]",
+      "author": "Zhang JC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241241",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e734d8a5ff551479abe10f2d05bab9d724f661a47c0fc71eb8d03930bbb45332",
+      "title": "Update on phage therapy from the hepta-academic symposium: towards a validated therapeutic approach in infectious diseases.",
+      "publisher": "Annales pharmaceutiques francaises",
+      "author": "Bienvenu AL",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240690",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "da1a7f3c6d7f5cb408d2a74a28837d65bbf0cd80baffb10060f0f97339be851d",
       "title": "From statistical consensus to clinical acceptability: a phased implementation framework for biological variation-based quality specifications in external quality assessment of semen analysis in resource-limited settings.",
       "publisher": "Clinical chemistry and laboratory medicine",
@@ -1386,6 +1604,95 @@
       "location": "other",
       "location_groups": [],
       "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cf2162e7b9ac979663e80f137b8480083b836da5f601528265df107ecd235de2",
+      "title": "Military Mild Traumatic Brain Injury: A Modified Delphi Consensus on Screening, Follow-up, and Return to Duty in Unit Settings and Overseas Deployments Among French Military Physicians.",
+      "publisher": "Military medicine",
+      "author": "Passelande N",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240572",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9d0ff11f82f2f24324822e43b104c6bee8a97ea92b6f928f14b80282e1ed57aa",
+      "title": "Digital Twins in Cardiovascular Clinical Trials - Consensus Principles for Moving from Prediction to Evidence: A CSRC Brief Communication.",
+      "publisher": "American heart journal",
+      "author": "Pundi K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240886",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "95264778a2be7c36dfeb6ec1923eb4d8d903818ac106373ae9cf3bfaee2c841a",
+      "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol.",
+      "publisher": "BMJ open",
+      "author": "Kozak SM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240972",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "58a1004b0b476d7b30baeddaf858d4d4e64271626155842378f1c1c6276154dd",
+      "title": "Chinese Expert Consensus on the Clinical Application of Circulating Tumor Cell Detection and Multidimensional Analysis.",
+      "publisher": "Cancer letters",
+      "author": "Zhang Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240625",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
         "consensus",
         "event",
         "needs_review"
@@ -1411,6 +1718,29 @@
         "europe",
         "needs_review",
         "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "32203602ef3ecb221136ea131dbc5ed1e32ba70ec7db4aa6004f97136c41353a",
+      "title": "The CANGUR Project: A Consensus Framework for Including Pediatric Cancer Susceptibility Genes in Routine Newborn Screening.",
+      "publisher": "Genetics in medicine : official journal of the American College of Medical Genetics",
+      "author": "Carrasco E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237228",
+      "publication_date": "2026-12-24",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 24",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "us"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2625,6 +2955,25 @@
       "publisher": "Sarcoidosis, vasculitis, and diffuse lung diseases : official journal of WASOG",
       "author": "Tana C",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191235",
+      "publication_date": "2026-12-15",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 15",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "congress",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0c54fd7433b70169d01b80fbb2d9250789b53185dcd388382cf8bc43faea1a7d",
+      "title": "Bridging Translational Disparities in T-Cell-Redirecting Therapy Through Academic-Community Collaboration: The ICE-T Congress as a Proposed Model.",
+      "publisher": "Current oncology (Toronto, Ont.)",
+      "author": "Al-Rajabi TR",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238065",
       "publication_date": "2026-12-15",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 15",
@@ -4359,6 +4708,27 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ab24fa3a3b489feefbb5cdff9fe8e2031e89ce0c98c01b3f1fc9716e299849a6",
+      "title": "Expert Consensus on the Diagnosis and Treatment of Pancreatogenic Diabetes.",
+      "publisher": "Pancreas",
+      "author": "Li L",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237490",
+      "publication_date": "2026-12-02",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 2",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "78efbf29c33a133c6233fe2f3731cb2a32f2b1b1993b2add625f5e79671a8772",
       "title": "Clinical-Pathological Conference Series from the Medical University of Graz : Case No 187: A 45-year-old high school teacher with persistent abdominal pain and inflammatory changes in the pancreas.",
       "publisher": "Wiener klinische Wochenschrift",
@@ -5828,6 +6198,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "48814d69ee8aed49a1120ae0cb790342144259d23e064e511bd7a1df713999b1",
+      "title": "An Exploratory Secondary Comparison of OnabotulinumtoxinA Versus AbobotulinumtoxinA at Consensus-Recommended Doses for Lateral Canthal Lines.",
+      "publisher": "Toxins",
+      "author": "Lobato Wanghon ZM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43239419",
+      "publication_date": "2026-11-26",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 26",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "28423072d08a49cccdc2b343113c0802461ff3debc14c8927e9f52c69bc4a2b0",
       "title": "Shaping the future of speech therapy practices: An exploratory qualitative workshop study.",
       "publisher": "Journal of fluency disorders",
@@ -5997,6 +6387,30 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "97bfd3d9750ae28af71d3c2bf3f96a050c2b651d304d6ebce42c18d4eda119c8",
+      "title": "Fungal Infections in People Living with HIV and Other Immunocompromised Patients: A European and Romanian Narrative Review.",
+      "publisher": "Journal of fungi (Basel, Switzerland)",
+      "author": "Stanciu A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43238454",
+      "publication_date": "2026-11-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 25",
+      "location": "vienna",
+      "location_groups": [
+        "vienna",
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "event",
+        "needs_review",
+        "vienna"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -8240,6 +8654,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "1eee3e71ad34b41d832b3c36dce66a29297eb3b9a674a14bb6d22247e15c9567",
+      "title": "World Workshop on Oral Medicine IX: development of a core outcome set for burning mouth syndrome: a systematic review of outcome domains.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Adamo D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241155",
+      "publication_date": "2026-11-11",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 11",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "1804b57741cccab147a1f12b4ce9c6ba732f1b87c81a62352299ff9252fcf634",
       "title": "Thrombolysis and thrombectomy in acute ischemic stroke: A RAND/UCLA consensus.",
       "publisher": "Anales de pediatria",
@@ -9289,6 +9722,25 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "59bdf22aaaf11b918995c55cec2e017d47182399f14a57c88935aae9c264aa19",
+      "title": "World Workshop on Oral Medicine IX: selection of candidate outcome measurement instruments for the core outcome set in oral lichen planus.",
+      "publisher": "Oral surgery, oral medicine, oral pathology and oral radiology",
+      "author": "Gobbo M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241158",
+      "publication_date": "2026-11-05",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 5",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
