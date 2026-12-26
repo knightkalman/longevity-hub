@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-25T12:39:49Z",
-  "last_successful_collection": "2026-12-25T12:39:37Z",
+  "generated_at": "2026-12-26T11:58:20Z",
+  "last_successful_collection": "2026-12-26T11:58:08Z",
   "collection_status": "partial",
   "sources_succeeded": 13,
   "sources_total": 14,
@@ -15,13 +15,13 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 20
+      "new": 2
     },
     {
       "source_id": "pubmed_events_vienna",
       "status": "success",
       "fetched": 25,
-      "new": 1
+      "new": 0
     },
     {
       "source_id": "pubmed_events_europe",
@@ -1396,6 +1396,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "d7f2c5e866ad36f71ea433f1270dc832f2748147337684449e104ccfa51fc85b",
+      "title": "Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics.",
+      "publisher": "Veterinary and comparative oncology",
+      "author": "Al-Nadaf S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43242327",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c702df8f21e23d427f3d27de4564783f640d9f61c265216d1acb5f5b205067c3",
       "title": "[Expert consensus on the clinical diagnosis and surgical treatment of mixed constipation (2026 edition)].",
       "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
@@ -1565,6 +1585,26 @@
       ],
       "tags": [
         "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0cc5d722587822c193bae7cccc1a20888a23b7a1f9b2fbaee20df484db603727",
+      "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology.",
+      "publisher": "Journal for immunotherapy of cancer",
+      "author": "Lau D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43241949",
+      "publication_date": "2026-12-25",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 25",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
         "consensus",
         "event",
         "needs_review"
