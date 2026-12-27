@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-26T11:58:20Z",
-  "last_successful_collection": "2026-12-26T11:58:08Z",
+  "generated_at": "2026-12-27T12:09:06Z",
+  "last_successful_collection": "2026-12-27T12:08:52Z",
   "collection_status": "partial",
   "sources_succeeded": 13,
   "sources_total": 14,
@@ -15,7 +15,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 2
+      "new": 0
     },
     {
       "source_id": "pubmed_events_vienna",
