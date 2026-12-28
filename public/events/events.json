@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-27T12:09:06Z",
-  "last_successful_collection": "2026-12-27T12:08:52Z",
+  "generated_at": "2026-12-28T14:53:02Z",
+  "last_successful_collection": "2026-12-28T14:52:49Z",
   "collection_status": "partial",
   "sources_succeeded": 13,
   "sources_total": 14,
@@ -15,7 +15,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 0
+      "new": 1
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -50,7 +50,7 @@
     {
       "source_id": "openalex_events_longevity",
       "status": "success",
-      "fetched": 23,
+      "fetched": 22,
       "new": 0
     },
     {
@@ -2151,6 +2151,29 @@
       "tags": [
         "consensus",
         "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3fc27dcc5db117caddb9938577ce8a2098b07377d52e70f03807f17c8915f347",
+      "title": "[Chinese expert consensus on occupational health examination for noise exposure (2026 version)].",
+      "publisher": "Zhonghua lao dong wei sheng zhi ye bing za zhi = Zhonghua laodong weisheng zhiyebing zazhi = Chinese journal of industrial hygiene and occupational diseases",
+      "author": "Chinese Expert Consensus on Occupational Health Examination for Noise Exposure Writing Committee",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244000",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 20",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
         "event",
         "needs_review"
       ],
