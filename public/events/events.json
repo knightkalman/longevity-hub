@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-28T14:53:02Z",
-  "last_successful_collection": "2026-12-28T14:52:49Z",
+  "generated_at": "2026-12-29T14:00:08Z",
+  "last_successful_collection": "2026-12-29T13:59:44Z",
   "collection_status": "partial",
   "sources_succeeded": 13,
   "sources_total": 14,
@@ -15,7 +15,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 1
+      "new": 7
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -509,6 +509,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "455d35ffff117da704e2873d69d917d6dd73997bc5b0b21bd33fba4d8e1030cd",
+      "title": "Development of a Risk-based Active Surveillance Protocol for Prostate Cancer: A Multidisciplinary Consensus Using a Mixed-methods Approach.",
+      "publisher": "European urology open science",
+      "author": "Lodder JJ",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249251",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jan",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "16668cd779e0df5c5498858af448378978c39577d5b9ef9110d50368c402abf1",
       "title": "Multi-institutional characterization. and consensus recommendations for T1 and T2 mapping methods on the 1.5 T MR-linac from the MR-linac consortium.",
       "publisher": "Physics and imaging in radiation oncology",
@@ -728,6 +751,26 @@
       "location_groups": [],
       "tags": [
         "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d02ba05c51e38e489793692ddf8fdbf78ffa39ecaaa9d267184dc090d5fd3ccb",
+      "title": "Optimizing EUS-guided tissue acquisition: An international, multi-institution expert consensus.",
+      "publisher": "Endoscopic ultrasound",
+      "author": "Guo J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248566",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Nov-Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -1267,6 +1310,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "1d03211aca412ac50e10af813a6dda668dac3d631dbc7d46326ef8f6070be2fa",
+      "title": "2026 SCAI SHOCK Classification Expert Consensus Update: Refined Staging and Incorporation of Clinical Phenotypes and Patient Populations.",
+      "publisher": "Journal of the Society for Cardiovascular Angiography & Interventions",
+      "author": "Baran DA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245992",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "18fc8dd03510c02a60b0a67528abd86611bf5232f9897b2960d1ed6d010acf68",
       "title": "Operational guidelines for kidney swap transplantation in India: an ISOT-NOTTO Delphi consensus.",
       "publisher": "The Lancet regional health. Southeast Asia",
@@ -1361,6 +1424,48 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "a22ca37323ed4101f732f30b0f527e24202e33b83bb9065236cc836de7270141",
+      "title": "Effect of a single-day parent training workshop and self-directed WHO Caregiver Skills Training e-learning for preschool autism in Malaysia: a pragmatic four-arm randomized controlled trial.",
+      "publisher": "Trends in psychiatry and psychotherapy",
+      "author": "Chua KY",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250144",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "361e06bf0a45a3123306024051f7a81b6f6769141dcfd7673f3eadfd39abc503",
+      "title": "Consensus on Revised Definition and Phenomenological Classification of Downbeat Nystagmus: A Review.",
+      "publisher": "JAMA neurology",
+      "author": "Shaikh AG",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245242",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -2069,6 +2174,29 @@
         "europe",
         "needs_review",
         "summit"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "54b992d31c823e0d308ad821315f93e6dac36091270eaf95242c6fd98a878094",
+      "title": "Left atrial hypertension and postcapillary pulmonary hypertension in infants, children, and young adults with congenital and acquired heart diseases. 2026 consensus statement from the European Pediatric Pulmonary Vascular Disease Network (EPPVDN), endorsed by AEPC, EACTS, ESPR, ISHLT, PASCAR, PCS and PICS.",
+      "publisher": "The Journal of heart and lung transplantation : the official publication of the International Society for Heart Transplantation",
+      "author": "Hasan BS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43245103",
+      "publication_date": "2026-12-22",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 22",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -12333,6 +12461,29 @@
         "event",
         "needs_review",
         "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c1fb3ba8715032584992aca12dd8c8807e658122b75fa8e47c34bd71b66c2f98",
+      "title": "Telecare and digitally supported management of adherence to pediatric growth hormone therapy: an expert consensus workshop in the United Arab Emirates.",
+      "publisher": "Frontiers in pediatrics",
+      "author": "Al Remeithi SS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246995",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
