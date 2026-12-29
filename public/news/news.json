@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-28T14:24:05Z",
-  "last_successful_collection": "2026-12-28T14:24:02Z",
+  "generated_at": "2026-12-29T13:35:53Z",
+  "last_successful_collection": "2026-12-29T13:35:50Z",
   "collection_status": "partial",
   "sources_succeeded": 1,
   "sources_total": 2,
@@ -15,7 +15,7 @@
       "source_id": "pubmed_longevity",
       "status": "success",
       "fetched": 50,
-      "new": 14
+      "new": 50
     }
   ],
   "items": [
@@ -751,6 +751,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "fdd3e40acece0681bf9674059894a247cc682b35b34060c585893b60d0ccdd4a",
+      "title": "The challenges of extending human lifespan beyond the biological clock.",
+      "publisher": "Aging",
+      "author": "Soriano V",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250215",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2026 Dec 22",
+      "category": "scientific",
+      "tags": [
+        "human_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "fdccf173fe8f08156cac818ae1de735c048b470dd9a1271468036b17762d7882",
       "title": "Changes in Psychological Well-Being, Sleep Problems, and Physical Function After a Multicomponent Active Aging Program.",
       "publisher": "Biological research for nursing",
@@ -781,6 +800,24 @@
       "tags": [
         "needs_review",
         "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fd77507dd5068bfdd0a1655ade17eb18ec2d032bca38705461acba37b5ffd9bd",
+      "title": "Personal, cultural, and religious determinants of medication adherence among older adults with chronic diseases in Addis Ababa, Ethiopia.",
+      "publisher": "PloS one",
+      "author": "Assefa MC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250071",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "medication",
+      "tags": [
+        "medication",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -842,25 +879,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "fcd7de08acf137196bcfeb24d0ffa79c477e7a993d7a5d9c404e2084ed839d5f",
-      "title": "Axillary Surgery in Older Patients With Triple-Negative Breast Cancer: Necessity or Overtreatment?",
-      "publisher": "Journal of surgical oncology",
-      "author": "Cobb AN",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104615",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "human_study",
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "fc687aec175b9cf24581bf105c2cc42487cabed30677c54f5175d4763324c008",
       "title": "Interpreting unexpected autobiographical speech in dementia: Narrative uncertainty and interpretive restraint.",
       "publisher": "Journal of aging studies",
@@ -892,6 +910,42 @@
         "consumer_goods",
         "needs_review",
         "supplements"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fc2ce15894bdddee0189d7d701dc51bddda2b3c7322a20c11fff712b21399810",
+      "title": "Age-associated loss of serotonin 2A receptor (5-HT2AR) expression sensitizes retinal pigment epithelium to metabolic stress, lysosomal dysfunction, and senescence.",
+      "publisher": "Frontiers in aging",
+      "author": "Galbato TE",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248164",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fc249d0dd13f1735a190ab184222750031fe0c6deeabbf6d7c8632f7a79b1971",
+      "title": "How stable is high-translucent monolithic zirconia over time? A biomechanical evaluation after artificial aging.",
+      "publisher": "American journal of dentistry",
+      "author": "Gorgulu Alin GM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250157",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -1371,6 +1425,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "f758adfd5a6bba6a8a8d8eb26c90308af890ddde31a5ba8aa7572a7beb74b64b",
+      "title": "Annual Report of the 2023 National Clinical Database: Organ-Specific 10-Year Trends of Gastroenterological Surgery in Japan.",
+      "publisher": "Annals of gastroenterological surgery",
+      "author": "Mise Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249808",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jan",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "f73fefa36c72afeaef97addbcce27cc2eb94a67684d0588a6fec8b64d36c55de",
       "title": "Chitosan oligosaccharide engineered selenium nanoparticles: Size-dependent antioxidant activity and in vivo anti-aging performance.",
       "publisher": "Carbohydrate polymers",
@@ -1470,6 +1542,24 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 9",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f661bb2e2c74eff4163d1a5355d3ab23b20fc50f78465296decac931628d34b9",
+      "title": "Potential Retinal Biomarkers in Early Alzheimer's Disease: A 4-Year Follow-Up.",
+      "publisher": "Eye and brain",
+      "author": "Lorente-Pascua J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248763",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -2305,6 +2395,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ed7aa8ff5ebd1f59ac5ba6cc0e362bf69a3fc85c63866888771caaad863455dd",
+      "title": "A Review on the Mechanisms of Exercise-Induced Improvement in Cognitive Impairment: A Gut-Brain Axis Perspective.",
+      "publisher": "Journal of inflammation research",
+      "author": "Cheng S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249405",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ed7a9b3a9bc1a020e3dadf19d031cc6cbbbf727c90d74930da249c485ea0db56",
       "title": "A randomized pharmacogenomics pilot among polypharmacy patients 65 years old and older: results and case series.",
       "publisher": "Pharmacogenomics",
@@ -2389,6 +2498,24 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 24",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "ec8c6e1cc8ca6b71e6240b79c8e4db0a5d48398c1c298149de671f3ebd17daec",
+      "title": "Association between daily toothbrushing and chronic diseases among older adults in Sichuan, China: a cross-sectional study.",
+      "publisher": "Frontiers in public health",
+      "author": "Lu Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249736",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -2490,6 +2617,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ebc25fc3f825cd6a58f4353d047c56476a8b7b2225516e82f61f17b8921868f0",
+      "title": "The microbiome-inflammaging-sarcopenia-cognition loop in older adults: a bidirectional mechanistic framework for neurodegenerative risk and multimodal intervention.",
+      "publisher": "Frontiers in medicine",
+      "author": "Chen C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249956",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "ebb9931342bf442581d04fceefc6140c820879ec762d271f563cbfc1caf7c16c",
       "title": "Health for all: Transforming population health in central and north Singapore.",
       "publisher": "Health policy (Amsterdam, Netherlands)",
@@ -2539,24 +2684,6 @@
         "consumer_goods",
         "needs_review",
         "supplements"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "eaef4c6b900b81d57dcac67e3933479eb48b6644ee5e4538f9efdf6d626e5d75",
-      "title": "Leukocyte composition change persists through within-person differencing in ten-year blood methylation measures of aging.",
-      "publisher": "GeroScience",
-      "author": "Scheer F",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102808",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2684,6 +2811,24 @@
       "category": "scientific",
       "tags": [
         "human_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "e9478843f432561f6de5ec7fa13ec541d29ff867224a29287c6f30151ec80132",
+      "title": "Metabolic-inflammatory crosstalk in osteoarthritis: from intracellular metabolic reprogramming to intercellular communication.",
+      "publisher": "Frontiers in immunology",
+      "author": "Xiao X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248412",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
         "needs_review",
         "scientific"
       ],
@@ -2887,26 +3032,6 @@
       "tags": [
         "needs_review",
         "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "e831f382757d5323b9273ea853891e119ae1453fe54a4ae2c095893d6165536c",
-      "title": "APOE Genotype Modifies Associations of Macronutrient Parameters with Cognitive Change: 15-Year Follow-up of the SNAC-K Cohort.",
-      "publisher": "The American journal of clinical nutrition",
-      "author": "Norgren J",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103470",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "nutrients",
-      "tags": [
-        "human_study",
-        "needs_review",
-        "nutrients",
-        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -3391,24 +3516,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "e488a0610aa1f63c43efaf86767452bc525a685de61f2d6e894c3d121bd05eac",
-      "title": "Shear bond strength of zirconia and lithium disilicate to BioHPP frameworks after long-term thermal aging: An in vitro study.",
-      "publisher": "The Journal of prosthetic dentistry",
-      "author": "Gercek ABK",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103907",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "e463ec53c9105722028b6a308097ee39ecc6c1c6802d6b7c0e4ca5c56b2907d1",
       "title": "Health-related quality of life and disability following hip fracture in The Gambia: a prospective cohort study.",
       "publisher": "The lancet. Healthy longevity",
@@ -3484,6 +3591,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "e3910f3c28cb40add9fa37bcefbcd89e00a0f2212c7ccc2a515116942baed5c9",
+      "title": "Integrating transcriptomics, single-cell sequencing, and machine learning to identify aging-related genes in carotid atherosclerosis.",
+      "publisher": "Frontiers in immunology",
+      "author": "Cheng J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248059",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "e37b57c0dba8bea0fd8d64c64e253eb96facabd6ae1a5320662e5438953eb275",
       "title": "Project I-CARE-4-PAH: Intervention for Collaborative Care to Assess Risk and Eliminate PolyPharmacy, Falls, and Fragility Fracture in People Aging with HIV.",
       "publisher": "Journal of acquired immune deficiency syndromes (1999)",
@@ -3511,24 +3636,6 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "e30f8d2d52d216b5dae71b99bbd4c4cde0d52f87130f89090f9370bf30a47653",
-      "title": "SIRT1 overexpression exacerbates male hematopoietic aging.",
-      "publisher": "Experimental hematology",
-      "author": "Winkler M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103619",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -3657,24 +3764,6 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "e1a1806ab6cd288c710f47edbdd492574474f477bfb012bd373c7bac55227554",
-      "title": "Effects of a 24-week resistance exercise programme on brain amyloid and Alzheimer's disease blood-based biomarkers: the AGUEDA randomised controlled trial.",
-      "publisher": "British journal of sports medicine",
-      "author": "Solis-Urra P",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103786",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -3961,6 +4050,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "deb311a5e34f4c91feb32e4b1db51cf038e8f11fc074c895b6c480fd1fac956a",
+      "title": "GLP-1 Receptor Agonists in Brain Aging in Diabetes Mellitus: Mechanisms, Clinical Benefits, and Challenges-A Narrative Review.",
+      "publisher": "Diabetes, metabolic syndrome and obesity : targets and therapy",
+      "author": "Tan C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248727",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "medication",
+      "tags": [
+        "medication",
+        "needs_review",
+        "review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "de8b9e35cd404a5dbdabb9ba9c2068bd9ef104571dcd795e7f4679b04f27aed8",
       "title": "Can long-term care insurance expand the provision of home-based care services? Evidence from Tianjin.",
       "publisher": "Frontiers in public health",
@@ -4171,24 +4279,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 16",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "dc8b4c6c9727cf9e6aadc88e051dd39510ef42d6fc30f3ce1e492c21462a48a5",
-      "title": "Healthy lifestyle attenuates sarcopenia risk associated with early-life developmental adversity: a life-course analysis.",
-      "publisher": "Experimental gerontology",
-      "author": "Liu W",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103674",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -4475,24 +4565,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "d8c8cd9162ee98c8771f08cecaff6508a544a5b9e67745b0413b4bdfd6d28cd3",
-      "title": "When the cure adds to the cost: Skeletal muscle mitochondrial effects of bed rest in elderly.",
-      "publisher": "The Journal of physiology",
-      "author": "Bentsen CMM",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102965",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "d89bdafff4da17e0177abb916f2369ddf7443078102beb114c85811c40c0596c",
       "title": "Ageing and cancer: a multi-level systems perspective.",
       "publisher": "Essays in biochemistry",
@@ -4684,6 +4756,25 @@
       "publication_date_raw": "2026 Dec",
       "category": "scientific",
       "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d799d26d6329123944d14e7698c76d06c3ae9ee3c27cdcfedb9a48c0affbd96e",
+      "title": "Non-linear association and prediction of apathy syndrome in elderly patients with arterial stiffness: an IPTW-adjusted and bootstrap-validated model.",
+      "publisher": "Frontiers in cardiovascular medicine",
+      "author": "Zeng J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249427",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "human_study",
         "needs_review",
         "scientific"
       ],
@@ -5047,6 +5138,24 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Nov 30",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d38239bb1d802316e12140f135c6b42cfe42699a128172bdd4b0f5143636241f",
+      "title": "SLAMing cellular senescence in organismal aging.",
+      "publisher": "Proceedings of the National Academy of Sciences of the United States of America",
+      "author": "Mishra M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250202",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2027 Jan 5",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -5922,24 +6031,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "c95785e2d8e5434f8e0114dc4b440556cbe32ee35495b645492c8f379a8e9ab6",
-      "title": "Spatially Organized Core-Shell Microcapsules Harness Epidermal-Dermal Coupling for Anti-Photoaging Therapy.",
-      "publisher": "Small (Weinheim an der Bergstrasse, Germany)",
-      "author": "Xiong Y",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104727",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "c881750401083699ef7abac6ee1f7d810ea4ce0967d291d7ba55a7d86749375a",
       "title": "Oxidative Stress Markers Have Low Repeatability: A Meta-Analysis and Simulation Study With Implications for Measuring Physiological Condition and Fitness.",
       "publisher": "Molecular ecology",
@@ -6040,6 +6131,24 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "c7a9d964d265b34936571c304daaa51651854263499ec447eea9fb4cc754fc5f",
+      "title": "STAT5 perturbations influence T cell homeostasis and interferon gamma secretion.",
+      "publisher": "iScience",
+      "author": "Aung MMK",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249036",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2027 Jan 18",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -6342,24 +6451,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "c3f7f2460f27e128f5d929516feeef88f852576859f02ae1d549b48195c9a7a2",
-      "title": "H3K4 methyltransferase complex promotes anti-bacterial immunity in Caenorhabditis elegans via IRE-1-mediated UPR.",
-      "publisher": "Frontiers in immunology",
-      "author": "Cao Y",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104978",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "c3eb73ece7465bc1e44a2196a8032754617f008ff8bcd4b6d8e4c00da08d3d7b",
       "title": "Ex vivo dual hypothermic oxygenated perfusion modulates preservation-associated cellular stress and senescence-related marker expression in a swine model simulating donation following brain death.",
       "publisher": "PloS one",
@@ -6368,24 +6459,6 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "c3789dd8860ae1bd4218900c76638bdca0513e28fe221f0a2fa7105d29999c99",
-      "title": "Chromosome 'glue' could boost fertility by stabilizing ageing eggs.",
-      "publisher": "Nature",
-      "author": "Basu M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104104",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -6996,25 +7069,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "bf9de164c61946411e61a842e0b028b2222995da78b606ca47222b490f8b42cf",
-      "title": "The Effect of Aging on the Mouse Eye Choroid Metallome Including Selenium.",
-      "publisher": "Biological trace element research",
-      "author": "Ugarte M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104211",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 28",
-      "category": "scientific",
-      "tags": [
-        "animal_study",
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "bf6c74cc00dc17841fc0250ba0f6a808c7b3e7060353411f41e9e0ae6288a839",
       "title": "Evolution and Mechanism of Asphalt-Aggregate Interfacial Behavior Induced by Asphalt Ultraviolet Aging: From Microscale Adhesion to Macroscale Mechanical Response.",
       "publisher": "Langmuir : the ACS journal of surfaces and colloids",
@@ -7046,24 +7100,6 @@
         "needs_review",
         "nutrients",
         "nutrition"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "bec9d81b189073a525c1754147df4f0148d1b0d03b14cd6fc1a819f1d6b65400",
-      "title": "Restoring the perception-action cycle in frail older adults through cognitive-motor dual-task training.",
-      "publisher": "GeroScience",
-      "author": "Boccacci L",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104195",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 28",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -7399,24 +7435,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "bcf1f2ac8a09c137ad7adb6bd42e739b2a54a57b4439265e321cf38a28e7ce0a",
-      "title": "Population growth and ageing drove a doubling of musculoskeletal disorder burden across Asia, 1990-2023: a GBD 2023 analysis.",
-      "publisher": "Musculoskeletal science & practice",
-      "author": "Song H",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103196",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 25",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "bc9d71db674688c2314750385d3a0fefd970b68927a2e85b67a084a58af621b0",
       "title": "Sexual Dimorphic Accumulation of Hyperphosphorylated Tau in Tauopathies: The Possible Role of Estrogen Receptor α.",
       "publisher": "Aging cell",
@@ -7637,6 +7655,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "ba0bb2361a2a78274c59f555de0d0639367806d1c8d15f182fd9d697601ec286",
+      "title": "Isolation of the Stromal Vascular Fraction From Aged Mouse Inguinal White Adipose Tissue and Subsequent Differentiation Into Beige Adipocytes.",
+      "publisher": "Bio-protocol",
+      "author": "Tang F",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249807",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2026 Dec 20",
+      "category": "scientific",
+      "tags": [
+        "animal_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b9fff6b34eb07327f778b15547e2a1d483f1f1b1441a61985c23caf8abaf941a",
       "title": "Exercise initiated in early life promotes cognitive resilience and prevents neurodegeneration.",
       "publisher": "Sports medicine and health science",
@@ -7758,6 +7795,24 @@
       "category": "scientific",
       "tags": [
         "animal_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "b88b0e7e785e2c410c6777a3e5e6971c5a081ca2413df2635983db16a1bba586",
+      "title": "Equity in walking access to public cooling shelters for older adults living alone in an ageing metropolitan region in Japan.",
+      "publisher": "Dialogues in health",
+      "author": "Horiike R",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249034",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Mar",
+      "category": "scientific",
+      "tags": [
         "needs_review",
         "scientific"
       ],
@@ -7981,24 +8036,6 @@
         "human_study",
         "needs_review",
         "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "b63d5675eabfc6b8aaec85fc5aa78ddee97fbaa138b94da7075fe1cfb01661e5",
-      "title": "Myosteatosis in muscle aging and metabolic dysfunction: mechanisms, inter-tissue crosstalk, and therapeutic strategies.",
-      "publisher": "Experimental & molecular medicine",
-      "author": "Zhang Y",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103987",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "medication",
-      "tags": [
-        "medication",
-        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -8389,6 +8426,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "b233e8e2f333a2fa69525fa9016c2cb504b5c6bb75ba6491571a3308a41a0433",
+      "title": "Effects of exercise-based interventions on biological and neurophysiological markers in diabetic peripheral neuropathy: a systematic review with quantitative and narrative synthesis.",
+      "publisher": "Frontiers in aging",
+      "author": "Vargas-Matamala M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248192",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "b2331d977a586573900bf12faec5d0e680dc67f9e45feda369f4f73c5a684aa2",
       "title": "Alzheimer's Disease Neuropathology Impinges on the Auditory System and Increases Its Vulnerability to Aging.",
       "publisher": "Aging and disease",
@@ -8525,25 +8581,6 @@
       "publication_date_raw": "2026 Dec 20",
       "category": "scientific",
       "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "b05b917919ec28c8b47b70673972aa8cf2027c1bb3bd58e46418aa69b8b6339a",
-      "title": "Associations Between Household Chore Time and 24-Hr Movement Behavior Among Older People: A Compositional Data Analysis.",
-      "publisher": "Journal of aging and physical activity",
-      "author": "Zhou M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103396",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
-      "category": "scientific",
-      "tags": [
-        "human_study",
         "needs_review",
         "scientific"
       ],
@@ -8708,24 +8745,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 21",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "af68d189abf77c17b330e12331830845fb99d38527390823a6c263f4c481b04a",
-      "title": "Predicting 10-year incident dementia in older adults from a brief cognitive screener: Development and internal evaluation in the Sydney memory and ageing study.",
-      "publisher": "International psychogeriatrics",
-      "author": "Tan KS",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103927",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -8945,24 +8964,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 16",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "ac521516b5a219b9b210e99bca8a8d843217181f43188228f984db6bd763dabb",
-      "title": "Heightened monocyte-derived foam cell formation in older men is not explained by inflammatory or oxidized lipid biomarkers.",
-      "publisher": "Frontiers in immunology",
-      "author": "Hearps AC",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104862",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -9291,24 +9292,6 @@
       "publisher": "PloS one",
       "author": "Lu K",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43118152",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "aa166872d5d2f64a53a36f0130d93dbe2e717e803918b04ef91d9ebd1755052c",
-      "title": "Microglial lipid handling in white matter aging: mechanistic evidence, context dependence, and implications for repair.",
-      "publisher": "Frontiers in aging neuroscience",
-      "author": "Lan T",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105249",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
@@ -9751,24 +9734,6 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "a6a03b4c3281ec219675c3c1f1348c614802fc36c13532ff94405f7e3a32f736",
-      "title": "Accelerated biological aging and ultrasonography-detected nephrolithiasis burden: a two-center cross-sectional study.",
-      "publisher": "Frontiers in endocrinology",
-      "author": "Qian S",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104990",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -10440,24 +10405,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "a01f0dae9f9ed49f4676f03f47f5c26ea55fa52ea291687bfa6da3937b5bdbe2",
-      "title": "A Probabilistic Approach to Simulate Senile Osteoporosis Through a Bone Remodelling Model Based on Cell Populations.",
-      "publisher": "Bulletin of mathematical biology",
-      "author": "Ruiz-Lozano R",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104185",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "9fceb45efa1a92b8f50e840e7b2d94ca4abcf78a96dd9b0e47bbaa74227a85de",
       "title": "Predicting new-onset osteoporosis for community and primary care settings: Development and external validation of a multinational risk model in middle-aged and older adults.",
       "publisher": "Experimental gerontology",
@@ -10700,6 +10647,42 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 4",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9d914bab5b6a9bfd3edeb2024dec595c9cfcb77d9b4b6e894ee96adfc24f7fdc",
+      "title": "Metabolic risk-attributable burden of four cardiovascular diseases in Asia, 1990-2023, with projections to 2050: A GBD 2023 analysis.",
+      "publisher": "Atherosclerosis plus",
+      "author": "Yang C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249382",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Mar",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9d858ba996766c0f33a267f8483d6b3065693c9373648cf306efe38e3437100a",
+      "title": "A chemo-enzymatic platform for precise poly(A) tail engineering to enhance mRNA performance.",
+      "publisher": "Molecular therapy. Nucleic acids",
+      "author": "Kawai C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248947",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2027 Mar 9",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -11184,17 +11167,18 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "99f4dc273fd83e722bd3a4121aab00010856453334201902ee413fa344318b27",
-      "title": "New technologies and cardiovascular longevity: From reactive cardiology to proactive longevity engineering.",
-      "publisher": "Progress in cardiovascular diseases",
-      "author": "Fayad ZA",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103554",
+      "item_id": "9a0378a11b8b092e1f43916b1269ddab5b25a78f1930f734179f575ece037cae",
+      "title": "A systematic review of the role of body mass index in cognitive function in multiple sclerosis.",
+      "publisher": "IBRO neuroscience reports",
+      "author": "Bohlouli Sardroudi S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249415",
       "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Jun",
       "category": "scientific",
       "tags": [
         "needs_review",
+        "review",
         "scientific"
       ],
       "summary": null,
@@ -11212,25 +11196,6 @@
       "publication_date_raw": "2026 Dec 11",
       "category": "scientific",
       "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "99983e3eb5fa52f8e435d50435fcd13d61936e89c37c29f0355425b0defa7c43",
-      "title": "Oxidatively Treated Polystyrene Microplastics Are Associated with Enhanced 6PPD-Quinone-Induced Oxidative Stress and Caspase Activation in Fish Gill and Human Neuronal Cell Models: A Mechanistic In Vitro Study at Supra-Environmental Concentrations.",
-      "publisher": "Chemico-biological interactions",
-      "author": "Modafferi S",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103728",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "human_study",
         "needs_review",
         "scientific"
       ],
@@ -11738,24 +11703,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "942ac6bdbcb18cfb5fd3d9c59c9d1815ea30e1daec24178e3db794085fd5bad1",
-      "title": "BUMS-Modernized: A Python-based architecture for Bonner sphere neutron spectrum unfolding.",
-      "publisher": "Applied radiation and isotopes : including data, instrumentation and methods for use in agriculture, industry and medicine",
-      "author": "Mercado A",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103131",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "942765013cc3c0d2281820f08dd9cc3e14987cf9c9297d47e2c838110ccfbce1",
       "title": "Impact of Artificial Saliva Versus Distilled Water on ISO 4049 Sorption and Solubility of Resin Luting Cements Under Simulated Aging.",
       "publisher": "International journal of dentistry",
@@ -11764,24 +11711,6 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "93dc2e689b83be2841935635ce7092f979ec2ae8a9c6dac7557ca3d6a7630821",
-      "title": "Multi-level psychological and social stressors, biological responses, and cognitive decline in Black older adults.",
-      "publisher": "Alzheimer's & dementia (Amsterdam, Netherlands)",
-      "author": "Souza-Talarico JN",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105087",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Oct-Dec",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -12252,6 +12181,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8e667dda1fda78d26dbdc8281c01a0b98f7708d3602eb530e656e111d7c040be",
+      "title": "Co-design of a digital integrated care plan for health and social care integration: Estonian experience in preparing for implementation.",
+      "publisher": "Frontiers in medicine",
+      "author": "Dudkina A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249583",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "8e4088740de9e228de02f1e6fbd49edc11e398b512ef6cc3b8f01ef518a34648",
       "title": "Cooperate With the Inevitable.",
       "publisher": "The journal of pastoral care & counseling : JPCC",
@@ -12707,6 +12654,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "8900b0ebfec47a23ad819d9fe47725d2a16634b1deb202ed996ecfc94a052b09",
+      "title": "Connexin hemichannels in the respiratory airways: roles in epithelial barrier dysfunction and inflammation.",
+      "publisher": "Frontiers in physiology",
+      "author": "Ngezahayo A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248173",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "88fa07b8eb6c3dbd14a8c4501f35aaa014c9e73a34254ff81462f95793a4905c",
       "title": "Immune and mitochondrial links to diet-induced aging.",
       "publisher": "Nature aging",
@@ -12942,6 +12907,24 @@
         "needs_review",
         "review",
         "supplements"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "867589aa0ce8751722f2d30f93fc38fe53f36cb9ecee165df51a0e33d2ea2fbf",
+      "title": "Population ageing, mortality-rate trends, and death-count changes among older women: Breast cancer and cardiovascular disease in China, Japan, and the United States, 1990-2023.",
+      "publisher": "PloS one",
+      "author": "Wu J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250036",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -14009,6 +13992,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "79f7ca3e600dac0f0b0ee70b0c45337a3a7d848912bd12705e64c7f350c7079c",
+      "title": "Paeoniflorin attenuates D-galactose-induced aging-like phenotypes via the insulin/IGF-1 signaling pathway and is associated with gut microbiota remodeling.",
+      "publisher": "Frontiers in pharmacology",
+      "author": "Liu K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248101",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "7983ce00a2fd6317fa446e8f7a844845c9f9715acf0b38e6003d8953de1adce0",
       "title": "CD137 mediates apoptosis resistance in senescent vascular smooth muscle cells by inducing imbalanced alternative splicing of Bcl-x.",
       "publisher": "Journal of molecular and cellular cardiology",
@@ -14089,6 +14090,24 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 10",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "76fb0916b2e24f98dffd1ab2dee407c5b335b40e264de5e642c2f0708ca89a02",
+      "title": "The role and mechanisms of β-hydroxybutyrate in musculoskeletal diseases.",
+      "publisher": "Frontiers in endocrinology",
+      "author": "Zhao Y",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248310",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -15363,6 +15382,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "6c206904d0f8ee156953142ccc76f8e1d5437a489280cda893623a031c77694f",
+      "title": "Humanin analog AGA(C8R)-HNG17 is targeting the inner mitochondrial membrane in neuronal cells undergoing necrosis.",
+      "publisher": "Biochemistry and biophysics reports",
+      "author": "Cohen A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248985",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Mar",
+      "category": "scientific",
+      "tags": [
+        "human_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "6bf48926f4ab4bf6631173307f506b775b7aa8758078d5aa2b1b136b678fedf5",
       "title": "Structural MRI-based estimation of 5-year dementia risk: Development and validation.",
       "publisher": "International psychogeriatrics",
@@ -15682,6 +15720,25 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "nutrition",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "67ecd484de057c7475d4483f1385c9d7b3e8d72d9b8ac4aaec33b23f9ab48302",
+      "title": "Cross-sectional and exploratory longitudinal associations between an adapted Mediterranean dietary score and diabetes in older adults.",
+      "publisher": "Frontiers in nutrition",
+      "author": "Marzetti E",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248232",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -16079,24 +16136,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "64c08de02624887a360ea478571bce6061c20070f03bebaf9c50d268ed4e779e",
-      "title": "Age-stratified integrative multi-omics analysis identifies ACOT7 as an mtFAO-associated candidate in bladder cancer progression.",
-      "publisher": "Naunyn-Schmiedeberg's archives of pharmacology",
-      "author": "Xu DM",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104152",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 28",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "64bc0f7f9feacaded0fbaaa46d1f9beaad8064603754c43c0df78d50ac86c473",
       "title": "Age-Related Communication and Successful Aging in a Non-Western Context: Evidence from the Communicative Ecology Model of Successful Aging (CEMSA).",
       "publisher": "Journal of cross-cultural gerontology",
@@ -16189,60 +16228,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "62528cb38b086ac93f709dfb8c2b36885697dc5dd1f02f1d254525ba51678b47",
-      "title": "Short-term repeatability of saliva-based epigenetic age measurements: implications for longitudinal intervention studies.",
-      "publisher": "Aging",
-      "author": "Cheishvili D",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102911",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 25",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "6177ba929bb122d386aa026e8df384fe7bb4a1aeedb352f1f1ac6a82b30002f7",
-      "title": "Network pharmacology and in vivo experiments reveal that arjungenin attenuates aging in Caenorhabditis elegans via the IIS signaling pathway.",
-      "publisher": "Biochemical and biophysical research communications",
-      "author": "Li S",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103038",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 24",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "6136737aea2f2a5f75f4dd1a0b1106abce15feaf52bde2027c84bb417616bfeb",
-      "title": "Promoting older adults' wellbeing in meaningful intergenerational learning contexts.",
-      "publisher": "Frontiers in psychology",
-      "author": "Cheng YJ",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104837",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "611abff23c1956bbbc2fab449e31f4d320cf3a25595b2452296d02e05486d4e5",
       "title": "Nationwide Trends in Surgical Procedures for Benign Prostatic Hyperplasia in Japan: A 10-yr Population-based Analysis Using the National Database Open Data.",
       "publisher": "European urology focus",
@@ -16273,25 +16258,6 @@
       "tags": [
         "needs_review",
         "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "602337c5490149160e37f6047fe8f6b6f29cc81b4cdb1687a516a94d2c117169",
-      "title": "Omega-3 polyunsaturated fatty acids in brain aging and dementia: an update on the evidence from recent observational studies and clinical trials.",
-      "publisher": "Current opinion in clinical nutrition and metabolic care",
-      "author": "Dyall SC",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102892",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "nutrients",
-      "tags": [
-        "clinical_trial",
-        "needs_review",
-        "nutrients"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -16537,24 +16503,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "5d2e8479cfc0c542fea1924da659d0e9ae4e60ccb19aee8d79d230a52a67496a",
-      "title": "Macrophages in aging and sepsis: Emerging insights and therapeutics.",
-      "publisher": "Chinese medical journal",
-      "author": "Lin Y",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102992",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
-      "category": "medication",
-      "tags": [
-        "medication",
-        "needs_review"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "5d1574c1bbf1ee519f82fd80631e8ce72ab85cce9487f567165b14aaec7cbbca",
       "title": "Associations of 20-year trajectories of systemic inflammation with structural brain imaging markers and incident dementia in aging adultsa.",
       "publisher": "Brain, behavior, and immunity",
@@ -16563,24 +16511,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 16",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "5cf9b821b7fad7c586a5d229dffe03cb7c0b90870c89f81e1f511d89fbd9c786",
-      "title": "Lifecourse implications of state-level legal school segregation for cognition among older Black adults.",
-      "publisher": "Social science & medicine (1982)",
-      "author": "Gutierrez S",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103327",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 25",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -16809,14 +16739,14 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "5a7601aea2ca7a868842e5037ec7864c46f79123ef9f5ce8504ea9f9e4d2224e",
-      "title": "GDF-11 attenuates pain without hyperthermia and inhibits TRPV1 channel activity.",
-      "publisher": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
-      "author": "Jeon H",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103311",
+      "item_id": "5a5e64cd3db34dda3e3410b37f769d3270b76eaf077e3a48ff60f907151260ec",
+      "title": "Association between polycyclic aromatic hydrocarbons and cardiometabolic multimorbidity prevalence in Chinese middle-aged and older adults: a cross-sectional study utilizing CHARLS 2015 data.",
+      "publisher": "Frontiers in endocrinology",
+      "author": "Xu B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249466",
       "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -16927,6 +16857,25 @@
       "publication_date_raw": "2026 Dec 7",
       "category": "scientific",
       "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5981a4c480b523e4be80f06e9adfbfdfd198a6db3975162b53abacaba5f269bf",
+      "title": "Ultra-low level soluble p24 identifies an IP-10-dominant inflammatory signature in virologically suppressed people with HIV.",
+      "publisher": "iScience",
+      "author": "Augello M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249125",
+      "publication_date": null,
+      "publication_date_precision": "unknown",
+      "publication_date_raw": "2027 Jan 18",
+      "category": "scientific",
+      "tags": [
+        "human_study",
         "needs_review",
         "scientific"
       ],
@@ -17187,6 +17136,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "5657765abc1d927a523152b5a26d0e81d55fb56d0510444770c3ad4d8f32a075",
+      "title": "Pancreatic digestive protease activity in vital organs of aged rats: a case for autodigestion.",
+      "publisher": "Frontiers in aging",
+      "author": "Dos Santos F",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249692",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "564592fc93330f165a4c5b5630bc2e34900c2fc21fcea589e6933b46d6e5b9e4",
       "title": "Multimorbidity patterns and incident visual impairment in middle-aged and older adults: A three-cohort prospective study.",
       "publisher": "The journal of nutrition, health & aging",
@@ -17388,6 +17355,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "54722844d85e75bf2cfd18f059bd3af3ac48fc119671f4743633be2ea1f47e7d",
+      "title": "Family-responsive dyadic nursing and patient-caregiver outcomes in older adults with chronic conditions: a multicentre retrospective propensity score-matched cohort study.",
+      "publisher": "Frontiers in public health",
+      "author": "Yuan M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249755",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "human_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "546e6ab6bfa7f4117fb6b3322114ac72c365c8ce4439cd5c7ec9308487204b54",
       "title": "Nine-year ultrasonographic follow-up of the first parental uterine transplantation in China.",
       "publisher": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
@@ -17469,24 +17455,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 19",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "529b0965329f3fd494ae5016799dfa7edaa880909a500b823a69e46d2362d03b",
-      "title": "Age and syndrome of inappropriate antidiuresis: does thiazide-associated hyponatremia influence the association?",
-      "publisher": "European journal of internal medicine",
-      "author": "Leiva-Murillo EA",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103921",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 28",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -17581,6 +17549,24 @@
       "tags": [
         "needs_review",
         "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5253ed0b0d8c174c4bb0510dd1bc37558aa6c8101ea5b75902a525c741cd4e15",
+      "title": "Correction: Acid sensing to inflammaging: mechanisms and therapeutic promise of GPR68 (OGR1) in aging-related diseases.",
+      "publisher": "Frontiers in aging",
+      "author": "Wei J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248237",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "medication",
+      "tags": [
+        "medication",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -18080,6 +18066,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "4d693155c6ce541b85b35cd0eb48a07ba091764b64609af6364dabfae53e588b",
+      "title": "Yojo 2.0: a Japanese living-guidance framework for healthy longevity.",
+      "publisher": "Frontiers in aging",
+      "author": "Abe H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249690",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "4d5e5d4db1e63df640ff0e0541b69921b83de9955f8ffadf8e4100183e141657",
       "title": "From anti-ageing to adaptive longevity.",
       "publisher": "The British journal of dermatology",
@@ -18142,24 +18146,6 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "4cad39b3c3dd6978b64856eb0773c4bf7104d94db1303920ff6f14d8ec8c0fe3",
-      "title": "Effects of urban renewal on the mental health of older adults: evidence from China.",
-      "publisher": "International journal of public health",
-      "author": "Yang H",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105056",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -18716,6 +18702,24 @@
       "tags": [
         "needs_review",
         "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "480d24fde81be37975375c3031284837744586702e69fbe3b956869a484a9353",
+      "title": "Editorial: Exploring the heterogeneity of senescent cells: from biomarkers to therapeutic strategies.",
+      "publisher": "Frontiers in cell and developmental biology",
+      "author": "Li Z",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248128",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "medication",
+      "tags": [
+        "medication",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -19488,6 +19492,43 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "3fa4711cf648f2e3080f7a24988b549be91e7d6615e5d0ec4ae32b75c76f0706",
+      "title": "Comparative effectiveness of exercise modalities on physical function in older adults with frailty or sarcopenia: a systematic review and network meta-analysis of 97 randomised controlled trials.",
+      "publisher": "Frontiers in public health",
+      "author": "Tian F",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249855",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3f9b40a8fe3de01c086f4c1838211c4ea17b506723a1b6ca371c06eff2c8ba23",
+      "title": "Keeping time: a predictive synchronization hypothesis of healthy aging.",
+      "publisher": "Frontiers in aging neuroscience",
+      "author": "Aliberti SM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248247",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "3f5e61b3a2da7a29c857e17e511cb05ff602aaba664e3e9479d8bc01f0c00a37",
       "title": "Plasma TREM2, Neurofilament Light, and Cognitive Performance in Cognitively Unimpaired Black Adults.",
       "publisher": "Journal of applied gerontology : the official journal of the Southern Gerontological Society",
@@ -19561,24 +19602,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "3eb187acd8bfa647c12acc57835dd1a5a65bc9f61d7b8b3223e4f8d7cc451924",
-      "title": "Calvarial Cortical Attenuation and Three-Layer Geometry on Routine Computed Tomography: Age- and Sex-Related Associations.",
-      "publisher": "World neurosurgery",
-      "author": "Cho DY",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103528",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "3e81cfb781932bc2da402a4c8780fbbf8885b8cf93882d95f801e4ef1a1e2da2",
       "title": "Biological Aging, Survival Beliefs, and Social Security Claiming.",
       "publisher": "Health economics",
@@ -19610,6 +19633,24 @@
         "human_study",
         "needs_review",
         "nutrition",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "3e1075abd984955eb36417284abf357db619f5c289756a1773da7f3d16a6fd04",
+      "title": "A biopsychosocial model of loneliness, depression, and mental well-being in older adults: evidence from structural equation modeling.",
+      "publisher": "Frontiers in psychiatry",
+      "author": "Rózsa S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248080",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
         "scientific"
       ],
       "summary": null,
@@ -20150,6 +20191,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "385cffb570df5ba3aa0864d05c80d78db5152cba455b1a6484169c4df70a155d",
+      "title": "Integrative miRNA-mRNA profiling reveals distinct molecular signatures in UVA-exposed and chronic UVA and cytokine co-exposed 3D skin models.",
+      "publisher": "Frontiers in physiology",
+      "author": "Zhang H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248079",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "382a4350dcffc1c42ad351957bc8d829449445a771d66f0a344f00be3f6e305e",
       "title": "Abstract Supplement: Biomarkers.",
       "publisher": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -20599,25 +20658,6 @@
       "tags": [
         "needs_review",
         "nutrition",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "351a2362fbb8d283d14d024b29718c489aec2209d38e7e05f52cd2db5d7ef7a8",
-      "title": "Open-graded asphalt as a multifunctional environmental-management intervention: A critical review of stormwater quality, permeability, clogging, maintenance, and implementation.",
-      "publisher": "Journal of environmental management",
-      "author": "Kayhanian M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103081",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "review",
         "scientific"
       ],
       "summary": null,
@@ -21080,24 +21120,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "2f278a9620ae444963095ed8bbf02a78c88c015e0aafe7d09f4bcf2ec1398a0f",
-      "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis.",
-      "publisher": "Nature reviews. Neuroscience",
-      "author": "Sharma A",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104072",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "2f1c164573028eace687d4e58802285618de17076dbe8d318b03e8b346f02033",
       "title": "Acetylshikonin from Lithospermum erythrorhizon attenuates D-galactose-induced cellular senescence in SH-SY5Y cells via the P53-P21 pathway.",
       "publisher": "Natural product research",
@@ -21142,24 +21164,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 31",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "2e7caef2ea24d1230629d3c9264cf6819fe3661777157237f27cdafea44546e8",
-      "title": "Unmet preferences for community arts participation and psychological wellbeing among older adults from five communities in Chengdu, China: a community-based cross-sectional study.",
-      "publisher": "Frontiers in public health",
-      "author": "Zheng Z",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43105068",
-      "publication_date": null,
-      "publication_date_precision": "year",
-      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -21304,6 +21308,25 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 25",
+      "category": "scientific",
+      "tags": [
+        "human_study",
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2ccffc8c798ccdf6fbaceca969a02ecde2ff978bac485ec712c8ff67084fd144",
+      "title": "Risk of new-onset dementia during the 2-4 years following COVID-19: A population-based cohort study of adults aged 50 and older.",
+      "publisher": "Brain, behavior, & immunity - health",
+      "author": "Shan D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249896",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2026 Dec",
       "category": "scientific",
       "tags": [
         "human_study",
@@ -21972,6 +21995,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "255b0f5a89e67ca2ff60eaecf93a913b37690dd5e37cf37b623d434e2269a467",
+      "title": "Bayesian network analysis of cognitive function and its associated factors among older adults in Hubei, China.",
+      "publisher": "Frontiers in public health",
+      "author": "Xia X",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249757",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "24f67cccaf212b4656c7bca1feb09f26eb94263dd72888f03b16e18aa5bd3b84",
       "title": "Terf2ip protects against chondrocyte senescence and osteoarthritis progression by suppressing the MAPK/ERK signaling axis.",
       "publisher": "Mechanisms of ageing and development",
@@ -22052,24 +22093,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 7",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "2436afd5ea6261ed3683fd7a92f31b7f60afd122f1de894c905c8142b45f5d5b",
-      "title": "Biomimetic rigid-soft coupled architecture confines topological crystalline networks for environmentally robust superhydrophobic structural materials.",
-      "publisher": "Journal of colloid and interface science",
-      "author": "Yang M",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103028",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 26",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -22202,6 +22225,25 @@
       "tags": [
         "needs_review",
         "nutrition",
+        "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "22cf4537b540a3d0aa37011b2a6a61bd3466cbbf5bf1f891d91b466654b3d5a3",
+      "title": "The normal thymus from conception to old age: a narrative review.",
+      "publisher": "Mediastinum (Hong Kong, China)",
+      "author": "Rivera-León AM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249907",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
         "review",
         "scientific"
       ],
@@ -22540,24 +22582,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "1f5d1447e540a2f9aa826f4bf18e4828cc1cc713ac026fcefdd04e10efa8275d",
-      "title": "Could a transient chromatin state initiate sporadic Creutzfeldt-Jakob disease? A testable model for De novo prion formation.",
-      "publisher": "Prion",
-      "author": "Balaze G",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43104721",
-      "publication_date": null,
-      "publication_date_precision": "month",
-      "publication_date_raw": "2026 Dec",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "1f23f463e68c49e76ae85e6c705949ecdd411bdf8f7eddb3a0e214fa623612fa",
       "title": "Freeze-thaw cycles inhibit while root exudates promote phthalate release from high-strength greenhouse films: Implications for root versus foliar uptake and transcriptomic responses in lettuce.",
       "publisher": "Journal of hazardous materials",
@@ -22797,6 +22821,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "1d9b2c4080cdef22918bd7fa99d4fb25c327749c7d60793ee046f29dae9a6fd5",
+      "title": "Association patterns of internet usage obstacles and help-seeking intention (IUO-HSI) among older adults and mental health: a latent class analysis.",
+      "publisher": "Frontiers in psychology",
+      "author": "Ma J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249963",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "1d2b6cac747bfe318a7410cb1a60df644fb3a3bc3a826884172de0435186c170",
       "title": "ProtFI, an efficient frailty-trained proteomics-based biomarker of aging, robustly predicts age-related decline.",
       "publisher": "Cell reports methods",
@@ -22888,6 +22930,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "1c5b27d81e1ed0a44d3e734d017093ccd52cce0d425b4fe987b915024916dacc",
+      "title": "Stage-specific experiences and support needs across the permanent pacemaker care journey: a qualitative study of Chinese social media narratives.",
+      "publisher": "Frontiers in cardiovascular medicine",
+      "author": "Long J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248050",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "1c0bc50c3da3b446c4224eb24da6d8ce659b99b0e4767a75904ebc72fd77aef0",
       "title": "Case managers' perspectives on providing care to aging adults living with HIV: a qualitative study.",
       "publisher": "AIDS care",
@@ -22929,6 +22989,24 @@
       "publisher": "Frontiers in aging neuroscience",
       "author": "Xiao Y",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43151365",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1ace2fba08c8af22ebe0f2f71738a74b53aa93e25cc86bb8e8ca4ddd4afb0108",
+      "title": "Functional connectivity organization in older Tai Chi practitioners diverges heterogeneously from younger and older control phenotypes.",
+      "publisher": "Frontiers in aging neuroscience",
+      "author": "Cerna J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43249645",
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
@@ -23081,24 +23159,6 @@
       "category": "scientific",
       "tags": [
         "human_study",
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "19e7b489a34c8279cc642087d84a1886bb226687a2a56437887ce8c1bd8661e9",
-      "title": "Alcohol and cardiovascular healthspan: reappraising the evidence.",
-      "publisher": "Progress in cardiovascular diseases",
-      "author": "Garagoli F",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103552",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
         "needs_review",
         "scientific"
       ],
@@ -23438,24 +23498,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "155d90b8a5818605585ce3352af0e11ca4feb2178ef2d03ec9a9bc401b77624f",
-      "title": "Prospective association between plasma concentrations of amino acids and objective and subjective physical function in older adults.",
-      "publisher": "Archives of gerontology and geriatrics",
-      "author": "Durán-Arias CM",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103190",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 25",
-      "category": "nutrients",
-      "tags": [
-        "needs_review",
-        "nutrients"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "153a350fff68671abe7e149ea721442b155024f37617326955d40109ec5f1f97",
       "title": "Oxidative Stress and Skin Ageing Research: A Comprehensive Bibliometric Study on Scientific Output, Collaborative Networks and Emerging Frontiers.",
       "publisher": "Clinical, cosmetic and investigational dermatology",
@@ -23540,6 +23582,24 @@
       "tags": [
         "needs_review",
         "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "13bee03fb423929c15a755fe60ce710907035e94bb7910221d97999017d811bb",
+      "title": "Research on the mechanism of intergenerational interaction on the older adults, sense of learning gain in music education scenarios of the digital society.",
+      "publisher": "Frontiers in public health",
+      "author": "Li H",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248048",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
         "scientific"
       ],
       "summary": null,
@@ -23785,6 +23845,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "121520f39edd48a767aab0eddc517d9e30997f7f0b3703f4c48a63989c234cbb",
+      "title": "Impact of stimulation intensity, clinical care, and research on battery longevity of a sensing-enabled neurostimulator; a one-year follow-up.",
+      "publisher": "Clinical parkinsonism & related disorders",
+      "author": "Mathiopoulou V",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248910",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2027",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "11e5a2f1548d5372f782447415275a060f8851d1ebc8047f2d72d3967e4f4989",
       "title": "Social support and physical resilience among community-dwelling older adults: cross-sectional indirect associations through health-promoting behaviors and frailty.",
       "publisher": "Frontiers in public health",
@@ -23987,24 +24065,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "0fa964c62d13700b27832f2ab1bf227b0a7e4f8f03523b2764c55078e961e15e",
-      "title": "Inequalities in access to palliative care during the final month of life in Europe: A multilevel analysis.",
-      "publisher": "Health policy (Amsterdam, Netherlands)",
-      "author": "Grassi P",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103306",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 20",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "0f4ed569e7961e642928078d7b6e8fcb86f89fcc5f7024b928412726c4c9c76c",
       "title": "Physiological mechanisms and current applications of resistant starch in the prevention and management of chronic metabolic diseases: A review.",
       "publisher": "International journal of biological macromolecules",
@@ -24116,24 +24176,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "0e7b76310f25d7b7d39cf9a53180e12083fd6e1a241896de157e7fa177ffb765",
-      "title": "Sleep-physical activity coupling: a methodological framework to optimize neuroplasticity and cognitive resilience in older adults.",
-      "publisher": "Ageing research reviews",
-      "author": "Martínez EC",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103636",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "0e5bd3caa11dede3ccb75d6e9b603e6751b0a1e61ab1feeff0a928aca32a2440",
       "title": "Abstract Supplement: Public Health.",
       "publisher": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -24161,6 +24203,24 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 10",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "0e0a7953ac73431b81304751300837533762d02fef9d8ef176af6bbaec4e9a94",
+      "title": "Sleep physiology and the biology of brain aging: phenotype-specific pathways across the dementia risk architecture.",
+      "publisher": "Frontiers in aging neuroscience",
+      "author": "Barbosa-Velásquez S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248331",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -24704,24 +24764,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "096af622716ae3da33c92ee42d997e952ac21739ac395a27b89d916fe20c9bb3",
-      "title": "Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study.",
-      "publisher": "European geriatric medicine",
-      "author": "Vankova H",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102810",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "medication",
-      "tags": [
-        "medication",
-        "needs_review"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "091b8c9bb42af505e177505eb095857deeb54b61e350349cfdb2c64e926867c6",
       "title": "Optimism, Morale, and a Nonessentialist Aging Mindset Predict When Older Adults Believe They Have Experienced or Will Experience Their Best Self.",
       "publisher": "International journal of aging & human development",
@@ -24906,6 +24948,24 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "074a3f11e2a7fe5cc608238977c143377fb9f7924fef8da4fad8f2197613d18d",
+      "title": "The association between household use of unclean cooking fuels and depression symptoms among older adults in India: A cross-sectional study.",
+      "publisher": "PloS one",
+      "author": "Mohsini K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250077",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "0728e5cff83b96ae1dfacb5e11bfc3479c6d5bafecac67796a95db028c745455",
       "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
       "publisher": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
@@ -24970,24 +25030,6 @@
       "publication_date": null,
       "publication_date_precision": "unknown",
       "publication_date_raw": "2026 Dec 3",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "065988307e434eaff43ea4acff36e602654b65163d02f960ed6432ad9e24c884",
-      "title": "Enduring Effects of Neighborhood Disadvantage on Cognitive Function Among Mexican Americans in the U.S.: The Mediating Effect of Neighborhood Dissatisfaction and Variations by Neighborhood Composition.",
-      "publisher": "Journal of aging and health",
-      "author": "Gutiérrez Á",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103450",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
@@ -25064,6 +25106,24 @@
       "tags": [
         "needs_review",
         "review",
+        "scientific"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "04df16f1be885fbd97f3dde5d063bc5ffdd86032a475dc9c99d76660189bf38a",
+      "title": "Age-related multimodal brain changes in cerebral perfusion, spontaneous activity, gray matter structure, and neurovascular coupling: A cross-sectional study in healthy aging.",
+      "publisher": "Neuroimage. Reports",
+      "author": "Wang S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43248928",
+      "publication_date": null,
+      "publication_date_precision": "month",
+      "publication_date_raw": "2027 Mar",
+      "category": "scientific",
+      "tags": [
+        "needs_review",
         "scientific"
       ],
       "summary": null,
@@ -25209,25 +25269,6 @@
       "category": "medication",
       "tags": [
         "medication",
-        "needs_review",
-        "supplements"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "03614e157635293fd65ea1516c972a97baa0a538970d55fa1d010be9339a587b",
-      "title": "Colon-targeted multivitamin supplementation enhances working memory-related fMRI responses in older adults: a randomized, placebo-controlled trial.",
-      "publisher": "The American journal of clinical nutrition",
-      "author": "Remie LB",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103471",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "consumer_goods",
-      "tags": [
-        "consumer_goods",
         "needs_review",
         "supplements"
       ],
@@ -25491,24 +25532,6 @@
       "review_state": "candidate"
     },
     {
-      "item_id": "017d3d95784ee0a460773a2cad6ba8ab7b06bc570530baebabec14ceae936b90",
-      "title": "Polysialylation of neural cell adhesion molecules: key to maintenance of synaptic plasticity in aging brain and neurodegeneration.",
-      "publisher": "Molecular biology reports",
-      "author": "Imiruaye OE",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43102662",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
       "item_id": "0140d635f9f8cc23733a4d63054b0d4ca7e3ce4af143a897d67db041f2a83936",
       "title": "Facilitators and barriers to dietary choices among older adults living in rural Edo, South-South, Nigeria: a qualitative study.",
       "publisher": "BMJ open",
@@ -25554,24 +25577,6 @@
       "publication_date": null,
       "publication_date_precision": "year",
       "publication_date_raw": "2026",
-      "category": "scientific",
-      "tags": [
-        "needs_review",
-        "scientific"
-      ],
-      "summary": null,
-      "evidence_notes": null,
-      "review_state": "candidate"
-    },
-    {
-      "item_id": "010aa0b1857f013ce06884b9a65d10da9796affeb0ab6c009a99a7da9124ce18",
-      "title": "Influence of zinc-oxide doping level in mesoporous bioactive glass nanospheres on the polymerization and macro- and micromechanical behavior of experimental dental composites after accelerated aging.",
-      "publisher": "Dental materials : official publication of the Academy of Dental Materials",
-      "author": "Gajski Hasnek P",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43103874",
-      "publication_date": null,
-      "publication_date_precision": "unknown",
-      "publication_date_raw": "2026 Nov 27",
       "category": "scientific",
       "tags": [
         "needs_review",
