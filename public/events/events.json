@@ -1,21 +1,23 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-29T14:00:08Z",
-  "last_successful_collection": "2026-12-29T13:59:44Z",
-  "collection_status": "partial",
-  "sources_succeeded": 13,
+  "generated_at": "2026-12-30T13:12:21Z",
+  "last_successful_collection": "2026-12-30T13:12:08Z",
+  "collection_status": "success",
+  "sources_succeeded": 14,
   "sources_total": 14,
   "source_results": [
     {
       "source_id": "nature_aging_events",
-      "status": "failed"
+      "status": "success",
+      "fetched": 0,
+      "new": 0
     },
     {
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 7
+      "new": 22
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -1436,6 +1438,169 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "eac1d180b30a9c2d966032e2c7b24d2a748e92b5331151f8d059fa9414319d84",
+      "title": "Reliability of large language models as scientific reviewers of abstracts submitted to a national cardiology congress: Evaluation of Unbiased Neural Outputs versus human Intelligence Assessment (EUNOIA) study.",
+      "publisher": "Heart (British Cardiac Society)",
+      "author": "Apostolos A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43254563",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 29",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "congress",
+        "europe",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "60f611f5a85112f79e763a81a66f459a738115358913cbc219f3c4c66e983a15",
+      "title": "From learners to makers: A randomized controlled trial of student participation in a three-dimensional printing workshop in osteology education.",
+      "publisher": "Anatomical sciences education",
+      "author": "Zhai Z",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251848",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 29",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5e88568fdedbe9cf817e90f28a599182882eabb6864611b34b85c8ae5a66d318",
+      "title": "Health Physics Society Abstracts: 71st Annual Meeting: Erratum.",
+      "publisher": "Health physics",
+      "author": "Choi J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43253462",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 29",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "meeting",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1b4f39e2be672841f3c86bc6fd365a8c27e49b3b7877ff158541447dad25385b",
+      "title": "Therapeutic Drug Monitoring in Neuropsychopharmacology: Key Updates from the 2026 AGNP Consensus Guidelines.",
+      "publisher": "Pharmacopsychiatry",
+      "author": "Hart XM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43254050",
+      "publication_date": "2026-12-29",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 29",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "fb3168da56dae110f2dc8926b82f6c8dabb14e54bc925f16ce82bf3d917ab950",
+      "title": "Ileocolic Crohn's Disease Endoscopic and SurgicAl consensus via Delphi (IDEAL-CD).",
+      "publisher": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
+      "author": "Lingam G",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250759",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "f5883bd22c872bae970ced8aaf5b6aa7dc5a25b1f51a467e91f5d6c876aeb911",
+      "title": "Screening and managing asymptomatic rugby players with high cumulative head acceleration event exposure relative to the rugby population: a modified consensus development policy to move from measurement to management.",
+      "publisher": "British journal of sports medicine",
+      "author": "Jones B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251172",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "cd6979674fbe5f9c2ee7de06823be0d1d050c82a5cabf42c7b023a94c04a93d8",
+      "title": "Expert consensus on the psychosocial and emotional management of alopecia areata in adult and pediatric populations: practical recommendations from a Delphi study.",
+      "publisher": "Actas dermo-sifiliograficas",
+      "author": "Gómez-Zubiaur A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250854",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "aca8148b54437b3ad4f1d5cf16e441588a686d035316204d6e420b251cc32dce",
+      "title": "A Mixed-Methods Framework for Equity-Centered Core Outcome Set Development: Moving Beyond Majority Consensus.",
+      "publisher": "Journal of clinical epidemiology",
+      "author": "Rana A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250785",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "a22ca37323ed4101f732f30b0f527e24202e33b83bb9065236cc836de7270141",
       "title": "Effect of a single-day parent training workshop and self-directed WHO Caregiver Skills Training e-learning for preschool autism in Malaysia: a pragmatic four-arm randomized controlled trial.",
       "publisher": "Trends in psychiatry and psychotherapy",
@@ -1458,6 +1623,68 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "a0aa9e2e9ea94e13d64200a5a1c87a02af17180c68a26447755b3e6084881738",
+      "title": "[Expert consensus on the diagnosis and treatment of rectal anastomotic stenosis (2026 edition)].",
+      "publisher": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+      "author": "Expert Working Group on Transanal Endoscopic Surgery, Chinese College of Surgeons, Chinese Medical Doctor Association",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251108",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "asia",
+      "location_groups": [
+        "asia"
+      ],
+      "tags": [
+        "asia",
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "825d57d0b3b75314398c1908d8f48fb4ccaf976acd878e2626a8c52357c08169",
+      "title": "Fishing for Medicine: Report from the 6th Zebrafish for Personalized & Precision Medicine Conference.",
+      "publisher": "Zebrafish",
+      "author": "Fiebig K",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251478",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "37dfe48f9dfb8da7cc34cd95314a099f44c32aaf6987b450d87cf6a9357bad0a",
+      "title": "Integrating evidence and expertise to develop a parent-reported dietary sugar intake assessment tool: Stepwise evaluation and expert workshop.",
+      "publisher": "Community dental health",
+      "author": "Nadhrin AA",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251623",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "nutrition",
+        "workshop"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "361e06bf0a45a3123306024051f7a81b6f6769141dcfd7673f3eadfd39abc503",
       "title": "Consensus on Revised Definition and Phenomenological Classification of Downbeat Nystagmus: A Review.",
       "publisher": "JAMA neurology",
@@ -1472,6 +1699,49 @@
         "consensus",
         "event",
         "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1d361ff54481566105ad1f0d3bfe689d39bda1d27d933944eba3d4489f3306ce",
+      "title": "Pathways to plasma-derived medicinal products: A report synthesised from the 4th Biennial IPFA/EBA Symposium on Plasma Collection and Supply, Leuven, Belgium, 11-12 February 2026.",
+      "publisher": "Vox sanguinis",
+      "author": "Farrugia A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43251035",
+      "publication_date": "2026-12-28",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 28",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "europe",
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "2458781de5113a709c15f4bb77367af21afe066347bd321c14f7e1a434a73b10",
+      "title": "Nutrition management guideline for urea cycle disorders: An evidence- and consensus-based approach.",
+      "publisher": "Molecular genetics and metabolism",
+      "author": "Viau KS",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43254001",
+      "publication_date": "2026-12-27",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 27",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
+        "nutrition"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -2287,6 +2557,25 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "723a19b66755c321c6e2c4f903919bbdf0437a172fc14d646d55b1f2258fc541",
+      "title": "Embedding implementation science capacity building within an HIV conference platform: an EPIS-guided analysis of the CAM-HERO-IS initiative in Cameroon.",
+      "publisher": "Research square",
+      "author": "Ebasone PV",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43255314",
+      "publication_date": "2026-12-20",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 20",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "3fc27dcc5db117caddb9938577ce8a2098b07377d52e70f03807f17c8915f347",
       "title": "[Chinese expert consensus on occupational health examination for noise exposure (2026 version)].",
       "publisher": "Zhonghua lao dong wei sheng zhi ye bing za zhi = Zhonghua laodong weisheng zhiyebing zazhi = Chinese journal of industrial hygiene and occupational diseases",
@@ -2370,6 +2659,29 @@
       "tags": [
         "needs_review",
         "symposium",
+        "us"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "9cfe64e2404ae75e3bdb18aaf09aff7b8860b015269a348c0507c4b6d144bdf0",
+      "title": "Consensus guidelines for initial trauma evaluation of suicidal pediatric near hanging events.",
+      "publisher": "The American journal of emergency medicine",
+      "author": "Bergus KC",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250574",
+      "publication_date": "2026-12-18",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 18",
+      "location": "us",
+      "location_groups": [
+        "us"
+      ],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review",
         "us"
       ],
       "summary": null,
@@ -5043,6 +5355,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "dd6ad69ac884022ea0dde04b4517682d5533ca882aa1536bb7cd1eb489d65d94",
+      "title": "Consensus-Based Recommendations for Topical Corticosteroid Use in Stasis Dermatitis: Results from an Italian Expert Panel.",
+      "publisher": "Dermatology practical & conceptual",
+      "author": "Paganelli A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250248",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "dc126a7556f864be8d03841612b494980dfb194522b59a8e675e43ea3d4afe49",
       "title": "Editorial Commentary: Unloader Bracing for Focal Cartilage Lesions Is Supported by Expert Consensus, but Methodological Concerns May Temper Its Validity and Robustness.",
       "publisher": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
@@ -5075,6 +5410,29 @@
       "location_groups": [],
       "tags": [
         "forum",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "d6904d995971761d3e379daf387b32a14baa3e45a89fec7d8c7e74417efdbfd4",
+      "title": "Balneotherapy in Dermatology: An Italian Expert Consensus.",
+      "publisher": "Dermatology practical & conceptual",
+      "author": "Romanelli M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250250",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
         "needs_review"
       ],
       "summary": null,
@@ -5140,6 +5498,29 @@
         "event",
         "needs_review",
         "vienna"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "7cc5c014e111761cd41e3aa34de3a0abe1b5f5707f84d0942026fb537daa24a4",
+      "title": "Expert-Based Consensus on Phototherapy Use in Dermatology: Results of a National Italian Survey.",
+      "publisher": "Dermatology practical & conceptual",
+      "author": "Rossi M",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250256",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
       ],
       "summary": null,
       "evidence_notes": null,
@@ -5249,6 +5630,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "566ff52150f6446557805df807c4b5fcd99f5e5b46a9490bf1b4c667a0462509",
+      "title": "Risk-Stratified Use of Dermal Fillers and Botulinum Toxin in Patients with Autoimmune Diseases: A Delphi Consensus from the Study Group on Aesthetic and Corrective Dermatology of the Italian Society of Dermatology and Sexually Transmitted Diseases (SIDeMaST).",
+      "publisher": "Dermatology practical & conceptual",
+      "author": "Guida S",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250251",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "4ed05bbe9bc53e213c0a4dfdbdf92680c02508c94ff3ff4f6a02fa5c50ed3d1e",
       "title": "Feasibility and Consensus Agreement of e-KID for Assessing Screen Overexposure in Children Aged 0 to 18 Years in Primary Care: Cross-Sectional Study.",
       "publisher": "Journal of medical Internet research",
@@ -5274,6 +5678,29 @@
       "publisher": "Journal of cardiovascular medicine (Hagerstown, Md.)",
       "author": "Santarpino G",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43140257",
+      "publication_date": "2026-12-01",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 1",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "401e1e267be1c144ca1f14fde3eda0d7f922b7591c9ac9b2c5dd373beaf9ff52",
+      "title": "Key Information to Provide Patients Before Starting Topical Ruxolitinib for Vitiligo: A Delphi Consensus by the Italian Vitiligo Task Force.",
+      "publisher": "Dermatology practical & conceptual",
+      "author": "Paganelli A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250255",
       "publication_date": "2026-12-01",
       "publication_date_precision": "day",
       "publication_date_raw": "2026 Dec 1",
@@ -6917,6 +7344,29 @@
       "location_groups": [],
       "tags": [
         "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "063c68f08d2d6bf4351d5a628cc554a35dab18fc48b7fa159039e4e01b3ece8f",
+      "title": "Consensus statements on immunotherapy and its integration with local therapies in the management of brain metastases from the Grupo Español de Terapias Inmunobiológicas en cáncer (GÉTICA).",
+      "publisher": "European journal of cancer (Oxford, England : 1990)",
+      "author": "Arance A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250557",
+      "publication_date": "2026-11-23",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Nov 23",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
         "event",
         "needs_review"
       ],
@@ -13070,6 +13520,25 @@
       "tags": [
         "consensus",
         "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "1d1ac814a2552f5ba048a0b134d3b02d197413d53c9e4763efabbb25c59fbbb6",
+      "title": "Sports Dentistry in High-Performance Sport: Reflections from the First South African Sports Dentistry Conference.",
+      "publisher": "South African journal of sports medicine",
+      "author": "Ganda B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43252206",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "conference",
         "needs_review"
       ],
       "summary": null,
