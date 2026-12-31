@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "publication_status": "metadata_roundup",
-  "generated_at": "2026-12-30T13:12:21Z",
-  "last_successful_collection": "2026-12-30T13:12:08Z",
+  "generated_at": "2026-12-31T13:30:23Z",
+  "last_successful_collection": "2026-12-31T13:30:12Z",
   "collection_status": "success",
   "sources_succeeded": 14,
   "sources_total": 14,
@@ -17,7 +17,7 @@
       "source_id": "pubmed_events_upcoming",
       "status": "success",
       "fetched": 30,
-      "new": 22
+      "new": 7
     },
     {
       "source_id": "pubmed_events_vienna",
@@ -1426,6 +1426,86 @@
       "publication_date": null,
       "publication_date_precision": "month",
       "publication_date_raw": "2026 Dec",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bfe1c58ed4cbfbaa141c72866c065520f807e5a263ed268462bf09733dbe9014",
+      "title": "Medical Record Review Studies: Protocol for Expert Consensus Recommendations Using a Delphi Consensus Approach.",
+      "publisher": "JMIR research protocols",
+      "author": "Gravel J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43257656",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 30",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "8c5a842afa6768b01671f45275cf0481d79d25089f95eddbe21a7e16ce78ba5b",
+      "title": "Requirements and Design of the First-in-Human Clinical trial for High-Energy X-rays FLASH Radiotherapy: An International Multidisciplinary Delphi Consensus.",
+      "publisher": "International journal of radiation oncology, biology, physics",
+      "author": "Lin B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258751",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 30",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "5860e693265da9f405e53cbd601e4559945759ec4caaac78057cf59b410c3620",
+      "title": "Consensus Document of the Romanian Association for Crohn Disease and Ulcerative Colitis (RCCC) Regarding the Role of Rifaximin-α in the Management of Inflammatory Bowel Disease Associated Chronic Diarrhea due to Intestinal Dysbiosis.",
+      "publisher": "Journal of gastrointestinal and liver diseases : JGLD",
+      "author": "Diculescu MM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43258082",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 30",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "08f86eeca1cd4fea1f7609ee0ac15796ba237212d763937278b47add412fe524",
+      "title": "Defining Moderate Disease Severity in Hidradenitis Suppurativa for Clinical Practice: Consensus Statement From the Hidradenitis Suppurativa Foundation and the Hidradenitis Suppurativa Core Outcomes Set International Collaboration.",
+      "publisher": "JAMA dermatology",
+      "author": "Garg A",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43257597",
+      "publication_date": "2026-12-30",
+      "publication_date_precision": "day",
+      "publication_date_raw": "2026 Dec 30",
       "location": "other",
       "location_groups": [],
       "tags": [
@@ -12894,6 +12974,26 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "c3a6cca9fc417e6dc2e663c99a73a7fb8a23da78f8d58cad5898427ddba5b6fc",
+      "title": "Multi-Agent Consensus for Predicting Emergency Department Return-Visit Admission Risk from Clinical Text.",
+      "publisher": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+      "author": "Liu J",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43256407",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "consensus",
+        "needs_review",
+        "symposium"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "c331426b829c6ec55eed1f6602802637142ff5fa9df1041ab8e0b9c47f209743",
       "title": "[Improving research reporting in primary care: the CRISP (Consensus Reporting Items for Studies in Primary Care) StatementAprimorando o relato de pesquisa em atenção primária: a Declaração CRISP (Itens de Relato Consensuais em Estudos em Atenção Primária)].",
       "publisher": "Revista panamericana de salud publica = Pan American journal of public health",
@@ -12979,6 +13079,29 @@
       "review_state": "candidate"
     },
     {
+      "item_id": "bfbf25a80c10406aa636b3fb2ab05019cbb64012fefefee1f3310fe088419bf4",
+      "title": "The European Society for Organ Transplantation (ESOT) expert consensus recommendations on immunosuppression management after kidney transplantation.",
+      "publisher": "Transplant international : official journal of the European Society for Organ Transplantation",
+      "author": "Cucchiari D",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43255991",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "europe",
+      "location_groups": [
+        "europe"
+      ],
+      "tags": [
+        "consensus",
+        "europe",
+        "event",
+        "needs_review"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
       "item_id": "bf93bdf40843091d3d36aed0fcc3bff559743755618c2a5f3481b503ca3a4014",
       "title": "Healthcare transition & role of pharmacist in obesity care delivery in Saudi Arabia: expert consensus.",
       "publisher": "Journal of pharmaceutical policy and practice",
@@ -12997,6 +13120,25 @@
         "event",
         "needs_review",
         "nutrition"
+      ],
+      "summary": null,
+      "evidence_notes": null,
+      "review_state": "candidate"
+    },
+    {
+      "item_id": "bd905b235365b2f9fd759c976eddcb9e188ddd2c291fae38f6cf83015f1b33d1",
+      "title": "Practical Wisdom and Career Decision-Making: A Reflective Workshop for Residents.",
+      "publisher": "MedEdPORTAL : the journal of teaching and learning resources",
+      "author": "Bachmann AM",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43255962",
+      "publication_date": null,
+      "publication_date_precision": "year",
+      "publication_date_raw": "2026",
+      "location": "other",
+      "location_groups": [],
+      "tags": [
+        "needs_review",
+        "workshop"
       ],
       "summary": null,
       "evidence_notes": null,
